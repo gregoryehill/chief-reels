@@ -19,10 +19,13 @@ jobs:
       - name: The blog and the desk
         run: |
           mkdir -p inputs/blog
-          curl -fsS https://letchief.work/api/blog/entries -o inputs/blog/index.json
-          for slug in $(jq -r '.[].slug' inputs/blog/index.json); do
+          # The newest 30 posts; the index is {entries: [...], hasMore, total}.
+          curl -fsS "https://letchief.work/api/blog/entries?limit=30" -o inputs/blog/index.json
+          for slug in $(jq -r '.entries[].slug' inputs/blog/index.json); do
             curl -fsS "https://letchief.work/api/blog/entries/$slug" -o "inputs/blog/$slug.json" || echo "::warning::could not read $slug"
           done
+          n=$(ls inputs/blog | grep -vc '^index.json$' || true)
+          [ "$n" -gt 0 ] || { echo "::error::no blog posts copied"; exit 1; }
           curl -fsS "https://watchful-pheasant-752.convex.site/social?brand=chief" -o inputs/social.json || echo '{}' > inputs/social.json
       - name: Commit
         run: |
