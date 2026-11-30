@@ -1,9 +1,43 @@
 {
- "accounts": [],
+ "accounts": [
+  {
+   "handle": "Gregory Hill",
+   "platform": "facebook",
+   "seen": "2026-11-30T16:03:33.489Z"
+  },
+  {
+   "handle": "Gregory Hill",
+   "platform": "linkedin",
+   "seen": "2026-11-30T16:03:33.489Z"
+  },
+  {
+   "handle": "letchiefwork",
+   "platform": "x",
+   "seen": "2026-11-30T16:03:33.489Z"
+  }
+ ],
  "brand": "chief",
  "days": [],
  "name": "Chief",
- "notes": [],
- "posting": false,
+ "notes": [
+  {
+   "at": "2026-11-30T16:21:06.718Z",
+   "entry": "li-2026-11-30-watching-and-sharing",
+   "kind": "howto",
+   "link": "https://letchief.work/blog/ai-social-media-reports-watching-isn-t-sharing?utm_source=linkedin&utm_medium=social&utm_campaign=ai-social-media-reports-watching-isn-t-sharing&utm_content=li-2026-11-30-watching-and-sharing",
+   "platform": "linkedin",
+   "state": "live",
+   "url": "https://www.linkedin.com/feed/update/urn:li:share:7533203491553460224/"
+  },
+  {
+   "at": "2026-11-30T16:06:06.722Z",
+   "entry": "x-2026-11-30-watching-and-sharing",
+   "kind": "story",
+   "platform": "x",
+   "state": "live",
+   "url": "https://x.com/letchiefwork/status/2127434022577938465"
+  }
+ ],
+ "posting": true,
  "reels": []
 }
