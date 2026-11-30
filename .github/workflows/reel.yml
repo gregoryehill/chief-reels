@@ -1,0 +1,75 @@
+# The camera. A spec pushed to specs/ is checked (check.ts: Chief's voice and the reel's shape),
+# filmed in Greg's cloned voice, checked again as a viewer would see it, and put on the shelf
+# (shelf/, served by GitHub Pages), where the posting desk (gregoryehill/social-desk, brand `chief`)
+# picks it up. A spec or film that fails is held in held/<name>.json with the reasons, and not
+# filmed again until the spec changes. Every film's contact sheet goes in sheets/.
+name: reel
+on:
+  push:
+    branches: [main]
+    paths: ["specs/**"]
+  workflow_dispatch:
+    inputs:
+      name:
+        description: Film this reel again even if it is on the shelf
+        type: string
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: reel
+  cancel-in-progress: false
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      WANTED: ${{ inputs.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Tools
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          ffmpeg -version | head -1
+          google-chrome --version
+      - name: Check and film
+        run: |
+          if [ -z "$ELEVENLABS_API_KEY" ]; then echo "::error::ELEVENLABS_API_KEY is not set, so there is no narrator"; exit 1; fi
+          names=$( (bun engine/due.ts; [ -n "$WANTED" ] && echo "$WANTED") | sort -u)
+          for name in $names; do
+            echo "::group::$name"
+            if ! bun check.ts --hold "$name"; then echo "::warning title=$name::held: the script check failed (held/$name.json)"; echo "::endgroup::"; continue; fi
+            bun engine/film.ts "$name" --stills --publish </dev/null || echo "::warning title=$name::filming failed"
+            echo "::endgroup::"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reels
+          path: |
+            out/*-sheet.jpg
+            out/*.mp4
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Put them on the shelf
+        run: |
+          git config user.name "Gregory Hill"
+          git config user.email "59191663+gregoryehill@users.noreply.github.com"
+          git add -A shelf held sheets
+          git diff --cached --quiet && exit 0
+          filmed=$(git diff --cached --name-only -- shelf | grep '\.mp4$' | xargs -r -n1 basename | sed 's/\.mp4$//' | paste -sd, -)
+          held=$(git diff --cached --name-only --diff-filter=AM -- held | xargs -r -n1 basename | sed 's/\.json$//' | paste -sd, -)
+          git commit -q -m "Reels filmed: ${filmed:-none}${held:+; held: $held}"
+          for attempt in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
+  check:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: npx tsc -p .

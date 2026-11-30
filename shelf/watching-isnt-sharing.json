@@ -1,0 +1,29 @@
+{
+  "name": "watching-isnt-sharing",
+  "brand": "chief",
+  "made": "2026-11-30",
+  "seconds": 27.08,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/watching-isnt-sharing.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/watching-isnt-sharing.jpg",
+  "coverMs": 3404,
+  "page": "https://letchief.work/blog/ai-social-media-reports-watching-isn-t-sharing",
+  "hook": "People watched 69% of one of my golf videos. Almost nobody shared it.",
+  "test": {
+    "exp": "C1",
+    "arm": "story"
+  },
+  "captions": {
+    "instagram": "People watched 69% of one of my golf videos. Almost nobody shared it. My AI team reviews every video each morning. Another one, a hole over the Pacific, got shared twice as often. Watching and sharing are different jobs, so the next brief names the one result we want.\n\nAsking AI for your best posts? Say best at what.\n\nletchief.work\n\n#smallbusiness #aiagents #socialmedia",
+    "tiktok": "People watched 69% of one of my golf videos. Almost nobody shared it. My AI team reviews every video each morning. Another one, a hole over the Pacific, got shared twice as often. Watching and sharing are different jobs, so the next brief names the one result we want. Asking AI for your best posts? Say best at what. letchief.work #smallbusiness #aiagents #socialmedia",
+    "facebook": "People watched 69% of one of my golf videos. Almost nobody shared it. My AI team reviews every video each morning. Another one, a hole over the Pacific, got shared twice as often. Watching and sharing are different jobs, so the next brief names the one result we want.\n\nAsking AI for your best posts? Say best at what.\n\nhttps://letchief.work/blog/ai-social-media-reports-watching-isn-t-sharing?utm_source=facebook&utm_medium=video&utm_campaign=watching-isnt-sharing",
+    "linkedin": "People watched 69% of one of my golf videos. Almost nobody shared it. My AI team reviews our golf site’s videos every morning. One held people for 69% of its length on Instagram and drew 1.6 shares per 1,000 people reached. Another drew 3.4. Those are readings from one review, and they don’t prove why. They did make one thing plain: watching and sharing are different jobs. \"Find our best posts\" is an unfinished assignment until it says best at what. I wrote up the whole review on our blog.\n\nhttps://letchief.work/blog/ai-social-media-reports-watching-isn-t-sharing?utm_source=linkedin&utm_medium=video&utm_campaign=watching-isnt-sharing",
+    "x": "People watched 69% of one of my golf videos. Almost nobody shared it. Another, a hole over the Pacific, got shared twice as often. Watching and sharing are different jobs.",
+    "youtube_title": "People watched 69% of one of my golf videos. Almost nobody shared it.",
+    "youtube_description": "People watched 69% of one of my golf videos. Almost nobody shared it. My AI team reviews every video each morning. Another one, a hole over the Pacific, got shared twice as often. Watching and sharing are different jobs, so the next brief names the one result we want.\n\nAsking AI for your best posts? Say best at what.\n\nhttps://letchief.work/blog/ai-social-media-reports-watching-isn-t-sharing?utm_source=youtube&utm_medium=video&utm_campaign=watching-isnt-sharing"
+  },
+  "tags": [
+    "smallbusiness",
+    "aiagents",
+    "socialmedia"
+  ]
+}

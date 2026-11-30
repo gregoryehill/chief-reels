@@ -1,0 +1,29 @@
+{
+  "name": "compare-dont-order",
+  "brand": "chief",
+  "made": "2026-11-30",
+  "seconds": 30.77,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/compare-dont-order.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/compare-dont-order.jpg",
+  "coverMs": 3103,
+  "page": "https://letchief.work/blog/ai-supplier-comparison-research-isn-t-a-purchase-order",
+  "hook": "Compare, yes. Order, no.",
+  "test": {
+    "exp": "C1",
+    "arm": "practice"
+  },
+  "captions": {
+    "instagram": "I’d let an AI compare our suppliers. I wouldn’t let it order. “Find us something cheaper” leaves a lot unsaid: at what quantity, with delivery, and may it call the supplier you have? So the brief draws a line: compare the sources I give you, contact no one, and mark what’s unconfirmed.\n\nShopping for a new supplier? Let the AI compare. You decide.\n\nletchief.work\n\n#smallbusiness #aiagents #purchasing",
+    "tiktok": "I’d let an AI compare our suppliers. I wouldn’t let it order. “Find us something cheaper” leaves a lot unsaid: at what quantity, with delivery, and may it call the supplier you have? So the brief draws a line: compare the sources I give you, contact no one, and mark what’s unconfirmed. Shopping for a new supplier? Let the AI compare. You decide. letchief.work #smallbusiness #aiagents #purchasing",
+    "facebook": "I’d let an AI compare our suppliers. I wouldn’t let it order. “Find us something cheaper” leaves a lot unsaid: at what quantity, with delivery, and may it call the supplier you have? So the brief draws a line: compare the sources I give you, contact no one, and mark what’s unconfirmed.\n\nShopping for a new supplier? Let the AI compare. You decide.\n\nhttps://letchief.work/blog/ai-supplier-comparison-research-isn-t-a-purchase-order?utm_source=facebook&utm_medium=video&utm_campaign=compare-dont-order",
+    "linkedin": "I’d let an AI compare our suppliers. I wouldn’t let it order. “Find us something cheaper” leaves a lot unsaid. Cheaper at what quantity? With what delivery charge? And is anyone allowed to contact the supplier you already have? The brief I’d give an AI compares only the sources you provide, uses the same item and quantity throughout, marks a missing delivery charge as unknown rather than free, and contacts no one. A person checks the terms and chooses.\n\nhttps://letchief.work/blog/ai-supplier-comparison-research-isn-t-a-purchase-order?utm_source=linkedin&utm_medium=video&utm_campaign=compare-dont-order",
+    "x": "I’d let an AI compare our suppliers. I wouldn’t let it order. The brief: compare the price sheets I give you, mark what’s unconfirmed, contact no one. A person picks.",
+    "youtube_title": "I’d let an AI compare our suppliers. I wouldn’t let it order.",
+    "youtube_description": "I’d let an AI compare our suppliers. I wouldn’t let it order. “Find us something cheaper” leaves a lot unsaid: at what quantity, with delivery, and may it call the supplier you have? So the brief draws a line: compare the sources I give you, contact no one, and mark what’s unconfirmed.\n\nShopping for a new supplier? Let the AI compare. You decide.\n\nhttps://letchief.work/blog/ai-supplier-comparison-research-isn-t-a-purchase-order?utm_source=youtube&utm_medium=video&utm_campaign=compare-dont-order"
+  },
+  "tags": [
+    "smallbusiness",
+    "aiagents",
+    "purchasing"
+  ]
+}

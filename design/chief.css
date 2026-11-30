@@ -1,0 +1,365 @@
+/*
+ * Chief at 1080 × 1920, over the engine's design/reel.css: the landing page made upright. Warm
+ * cream, warm ink, Chief blue; Fraunces for what's said big, with the word that matters in blue
+ * italics; Inter for the app's own surfaces (white cards, status dots, initial avatars) drawn
+ * large enough to read on a phone. Words sit inside x 80–980, y 270–1250, nothing under 34 px.
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap");
+
+.reel {
+  --paper: #fbfaf7;
+  --sheet: #ffffff;
+  --ink: #2a2622;
+  --ink-2: #6f6760;
+  --ink-3: #8c837a;
+  --rule: #e8e2da;
+  --marker: #2559e8;
+  --pen: #2559e8;
+  --pen-soft: #e6edfd;
+  --flag: #c2410c;
+  --ok: #16a34a;
+  --ok-soft: #dcfce7;
+  --needs: #b45309;
+  --needs-soft: #fef3c7;
+  --shadow: 0 2px 0 rgba(42, 38, 34, 0.05), 0 40px 80px -36px rgba(42, 38, 34, 0.4);
+  --display: "Fraunces", Georgia, serif;
+  --serif: "Fraunces", Georgia, serif;
+  --mono: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --ui: "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--display);
+}
+
+/* ---------- The three papers ---------- */
+
+/* Cream: the hero's soft blue light from the top right, faint rings like contour lines, drifting. */
+.scene__bg {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(900px 760px at 94% 2%, rgba(37, 89, 232, 0.14), transparent 70%),
+    repeating-radial-gradient(circle at 16% 82%, transparent 0 118px, rgba(42, 38, 34, 0.045) 118px 120px);
+  background-position: 0 0, 0 var(--drift);
+}
+.tone--ink {
+  --fg: #fbfaf7;
+  --fg-2: #c9c1b8;
+  --mark: #fbfaf7;
+  --mark-ink: #fbfaf7;
+}
+.tone--ink .scene__bg {
+  background-color: var(--ink);
+  background-image:
+    radial-gradient(900px 760px at 94% 2%, rgba(37, 89, 232, 0.28), transparent 70%),
+    repeating-radial-gradient(circle at 16% 82%, transparent 0 118px, rgba(251, 250, 247, 0.05) 118px 120px);
+}
+/* The blue card, for the question and what to do: white words, a white underline. */
+.tone--marker {
+  --fg: #ffffff;
+  --fg-2: #dbe4fd;
+  --mark: #ffffff;
+  --mark-ink: #ffffff;
+}
+.tone--marker .scene__bg {
+  background-color: var(--marker);
+  background-image:
+    radial-gradient(900px 760px at 94% 2%, rgba(255, 255, 255, 0.16), transparent 70%),
+    repeating-radial-gradient(circle at 16% 82%, transparent 0 118px, rgba(255, 255, 255, 0.07) 118px 120px);
+}
+
+/* ---------- Big words: Fraunces, the word that matters in blue italics, underlined as it's said ---------- */
+
+.scene__title,
+.scene__head,
+.end__series {
+  font-family: var(--display);
+  font-weight: 620;
+  letter-spacing: -0.025em;
+  font-variation-settings: "opsz" 144;
+}
+.scene__title {
+  line-height: 1.02;
+}
+.hl {
+  --hl-height: 0.09em;
+  background-position: 0 94%;
+  padding: 0;
+  margin: 0;
+}
+.hl .w {
+  font-style: italic;
+  color: var(--pen);
+}
+.hl .w--marked {
+  color: var(--pen);
+}
+.tone--ink .hl .w,
+.tone--ink .hl .w--marked {
+  color: #8fb0ff;
+}
+.tone--ink .hl {
+  --mark: #8fb0ff;
+}
+.tone--marker .hl .w,
+.tone--marker .hl .w--marked {
+  color: #ffffff;
+}
+
+/* ---------- Captions: Inter, the word being said in blue ---------- */
+
+.cap {
+  font: 800 74px/1.1 var(--ui);
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  text-shadow: 0 0 18px var(--paper), 0 0 6px var(--paper);
+}
+.cap__w {
+  border-radius: 14px;
+  padding: 0 0.12em;
+  margin: 0 -0.1em;
+}
+.cap__w--on {
+  background: var(--pen);
+  color: #ffffff;
+  text-shadow: none;
+}
+.reel__cap.tone--ink .cap__w--on {
+  background: #8fb0ff;
+  color: var(--ink);
+}
+.reel__cap.tone--marker .cap {
+  color: #ffffff;
+}
+.reel__cap.tone--marker .cap__w--on {
+  background: #ffffff;
+  color: var(--pen);
+}
+
+/* ---------- The app's surfaces ---------- */
+
+.app {
+  position: absolute;
+  box-sizing: border-box;
+  background: var(--sheet);
+  border: 2px solid var(--rule);
+  border-radius: 34px;
+  box-shadow: var(--shadow);
+  color: var(--ink);
+  font-family: var(--ui);
+  opacity: 0;
+}
+.app--chat {
+  padding: 0 50px 26px;
+}
+.app__bar {
+  display: flex;
+  align-items: center;
+  height: 118px;
+  margin: 0 -50px 10px;
+  padding: 0 50px;
+  border-bottom: 2px solid var(--rule);
+  font: 700 46px/1 var(--ui);
+  color: var(--ink-2);
+  letter-spacing: -0.01em;
+}
+.msg {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 30px;
+  padding: 30px 0;
+  opacity: 0;
+}
+.msg + .msg {
+  border-top: 2px solid #f2eee8;
+}
+.av {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  font: 700 46px/1 var(--ui);
+}
+.av--0 { background: linear-gradient(135deg, #f59e0b, #ea580c); }
+.av--1 { background: linear-gradient(135deg, #2559e8, #7c3aed); }
+.av--2 { background: linear-gradient(135deg, #10b981, #0d9488); }
+.av--3 { background: linear-gradient(135deg, #ec4899, #be185d); }
+.msg--agent .av {
+  background: linear-gradient(135deg, #2559e8, #1e3a8a);
+}
+.msg__who {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font: 700 48px/1.1 var(--ui);
+  letter-spacing: -0.01em;
+}
+.badge {
+  padding: 8px 16px 9px;
+  border-radius: 999px;
+  background: var(--pen-soft);
+  color: var(--pen);
+  font: 700 38px/1 var(--ui);
+}
+.msg__text {
+  margin-top: 12px;
+  font: 500 62px/1.24 var(--ui);
+  letter-spacing: -0.012em;
+  color: var(--ink);
+}
+.mention {
+  color: var(--pen);
+  background: var(--pen-soft);
+  border-radius: 10px;
+  padding: 0 6px;
+}
+
+/* The board: the four columns as chips, then the task card with its status. */
+.lanes {
+  position: absolute;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 14px;
+  font: 700 38px/1.08 var(--ui);
+  opacity: 0;
+}
+.lane {
+  display: grid;
+  place-items: center;
+  min-height: 112px;
+  padding: 14px 10px;
+  border-radius: 22px;
+  border: 2px solid var(--rule);
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--ink-3);
+  text-align: center;
+}
+.tone--ink .lane {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #b3aaa1;
+}
+.lane--on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #ffffff;
+}
+.tone--ink .lane--on {
+  background: #fbfaf7;
+  color: var(--ink);
+}
+.task {
+  padding: 52px 54px 56px;
+}
+.task__title {
+  font: 620 96px/1.04 var(--display);
+  letter-spacing: -0.02em;
+}
+.task__who {
+  margin-top: 20px;
+  font: 500 48px/1.2 var(--ui);
+  color: var(--ink-2);
+}
+.task__status {
+  margin-top: 40px;
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  padding: 22px 38px 24px;
+  border-radius: 999px;
+  font: 700 60px/1 var(--ui);
+  transform-origin: 0 50%;
+  background: #f1eee9;
+  color: var(--ink-2);
+}
+.dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.status--working { background: var(--pen-soft); color: var(--pen); }
+.status--needs { background: var(--needs-soft); color: var(--needs); }
+.status--done { background: var(--ok-soft); color: var(--ok); }
+
+/* A draft waiting for a person, and the button that sends it on its way. */
+.draft {
+  padding: 52px 54px 56px;
+}
+.draft__label {
+  font: 700 42px/1.1 var(--ui);
+  color: var(--ink-3);
+}
+.draft__title {
+  margin-top: 24px;
+  font: 620 88px/1.04 var(--display);
+  letter-spacing: -0.02em;
+}
+.draft__body {
+  margin-top: 20px;
+  font: 500 54px/1.25 var(--ui);
+  color: var(--ink-2);
+}
+.draft__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 46px;
+}
+.btn {
+  display: inline-block;
+  padding: 30px 42px 31px;
+  border-radius: 24px;
+  font: 700 52px/1 var(--ui);
+  transform-origin: 50% 50%;
+}
+.btn--primary {
+  background: var(--pen);
+  color: #ffffff;
+  box-shadow: 0 10px 24px -10px rgba(37, 89, 232, 0.7);
+}
+.btn--pressed {
+  background: #1d47bd;
+}
+.btn--quiet {
+  border: 2px solid var(--rule);
+  color: var(--ink-2);
+}
+.draft__done {
+  margin-top: 40px;
+  opacity: 0;
+}
+
+/* ---------- The end card: the series, the dog and the name, the address ---------- */
+
+.end__series {
+  line-height: 1.02;
+}
+.end__name {
+  font-family: var(--ui);
+  font-weight: 800;
+}
+.mark__img {
+  width: 92px;
+  height: 92px;
+  flex: none;
+}
+.tone--ink .mark__img {
+  background: #fbfaf7;
+  border-radius: 22px;
+  padding: 6px;
+  box-sizing: border-box;
+}
+.end__url {
+  font-family: var(--ui);
+  font-weight: 800;
+}
+
+/* Bars: what went up is Chief blue, not a warning red. */
+.bar--up { background: var(--pen); }
+.bar__val--up { color: var(--pen); }
+.tone--ink .bar--up { background: #8fb0ff; }
+.tone--ink .bar__val--up { color: #8fb0ff; }

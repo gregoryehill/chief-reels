@@ -1,0 +1,29 @@
+{
+  "name": "read-it-back",
+  "brand": "chief",
+  "made": "2026-11-30",
+  "seconds": 26.76,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/read-it-back.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/read-it-back.jpg",
+  "coverMs": 2515,
+  "page": "https://letchief.work/blog/ai-spreadsheet-updates-add-a-row-then-read-it-back",
+  "hook": "A spreadsheet is a database wearing office clothes.",
+  "test": {
+    "exp": "C1",
+    "arm": "practice"
+  },
+  "captions": {
+    "instagram": "A spreadsheet is a database wearing office clothes. When our AI worker learned to add rows to Google Sheets, it said done. Our reviewer agent wrote back: the code looks right, but nobody has checked the sheet. Done isn’t the same as there.\n\nLetting AI touch your spreadsheets? Have it add only new rows and read back every one.\n\nletchief.work\n\n#smallbusiness #aiagents #spreadsheets",
+    "tiktok": "A spreadsheet is a database wearing office clothes. When our AI worker learned to add rows to Google Sheets, it said done. Our reviewer agent wrote back: the code looks right, but nobody has checked the sheet. Done isn’t the same as there. Letting AI touch your spreadsheets? Have it add only new rows and read back every one. letchief.work #smallbusiness #aiagents #spreadsheets",
+    "facebook": "A spreadsheet is a database wearing office clothes. When our AI worker learned to add rows to Google Sheets, it said done. Our reviewer agent wrote back: the code looks right, but nobody has checked the sheet. Done isn’t the same as there.\n\nLetting AI touch your spreadsheets? Have it add only new rows and read back every one.\n\nhttps://letchief.work/blog/ai-spreadsheet-updates-add-a-row-then-read-it-back?utm_source=facebook&utm_medium=video&utm_campaign=read-it-back",
+    "linkedin": "A spreadsheet is a database wearing office clothes. When our AI worker learned to add rows to Google Sheets, it reported done. Our reviewer agent wrote back that the code looked right but nobody had checked the sheet. So the first job we’d hand any AI is small: add only new rows to one tab, never edit or delete the old ones, read back what it added, and tell you about any mismatch before it tries again.\n\nhttps://letchief.work/blog/ai-spreadsheet-updates-add-a-row-then-read-it-back?utm_source=linkedin&utm_medium=video&utm_campaign=read-it-back",
+    "x": "A spreadsheet is a database wearing office clothes. Our AI worker said done. Our reviewer agent: the code looks right, but nobody has checked the sheet.",
+    "youtube_title": "A spreadsheet is a database wearing office clothes.",
+    "youtube_description": "A spreadsheet is a database wearing office clothes. When our AI worker learned to add rows to Google Sheets, it said done. Our reviewer agent wrote back: the code looks right, but nobody has checked the sheet. Done isn’t the same as there.\n\nLetting AI touch your spreadsheets? Have it add only new rows and read back every one.\n\nhttps://letchief.work/blog/ai-spreadsheet-updates-add-a-row-then-read-it-back?utm_source=youtube&utm_medium=video&utm_campaign=read-it-back"
+  },
+  "tags": [
+    "smallbusiness",
+    "aiagents",
+    "spreadsheets"
+  ]
+}

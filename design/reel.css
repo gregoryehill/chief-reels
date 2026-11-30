@@ -1,0 +1,777 @@
+/*
+ * Working Papers at 1080 × 1920: the vertical-video frame for Reels, TikTok, Shorts and X.
+ * Always the light paper (or the ink and marker cards), whatever the viewer's theme: it is a
+ * picture, not a page. The engine (reels/engine/frame.js) writes the classes styled here.
+ *
+ * Words sit inside x 80–980, y 270–1250: inside every app's header, buttons and caption. Pictures
+ * may run past it. Nothing smaller than 40 px; headlines 90 px and up; one figure 140 px and up.
+ */
+
+.reel {
+  --paper: #f5f6f1;
+  --sheet: #fdfdfa;
+  --ink: #15191e;
+  --ink-2: #4b525b;
+  --ink-3: #737a83;
+  --rule: #cfd3c9;
+  --marker: #ffe24a;
+  --pen: #2440c4;
+  --flag: #c4382c;
+  --ok: #1d6f48;
+  --shadow: 0 2px 0 rgba(21, 25, 30, 0.06), 0 40px 80px -30px rgba(21, 25, 30, 0.5);
+  --drift: 0px;
+  color-scheme: light;
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--display);
+}
+
+/* ---------- Cards and their paper ---------- */
+
+.reel__stage {
+  position: absolute;
+  inset: 0;
+}
+.scene {
+  position: absolute;
+  inset: 0;
+  --fg: var(--ink);
+  --fg-2: var(--ink-2);
+  --mark: var(--marker);
+  --mark-ink: var(--ink);
+  color: var(--fg);
+  will-change: transform, clip-path;
+}
+.scene__bg {
+  position: absolute;
+  inset: 0;
+  background-color: var(--paper);
+  /* Ledger paper: one faint rule every 96 px, drifting up the whole film. */
+  background-image: repeating-linear-gradient(180deg, transparent 0 95px, rgba(21, 25, 30, 0.06) 95px 96px);
+  background-position: 0 var(--drift);
+}
+.scene__cam,
+.scene__frame {
+  position: absolute;
+  inset: 0;
+}
+.scene__cam {
+  transform-origin: 540px 836px;
+}
+.tone--ink {
+  --fg: var(--paper);
+  --fg-2: #b9bfc6;
+  --mark-ink: var(--ink);
+}
+.tone--ink .scene__bg {
+  background-color: var(--ink);
+  background-image: repeating-linear-gradient(180deg, transparent 0 95px, rgba(245, 246, 241, 0.06) 95px 96px);
+}
+.tone--marker {
+  --mark: var(--ink);
+  --mark-ink: var(--ink);
+}
+/* On the yellow card the marker is a heavy ink underline: the words never change color. */
+.tone--marker .hl {
+  background-position: 0 96%;
+  background-size: 0% 0.16em;
+}
+.tone--marker .scene__bg {
+  background-color: var(--marker);
+  background-image: repeating-linear-gradient(180deg, transparent 0 95px, rgba(21, 25, 30, 0.08) 95px 96px);
+}
+
+/* Words land one at a time; the marker swipes under the run that matters. */
+.w {
+  display: inline-block;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.hl {
+  background-image: linear-gradient(var(--mark), var(--mark));
+  background-repeat: no-repeat;
+  background-position: 0 78%;
+  background-size: 0% 0.84em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding: 0 0.06em;
+  margin: 0 -0.06em;
+}
+.hl .w--marked {
+  color: var(--mark-ink);
+}
+.w--still {
+  opacity: 1;
+}
+
+/* ---------- Headlines ---------- */
+
+.scene__box {
+  position: absolute;
+  left: 80px;
+  top: 372px;
+  width: 900px;
+}
+.scene__title {
+  margin: 0;
+  font-weight: 850;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.scene__head {
+  position: absolute;
+  margin: 0;
+  font-weight: 820;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+/* ---------- People ---------- */
+
+.people {
+  position: absolute;
+  overflow: visible;
+}
+.person {
+  fill: var(--fg);
+  opacity: 0.9;
+}
+.person--cut {
+  fill: var(--flag);
+}
+/* Days on a calendar: paper pages with an ink binding; the days that go turn red and fall. */
+.scene--people .person rect {
+  fill: var(--sheet);
+  stroke: var(--fg);
+  stroke-width: 2.5;
+}
+.scene--people .person .day__top {
+  fill: var(--fg);
+}
+.scene--people .person--cut rect {
+  stroke: var(--flag);
+}
+.scene--people .person--cut .day__top {
+  fill: var(--flag);
+}
+.people__label {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 26px 56px 30px;
+  background: var(--sheet);
+  color: var(--flag);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  white-space: nowrap;
+}
+.people__label b {
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.05em;
+}
+.people__label small {
+  font: 600 48px/1.1 var(--display);
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+/* ---------- One number ---------- */
+
+.count {
+  position: absolute;
+  left: 80px;
+  width: 900px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 28px;
+}
+.count__n {
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.055em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  transform-origin: 0 60%;
+  padding-right: 0.04em;
+}
+.count__n--up {
+  color: var(--flag);
+}
+.count__n--down {
+  color: var(--ok);
+}
+.tone--ink .count__n--up {
+  color: #ff6b5c;
+}
+.tone--ink .count__n--down {
+  color: #4fd18b;
+}
+.count__shops {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+.shop {
+  display: block;
+}
+.shop svg {
+  display: block;
+  overflow: visible;
+}
+.shop path {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+.shop--lit .shop__roof {
+  fill: var(--marker);
+  stroke: var(--fg);
+}
+.shop--lit .shop__body {
+  fill: var(--sheet);
+  stroke: var(--fg);
+}
+.shop--lit .shop__door {
+  fill: var(--fg);
+  stroke: var(--fg);
+}
+.count__line {
+  margin: 0;
+  font: 500 64px/1.12 var(--serif);
+  color: var(--fg);
+  text-wrap: balance;
+}
+
+/* ---------- Bars ---------- */
+
+.bars__rule {
+  position: absolute;
+  height: 6px;
+  margin-top: -3px;
+  background: var(--fg);
+  border-radius: 3px;
+}
+.bar {
+  position: absolute;
+  border-radius: 14px 14px 0 0;
+  background: var(--fg);
+}
+.bar--down {
+  background: var(--ok);
+}
+.bar--up {
+  background: var(--flag);
+}
+.bar__val {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.bar__val--down {
+  color: var(--ok);
+}
+.bar__val--up {
+  color: var(--flag);
+}
+.bar__label {
+  position: absolute;
+  transform: translateX(-50%);
+  text-align: center;
+  font: 700 50px/1.05 var(--display);
+  letter-spacing: -0.02em;
+}
+.bars__gapline {
+  position: absolute;
+  height: 0;
+  border-top: 6px dashed var(--fg);
+  transform-origin: 0 0;
+  opacity: 0;
+}
+.bars__hatch {
+  position: absolute;
+  border-radius: 14px 14px 0 0;
+  background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.55) 0 14px, transparent 14px 28px);
+  outline: 6px solid var(--ink);
+  outline-offset: -3px;
+  opacity: 0;
+}
+.bars__gap {
+  position: absolute;
+  padding: 14px 36px 16px;
+  border-radius: 999px;
+  background: var(--flag);
+  color: #fff;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  white-space: nowrap;
+  transform-origin: 50% 50%;
+  box-shadow: var(--shadow);
+  opacity: 0;
+}
+
+/* ---------- A page of the source ---------- */
+
+.doc {
+  position: absolute;
+  left: 130px;
+  width: 820px;
+  box-sizing: border-box;
+  padding: 56px 70px 70px;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  border-radius: 6px;
+}
+.doc__top {
+  display: flex;
+  justify-content: space-between;
+  font: 600 40px/1 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  padding-bottom: 22px;
+  border-bottom: 5px solid var(--ink);
+}
+.doc__title {
+  margin: 26px 0 34px;
+  font: 800 60px/1.05 var(--display);
+  letter-spacing: -0.03em;
+}
+.doc__ln {
+  display: block;
+  height: 20px;
+  margin: 0 0 22px;
+  border-radius: 4px;
+  background: #e2e5dc;
+}
+.doc__q {
+  margin: 30px 0 40px;
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+/* ---------- Someone's own words ---------- */
+
+.quote__mark {
+  position: absolute;
+  left: 60px;
+  top: 330px;
+  font: 700 380px/1 var(--serif);
+  color: var(--marker);
+  transform-origin: 30% 60%;
+}
+.quote__text {
+  position: absolute;
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.16;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.tone--ink .quote__text .hl {
+  color: var(--ink);
+}
+.quote__who {
+  position: absolute;
+  font: 600 44px/1.25 var(--mono);
+  letter-spacing: 0.02em;
+  color: var(--fg-2);
+}
+
+/* ---------- A timeline ---------- */
+
+.tl__n {
+  position: absolute;
+  left: 80px;
+  top: 380px;
+  width: 900px;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 30px;
+}
+.tl__n b {
+  font-size: 330px;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.06em;
+  font-variant-numeric: tabular-nums;
+}
+.tl__n span {
+  font: 800 110px/1 var(--display);
+  letter-spacing: -0.04em;
+}
+.tl__track,
+.tl__fill {
+  position: absolute;
+  height: 14px;
+  margin-top: -7px;
+  border-radius: 7px;
+}
+.tl__track {
+  background: var(--rule);
+}
+.tl__fill {
+  background: var(--fg);
+}
+.tl__tick {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  margin: -15px 0 0 -15px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 7px solid var(--rule);
+  box-sizing: border-box;
+}
+.tl__tick--on {
+  border-color: var(--fg);
+  background: var(--marker);
+}
+.tl__label {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  white-space: nowrap;
+}
+.tl__label--start {
+  transform: translateX(-10px);
+}
+.tl__label--end {
+  transform: translateX(-100%) translateX(10px);
+  align-items: flex-end;
+}
+.tl__label b {
+  font: 800 66px/1 var(--display);
+  letter-spacing: -0.03em;
+}
+.tl__label small {
+  font: 600 42px/1 var(--mono);
+  color: var(--fg-2);
+}
+
+/* ---------- What nobody published ---------- */
+
+.miss {
+  position: absolute;
+  left: 80px;
+  width: 900px;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 18px 30px 18px 44px;
+  box-sizing: border-box;
+  background: var(--sheet);
+  color: var(--ink);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+.miss__label {
+  font-weight: 760;
+  letter-spacing: -0.025em;
+  line-height: 1.02;
+}
+.miss__x {
+  flex: none;
+  width: 96px;
+  height: 96px;
+}
+.miss__x--tick path {
+  stroke: var(--ok) !important;
+}
+.miss__x--ask path {
+  stroke: var(--pen) !important;
+}
+.miss__x path {
+  fill: none;
+  stroke: var(--flag);
+  stroke-width: 15;
+  stroke-linecap: round;
+  stroke-dasharray: 110;
+  stroke-dashoffset: 110;
+}
+
+/* ---------- A camera counting a shelf ---------- */
+
+.scan {
+  position: absolute;
+  overflow: visible;
+}
+.scan__shelf {
+  fill: var(--ink-2);
+}
+.tone--ink .scan__shelf {
+  fill: #59616b;
+}
+.scan__item--a {
+  fill: #c9a27a;
+}
+.scan__item--b {
+  fill: #e9ebe4;
+  stroke: var(--ink-3);
+  stroke-width: 3;
+}
+.scan__item--c {
+  fill: #8d9aa8;
+}
+.scan__box rect {
+  fill: rgba(36, 64, 196, 0.06);
+  stroke: var(--pen);
+  stroke-width: 6;
+}
+.scan__box text {
+  font: 900 64px/1 var(--display);
+  fill: transparent;
+  text-anchor: middle;
+}
+.scan__box--wrong rect {
+  fill: rgba(196, 56, 44, 0.22);
+  stroke: var(--flag);
+  stroke-width: 8;
+}
+.scan__box--wrong text {
+  fill: var(--flag);
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 10px;
+}
+.scan__finder path {
+  fill: none;
+  stroke: var(--marker);
+  stroke-width: 14;
+  stroke-linecap: round;
+}
+.tone--paper .scan__finder path {
+  stroke: var(--ink);
+}
+
+/* ---------- The stamp ---------- */
+
+.slam {
+  position: absolute;
+  z-index: 5;
+  padding: 22px 46px 18px;
+  border: 12px solid var(--flag);
+  border-radius: 20px;
+  color: var(--flag);
+  font: 900 118px/1 var(--display);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  background: rgba(253, 253, 250, 0.92);
+  box-shadow: var(--shadow);
+  opacity: 0;
+}
+
+/* ---------- Older cards ---------- */
+
+.receipt {
+  position: absolute;
+  padding: 50px 58px 54px;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  font-family: var(--mono);
+  line-height: 1.4;
+  box-sizing: border-box;
+  transform: rotate(-0.6deg);
+}
+.receipt__line,
+.receipt__total {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  white-space: nowrap;
+}
+.receipt__total {
+  border-top: 6px solid var(--ink);
+  margin-top: 20px;
+  padding-top: 20px;
+  font-weight: 700;
+}
+
+/* ---------- The end card ---------- */
+
+.end__series {
+  position: absolute;
+  margin: 0;
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+.end__brand {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.end__name {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font: 800 60px/1 var(--display);
+  letter-spacing: -0.03em;
+  color: var(--fg);
+}
+.end__name svg {
+  width: 84px;
+  height: 84px;
+  flex: none;
+}
+.mark__tile {
+  fill: var(--ink);
+}
+.mark__m {
+  stroke: var(--paper);
+}
+.tone--ink .mark__tile {
+  fill: var(--paper);
+}
+.tone--ink .mark__m {
+  stroke: var(--ink);
+}
+.end__url {
+  font: 850 96px/1 var(--display);
+  letter-spacing: -0.04em;
+}
+.end__note {
+  position: absolute;
+  margin: 0;
+  font: 500 40px/1.3 var(--mono);
+  color: var(--fg-2);
+}
+
+/* ---------- Where the figure came from ---------- */
+
+.reel__src {
+  position: absolute;
+  z-index: 10;
+  left: 80px;
+  right: 100px;
+  top: 262px;
+  display: flex;
+}
+.reel .stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  font: 600 40px/1 var(--mono);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 14px 26px 12px 22px;
+  border: 3px solid currentColor;
+  border-radius: 999px;
+  background: var(--paper);
+}
+.reel .stamp::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.reel__src.tone--ink .stamp {
+  background: var(--ink);
+}
+.reel__src.tone--ink .stamp--claim,
+.reel__src.tone--ink .stamp--vendor {
+  color: #e8ebef;
+}
+.reel__src.tone--ink .stamp--filed {
+  color: #4fd18b;
+}
+.reel__src.tone--marker .stamp {
+  background: var(--marker);
+  color: var(--ink);
+}
+
+/* ---------- Captions: the words being said, three at a time ---------- */
+
+/* Under the stage, in the band every app leaves clear: ink type on the paper, the word being
+   said under the highlighter. On the ink card, paper type and the same marker. */
+.reel__cap {
+  position: absolute;
+  z-index: 10;
+  left: 90px;
+  width: 860px;
+  top: 1318px;
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.cap {
+  display: inline-block;
+  max-width: 860px;
+  color: var(--ink);
+  font: 850 78px/1.08 var(--display);
+  letter-spacing: -0.03em;
+  text-align: center;
+  transform-origin: 50% 60%;
+  text-shadow: 0 0 18px var(--paper), 0 0 6px var(--paper);
+}
+.cap__w {
+  border-radius: 6px;
+  padding: 0 0.07em;
+  margin: 0 -0.07em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.cap__w--on {
+  background: linear-gradient(transparent 14%, var(--marker) 14%, var(--marker) 92%, transparent 92%);
+  text-shadow: none;
+}
+.reel__cap.tone--ink .cap {
+  color: var(--paper);
+  text-shadow: 0 0 18px var(--ink), 0 0 6px var(--ink);
+}
+.reel__cap.tone--ink .cap__w--on {
+  color: var(--ink);
+}
+.reel__cap.tone--marker .cap {
+  text-shadow: none;
+}
+.reel__cap.tone--marker .cap__w--on {
+  background: linear-gradient(transparent 14%, var(--ink) 14%, var(--ink) 92%, transparent 92%);
+  color: var(--marker);
+}
+
+/* Safe-zone guides, for proofs only: what each app covers, shaded. */
+.reel--guides::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  background:
+    linear-gradient(rgba(196, 56, 44, 0.16), rgba(196, 56, 44, 0.16)) 0 0 / 100% 250px no-repeat,
+    linear-gradient(rgba(196, 56, 44, 0.16), rgba(196, 56, 44, 0.16)) 0 100% / 100% 440px no-repeat,
+    linear-gradient(rgba(196, 56, 44, 0.16), rgba(196, 56, 44, 0.16)) 100% 900px / 120px 350px no-repeat;
+  outline: 3px dashed rgba(196, 56, 44, 0.5);
+  outline-offset: -3px;
+}

@@ -1,0 +1,29 @@
+{
+  "name": "finished-work-waits",
+  "brand": "chief",
+  "made": "2026-11-30",
+  "seconds": 25.64,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/finished-work-waits.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/finished-work-waits.jpg",
+  "coverMs": 4279,
+  "page": "https://letchief.work/",
+  "hook": "Nothing goes out until someone says yes.",
+  "test": {
+    "exp": "C1",
+    "arm": "how-it-works"
+  },
+  "captions": {
+    "instagram": "In Chief, an AI agent’s finished work waits for a person to say yes. You ask an agent in a channel, the way you’d ask a coworker. It becomes a task on the board, and when the agent is done the work waits in Needs review until someone approves it or sends it back.\n\nHanding work to AI? Make it wait for your yes. The workspace in the video is our example.\n\nletchief.work\n\n#smallbusiness #aiagents #operations",
+    "tiktok": "In Chief, an AI agent’s finished work waits for a person to say yes. You ask an agent in a channel, the way you’d ask a coworker. It becomes a task on the board, and when the agent is done the work waits in Needs review until someone approves it or sends it back. Handing work to AI? Make it wait for your yes. The workspace in the video is our example. letchief.work #smallbusiness #aiagents #operations",
+    "facebook": "In Chief, an AI agent’s finished work waits for a person to say yes. You ask an agent in a channel, the way you’d ask a coworker. It becomes a task on the board, and when the agent is done the work waits in Needs review until someone approves it or sends it back.\n\nHanding work to AI? Make it wait for your yes. The workspace in the video is our example.\n\nhttps://letchief.work/?utm_source=facebook&utm_medium=video&utm_campaign=finished-work-waits",
+    "linkedin": "In Chief, an AI agent’s finished work waits for a person to say yes. You ask an agent in a channel, the way you’d ask a coworker. It shows up on the board with who asked and who’s doing it. When the agent is done, nothing is sent: the work waits in Needs review until someone on your team approves it or sends it back with a note, and the task keeps a record of who said yes. The workspace in the video is our example, Harbor & Co.\n\nhttps://letchief.work/?utm_source=linkedin&utm_medium=video&utm_campaign=finished-work-waits",
+    "x": "In Chief, an AI agent’s finished work waits for a person to say yes. You ask in a channel, it becomes a task, and nothing goes out until someone approves it. Example workspace.",
+    "youtube_title": "In Chief, an AI agent’s finished work waits for a person to say yes.",
+    "youtube_description": "In Chief, an AI agent’s finished work waits for a person to say yes. You ask an agent in a channel, the way you’d ask a coworker. It becomes a task on the board, and when the agent is done the work waits in Needs review until someone approves it or sends it back.\n\nHanding work to AI? Make it wait for your yes. The workspace in the video is our example.\n\nhttps://letchief.work/?utm_source=youtube&utm_medium=video&utm_campaign=finished-work-waits"
+  },
+  "tags": [
+    "smallbusiness",
+    "aiagents",
+    "operations"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "hand-it-a-mistake",
+  "brand": "chief",
+  "made": "2026-11-30",
+  "seconds": 21.17,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/hand-it-a-mistake.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/hand-it-a-mistake.jpg",
+  "coverMs": 2978,
+  "page": "https://letchief.work/blog/ai-quality-checks-make-the-old-mistake-fail",
+  "hook": "Hand it a mistake first.",
+  "test": {
+    "exp": "C1",
+    "arm": "practice"
+  },
+  "captions": {
+    "instagram": "Before I trust an AI to check our work, I hand it a mistake. When a bug stopped part of our app from starting, our engineer agent fixed it and then added a test that rebuilds the old bug on purpose and expects to catch it. It runs on every change now.\n\nTrusting an AI to review work? Show it one example you know is wrong first.\n\nletchief.work\n\n#smallbusiness #aiagents #qualitycontrol",
+    "tiktok": "Before I trust an AI to check our work, I hand it a mistake. When a bug stopped part of our app from starting, our engineer agent fixed it and then added a test that rebuilds the old bug on purpose and expects to catch it. It runs on every change now. Trusting an AI to review work? Show it one example you know is wrong first. letchief.work #smallbusiness #aiagents #qualitycontrol",
+    "facebook": "Before I trust an AI to check our work, I hand it a mistake. When a bug stopped part of our app from starting, our engineer agent fixed it and then added a test that rebuilds the old bug on purpose and expects to catch it. It runs on every change now.\n\nTrusting an AI to review work? Show it one example you know is wrong first.\n\nhttps://letchief.work/blog/ai-quality-checks-make-the-old-mistake-fail?utm_source=facebook&utm_medium=video&utm_campaign=hand-it-a-mistake",
+    "linkedin": "Before I trust an AI to check our work, I hand it a mistake. When a bug stopped part of our app from starting, our engineer agent fixed it, then added a test that rebuilds the old bug on purpose and expects to catch it. Our reviewer agent merged it, and it runs on every change. You don’t need software for the lesson: before you trust any AI check, a quote review, a stock report, give it one example you know is wrong and see if it says so.\n\nhttps://letchief.work/blog/ai-quality-checks-make-the-old-mistake-fail?utm_source=linkedin&utm_medium=video&utm_campaign=hand-it-a-mistake",
+    "x": "Before I trust an AI to check our work, I hand it a mistake. Our engineer agent fixed a bug, then added a test that rebuilds it on purpose and expects to catch it.",
+    "youtube_title": "Before I trust an AI to check our work, I hand it a mistake.",
+    "youtube_description": "Before I trust an AI to check our work, I hand it a mistake. When a bug stopped part of our app from starting, our engineer agent fixed it and then added a test that rebuilds the old bug on purpose and expects to catch it. It runs on every change now.\n\nTrusting an AI to review work? Show it one example you know is wrong first.\n\nhttps://letchief.work/blog/ai-quality-checks-make-the-old-mistake-fail?utm_source=youtube&utm_medium=video&utm_campaign=hand-it-a-mistake"
+  },
+  "tags": [
+    "smallbusiness",
+    "aiagents",
+    "qualitycontrol"
+  ]
+}
