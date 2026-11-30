@@ -1,0 +1,35 @@
+# What the daily writer reads, copied into the repository each morning (its cloud session can reach
+# GitHub but not the open web): every Chief blog post in full, and the posting desk's report for
+# Chief (which reels each account has, with their numbers). Runs half an hour before the writer.
+name: inputs
+on:
+  schedule:
+    - cron: "30 12 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: inputs
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The blog and the desk
+        run: |
+          mkdir -p inputs/blog
+          curl -fsS https://letchief.work/api/blog/entries -o inputs/blog/index.json
+          for slug in $(jq -r '.[].slug' inputs/blog/index.json); do
+            curl -fsS "https://letchief.work/api/blog/entries/$slug" -o "inputs/blog/$slug.json" || echo "::warning::could not read $slug"
+          done
+          curl -fsS "https://watchful-pheasant-752.convex.site/social?brand=chief" -o inputs/social.json || echo '{}' > inputs/social.json
+      - name: Commit
+        run: |
+          git config user.name "Gregory Hill"
+          git config user.email "59191663+gregoryehill@users.noreply.github.com"
+          git add -A inputs
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Inputs: the blog and the desk, $(date -u +%F)"
+          for attempt in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

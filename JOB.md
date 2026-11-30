@@ -32,14 +32,15 @@ delete the spec and its held record and say why.
 ## 1. How many
 
 The desk posts Chief's reels at its own hours. Count reels on the shelf (`shelf/index.json`) that no
-account has yet: names with no posts at `https://watchful-pheasant-752.convex.site/social?brand=chief`
-(plain `curl`; if it lists no posts at all, count every shelf reel as unposted), plus specs not yet
+account has yet: names with no posts in `inputs/social.json` (the desk's report, copied in each morning
+at 12:30 UTC by the `inputs` workflow; if it lists no posts at all, count every shelf reel as unposted), plus specs not yet
 filmed and held specs. Write enough to bring that to six, and no more than two in a run.
 
 ## 2. Choose the stories
 
-From the Chief blog (`curl -s https://letchief.work/api/blog/entries`, then
-`/api/blog/entries/<slug>` for one post), newest first, not already a reel (check the `article` of
+From the Chief blog, copied in each morning: `inputs/blog/index.json` lists the posts and
+`inputs/blog/<slug>.json` holds each one in full (your session can reach GitHub but not the web, so
+read these, not the site). Newest first, not already a reel (check the `article` of
 each spec). A good Chief reel is one of three kinds, the arms of the running test `C1`:
 
 - **how-it-works**: one thing Chief does, shown in the app (a channel, the board, Needs review, an
