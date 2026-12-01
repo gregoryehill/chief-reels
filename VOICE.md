@@ -80,7 +80,7 @@ the page, the app), it doesn't go out.
 future of work", "let's dive in", "here's the thing", "did you know", "buckle up", "this changes
 everything", "follow for more", "delve", "landscape", "robust", "pivotal", "a testament to", a
 question the post answers itself, three-item lists in more than one sentence, a sentence with no
-verb, exclamation marks, any emoji (the 🦮 mark is the logo, not punctuation). Hashtags: at most
+verb, exclamation marks, any emoji (the mark is the guide-dog image, never an emoji). Hashtags: at most
 three on Instagram and TikTok (reel captions), none on X, LinkedIn or Facebook.
 
 ## Privacy
@@ -104,8 +104,9 @@ brief in a quote block. One link to an earlier post where it genuinely helps. En
 "what we did / what we learned" scaffolding, no dated release notes.
 
 **X (@letchiefwork).** One to three sentences, 280 characters at most, no link (the desk can't post
-links on X), the post's share card as the picture. The hook is the true thing, said plainly. It has to
-make sense to someone who will never click.
+links on X). The hook is the true thing, said plainly. It has to make sense to someone who will never
+click. The picture is a **takeaway card**: the post's one useful thing (a brief to copy, a checklist,
+a before and after, a rule) that's worth saving on its own. Post and card each stand alone.
 
 **LinkedIn (the Chief page).** Three to six short paragraphs with a blank line between them. The hook
 alone on the first line. Then what happened or how it works, the limit, and the practice. The last
@@ -144,11 +145,17 @@ Chief looks like its homepage: warm paper, warm ink, one blue.
 
 - **Type:** Fraunces (semibold) for headlines, with at most one word in blue italics; Inter for
   everything else; JetBrains Mono only for code. Sentence case everywhere.
-- **The mark:** 🦮 next to "Chief" in Inter semibold. Not a "C" tile, not a robot.
-- **Share cards** (1200 × 630, `apps/web/src/lib/og-card.tsx`): paper background, the mark top left,
+- **The mark:** the guide dog (orange, white harness; `apps/web/public/chief-logo-square.png`) next to
+  "Chief" in Inter semibold. Never an emoji, a "C" tile or a robot.
+- **Share cards** (1200 × 630, `apps/web/src/lib/og-card.tsx`): paper background, the dog top left,
   a small blue uppercase kicker ("Founder's Log"), the headline in Fraunces, a quiet footer line
   (letchief.work, byline, date), a blue stripe along the bottom. Every blog post gets its own at
-  `/blog/<slug>/opengraph-image`; that is also the picture on its X posts.
+  `/blog/<slug>/opengraph-image`; LinkedIn and Facebook show it under the link.
+- **Takeaway cards** (1200 × 1200, `apps/web/src/lib/takeaway-card.tsx`, served at
+  `/api/social/card/<post id>.png`): the picture on X posts. Paper, a blue uppercase kicker for the
+  kind, the heading in Fraunces, the lines in Inter large enough to read on a phone (a white sheet with
+  a blue edge for a brief, boxes for a checklist, sand and blue panels for before and after), the dog
+  and letchief.work small in the bottom corner. Nothing that looks like a link preview or a button.
 - **Images:** the real app, or the homepage's Harbor & Co. example drawn in the app's own surfaces
   (white cards, status dots, initials avatars). No stock photos, no AI-generated people or offices,
   no glowing brains, robots or circuit boards, no dark gradient hero cards, no cyan gradients.
