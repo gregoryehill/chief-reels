@@ -116,6 +116,13 @@ async function samples(file: string): Promise<Float32Array> {
 /** Number words, left out when a take is checked: the transcript writes "1,100" for "eleven hundred". */
 const NUMBER_WORDS = new Set('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion point percent dollars'.split(' '))
 
+/**
+ * Words the transcript spells its own way though the voice said them right: a worker's name heard as
+ * the common spelling ("Crier" comes back "Cryer"), "OK" as "okay". Both the script and the transcript
+ * are read through this, so a take is only failed for words actually said wrong.
+ */
+const SOUNDS_LIKE: Record<string, string> = { cryer: 'crier', okay: 'ok', harold: 'herald', gage: 'gauge', loyd: 'lloyd' }
+
 /** Words that differ between two lists: insertions, deletions and substitutions. */
 function distance(a: string[], b: string[]): number {
   let prev = Array.from({ length: b.length + 1 }, (_, j) => j)
@@ -155,6 +162,7 @@ async function narrate(): Promise<Word[]> {
         .replace(/[^a-z0-9' ]+/g, ' ')
         .split(/\s+/)
         .filter((w) => w && !/\d/.test(w) && !NUMBER_WORDS.has(w))
+        .map((w) => w.replace(/^(.*?)('s)?$/, (_, stem: string, s = '') => (SOUNDS_LIKE[stem] ?? stem) + s))
     const script = said(text)
     /** A request, tried again after a pause when the account is busy (429). */
     const ask = async (url: string, init: RequestInit): Promise<Response> => {
@@ -338,7 +346,13 @@ function guess(): Word[] {
 }
 
 const silent = args.includes('--silent')
-const words = silent ? guess() : await narrate()
+// A script no take reads right is held like a failed film, so the writer sees why and rewrites it.
+const words = silent
+  ? guess()
+  : await narrate().catch((error: Error) => {
+      if (args.includes('--publish') && !existsSync(resolve(brand.publish.dir, `${name}.json`))) hold(brand, name, 'film', [error.message])
+      throw error
+    })
 
 // When each beat appears: a little before its first word, the first at once. A beat with nothing
 // to say (the end card) comes a breath after the last word and holds a little longer.
