@@ -5,7 +5,6 @@
  * large enough to read on a phone. Words sit inside x 80–980, y 270–1250, nothing under 34 px.
  */
 
-@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@400;500;600;700;800&display=swap");
 
 .reel {
   --paper: #fbfaf7;

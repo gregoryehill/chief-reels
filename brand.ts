@@ -12,7 +12,7 @@ export const brand: Brand = {
   id: 'chief',
   name: 'Chief',
   site: 'https://letchief.work',
-  css: [resolve(here, 'design/reel.css'), resolve(here, 'design/chief.css')],
+  css: [resolve(here, 'design/fonts.css'), resolve(here, 'design/reel.css'), resolve(here, 'design/chief.css')],
   // The working dog from the site's logo (apps/web/public/chief-logo-square.png).
   mark: `<img class="mark__img" alt="" src="data:image/png;base64,${readFileSync(resolve(here, 'chief-logo.png')).toString('base64')}">`,
   address: 'letchief.work',
