@@ -72,10 +72,10 @@ delete the spec and its held record and say why.
 
 ## 1. How many
 
-The desk posts Chief's reels at its own hours. Count reels on the shelf (`shelf/index.json`) that no
+The desk posts Chief's reels three times a day: 8:00, 12:30 and 17:00 Central. Count reels on the shelf (`shelf/index.json`) that no
 account has yet: names with no posts in `inputs/social.json` (the desk's report, copied in each morning
 at 12:30 UTC by the `inputs` workflow; if it lists no posts at all, count every shelf reel as unposted),
-plus specs not yet filmed and held specs. Write enough to bring that to six, and no more than two in a
+plus specs not yet filmed and held specs. Write enough to bring that to six, and no more than three in a
 run.
 
 ## 2. Choose the stories

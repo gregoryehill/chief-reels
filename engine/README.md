@@ -21,6 +21,7 @@ bun engine/due.ts                                        # the specs the camera 
 bun engine/film.ts <name> --stills                       # the real thing, with a contact sheet (two frames a second)
 bun engine/film.ts <name> --sound-only                   # lay the sound again on the picture already filmed
 bun engine/film.ts <name> --publish                      # also writes <publish.dir>/<name>.{mp4,jpg,json} and index.json
+bun engine/recaption.ts <name>                           # rewrite a shelf reel's captions from its spec's copy, no refilm
 ```
 
 `<name>` is a file in the brand's `specs` folder (`.ts` exporting `reel`, or plain `.json`). The key

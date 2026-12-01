@@ -70,7 +70,7 @@ export const reel: ReelSpec = {
     ask: 'Grow your business without hiring. Get your team at letchief.work. The setup call is free.',
     linkedin:
       'An example from a three-person ceramics shop. Ledger, the AI employee who keeps the books, sent the reminders before the owner was up, and Hartley Supply paid $1,240 by lunch. One client asked for new payment terms, and Ledger left that decision for the owner. Ledger is one of 15 workers on Chief’s ready-made team, set up with you on a free 30-minute call.',
-    x: 'An example from a three-person ceramics shop: Hartley Supply paid $1,240 by lunch, and the one client asking for new terms went to the owner.',
+    x: 'An example from a three-person ceramics shop: Hartley Supply paid $1,240 by lunch, and the one client asking for new terms went to the owner. The setup call is free.',
     tags: ['smallbusiness', 'invoicing', 'bookkeeping'],
   },
 }

@@ -65,8 +65,8 @@ export const reel: ReelSpec = {
     more: 'An example: a three-person ceramics shop. As a Trainee, Beacon ran every customer reply by the owner first. After a month of replies she never had to change, she moved Beacon to Junior: now Beacon drafts every reply, and refunds over $200 still wait for her.',
     ask: 'Start your AI employees as trainees and promote them as they earn it. The setup call is free at letchief.work.',
     linkedin:
-      'An example from a three-person ceramics shop. Beacon, the customer support worker on Chief’s AI team, started as a Trainee: every reply waited for the owner’s go. After a month in which she never had to change one, she promoted Beacon to Junior, so Beacon now drafts every reply and she checks it before it goes. Refunds over $200 still wait for her. Every worker on Chief has a level you set, and you can change it any time.',
-    x: 'An example from a ceramics shop: every reply waited for the owner’s go, until a month of replies she never changed. Now Beacon drafts them all, and refunds over $200 still wait for her.',
+      'An example from a three-person ceramics shop. Beacon, the customer support worker on Chief’s AI team, started as a Trainee: every reply waited for the owner’s go. After a month in which she never had to change one, she promoted Beacon to Junior, so Beacon now drafts every reply and she checks it before it goes. Refunds over $200 still wait for her. Every worker on Chief has a level you set, and we set up your team with you on a free 30-minute call.',
+    x: 'An example from a ceramics shop: every reply waited for the owner’s go, until she stopped changing them. Now Beacon drafts them all. The setup call is free.',
     tags: ['smallbusiness', 'customersupport', 'customerservice'],
   },
 }

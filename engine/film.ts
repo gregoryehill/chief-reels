@@ -29,6 +29,7 @@ import { dirname, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { chromium } from 'playwright-core'
 
+import { captionProblems, captionsFor } from './captions'
 import { hold, release } from './held'
 import { effects, type Mark, RATE, wav } from './score'
 import type { Brand, ReelSpec } from './types'
@@ -96,36 +97,9 @@ async function run(cmd: string[], input?: Uint8Array): Promise<{ text: string; b
 // ---------- The words: what is said and what goes under the post ----------
 
 const copy = reel.copy
-// Every platform's link: utm_source=<platform>&utm_medium=video&utm_campaign=<reel name>.
-const tagged = (url: string, source: string): string => {
-  const link = new URL(url)
-  link.searchParams.set('utm_source', source)
-  link.searchParams.set('utm_medium', 'video')
-  link.searchParams.set('utm_campaign', name)
-  return link.toString()
-}
-const tagCounts = { instagram: 5, tiktok: 4, linkedin: 3, youtube: 3, ...brand.hashtags }
-const hashtags = (most: number): string =>
-  copy.tags
-    .slice(0, most)
-    .map((tag) => `#${tag.replace(/^#/, '')}`)
-    .join(' ')
-const captions = {
-  instagram: `${copy.opening} ${copy.more}\n\n${copy.ask}\n\n${brand.address}\n\n${hashtags(tagCounts.instagram)}`.trim(),
-  tiktok: `${copy.opening} ${copy.more} ${copy.ask} ${brand.address} ${hashtags(tagCounts.tiktok)}`.trim(),
-  facebook: `${copy.opening} ${copy.more}\n\n${copy.ask}\n\n${tagged(reel.article, 'facebook')}`,
-  linkedin: `${copy.opening} ${copy.linkedin}\n\n${tagged(reel.article, 'linkedin')}\n\n${hashtags(tagCounts.linkedin)}`.trim(),
-  x: `${copy.opening} ${copy.x}`,
-  youtube_title: copy.youtubeTitle ?? copy.opening,
-  youtube_description: `${copy.opening} ${copy.more}\n\n${copy.ask}\n\n${tagged(reel.article, 'youtube')}\n\n${hashtags(tagCounts.youtube)}`.trim(),
-}
-// The posting desk depends on these; a reel that breaks them is not filmed.
-const problems: string[] = []
-if (copy.opening.length > 100) problems.push(`the opening is ${copy.opening.length} characters; 100 at most`)
-if (captions.x.length > 280) problems.push(`the X post is ${captions.x.length} characters; 280 at most`)
-if (/https?:|#/.test(captions.x)) problems.push('the X post has a link or a hashtag')
-if (captions.youtube_title.length > 100) problems.push(`the YouTube title is ${captions.youtube_title.length} characters; 100 at most`)
-if (!captions.youtube_title.startsWith(copy.opening.slice(0, 48))) problems.push('the YouTube title does not start with the opening')
+// Every platform's words and link (engine/captions.ts); the posting desk depends on them.
+const captions = captionsFor(brand, reel, name)
+const problems: string[] = captionProblems(reel, captions)
 for (const [i, beat] of reel.beats.entries()) {
   if (beat.show.kind === 'worker' && !brand.team?.[beat.show.who]) problems.push(`beat ${i + 1} shows "${beat.show.who}", who is not on the brand's team`)
 }
