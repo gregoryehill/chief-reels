@@ -64,6 +64,8 @@ Transcribing the take back is the quickest way to catch a misread word:
 | `voice` | ElevenLabs voice id and model; `speed` (the model's, up to 1.2), `tempo` (the take sped up again, pitch kept), `gap` (the longest pause left, seconds) |
 | `music`, `score` | A licensed track, if there is one. Without it the engine writes its own (`score.ts`): `bpm`, `key`, and `level` in dB under the voice |
 | `specs`, `out` | Where specs are read and work is kept |
+| `cta`, `badge` | A line under the end card's address (what to do there); the badge beside an AI's name in a `chat` (default "Agent") |
+| `team` | The brand's named workers: `{ Name: { role, portrait, face } }`, absolute paths to square images. A `worker` scene shows one; a `chat` message from one gets their face |
 | `publish` | Where `--publish` writes, and the address those files are served at; `held`, where held reels are recorded; `sheets`, where each film's contact sheet is kept |
 
 Models at Work's stylesheets are `design/tokens.css` and `design/reel.css`; copy `reel.css` and
@@ -98,7 +100,8 @@ the beat's `say` that starts with it (`"payroll"`), the nth (`"million#2"`), or 
 | `timeline` | A line drawn from one date to another while a counter runs; a stamp at the end | `from: {label, sub}`, `to: {label, sub}`, `count`, `unit`, `slam` |
 | `missing` | What nobody published: rows crossed out as they're named, then the stamp | `head`, `items: [{label, on}]`, `slam: {text, on}` |
 | `scan` | A camera sweeping a shelf, boxes on every item; with `wrong`, that many go red at the cue | `head`, `hl`, `wrong`, `on` |
-| `end` | Silent: the series, the brand and its address | `text` |
+| `worker` | One of the brand's named workers (`brand.team`): portrait, name and role; their updates landing one by one (a time, the words, a status chip); with no updates the portrait large; a level chip that changes at `promote.on` | `who`, `head`, `hl`, `updates: [{time, text, status, on}]`, `level`, `promote: {to, on}` |
+| `end` | Silent: the series, the brand, its address and the brand's `cta` | `text` |
 
 `head`, `fig` and `receipt` (the first engine's cards) still film. A card whose words are the words
 being said gets no caption; a caption that would only repeat what's on the card is dropped.

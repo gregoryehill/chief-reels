@@ -49,6 +49,15 @@ export interface Brand {
   publish: { dir: string; base: string; held?: string; sheets?: string }
   /** How many of the spec's tags each platform's caption carries (default 5, 4, 3, 3). */
   hashtags?: { instagram?: number; tiktok?: number; linkedin?: number; youtube?: number }
+  /** A line under the end card's address, saying what to do there: "Free 30-minute setup call". */
+  cta?: string
+  /** The badge beside an AI's name in a `chat` scene (default "Agent"). */
+  badge?: string
+  /**
+   * The brand's named characters, for the `worker` scene and for chat avatars: each one's role and
+   * portrait (an absolute path to a square image; `face`, head and shoulders, for small avatars).
+   */
+  team?: Record<string, { role: string; portrait: string; face?: string }>
 }
 
 /**
@@ -126,6 +135,21 @@ export type Show =
   | { kind: 'board'; head?: string; hl?: string; title: string; who: string; steps?: string[]; from?: number; on?: Cue[] }
   /** A draft waiting for a person: the approve button is pressed at the cue, then `result` shows. */
   | { kind: 'approve'; head?: string; hl?: string; label: string; title: string; body?: string; yes?: string; no?: string; result?: string; on?: Cue }
+  /**
+   * One of the brand's named workers (`who`, a key of `brand.team`): their portrait, name and role,
+   * and their updates landing one by one at their cues (a time, what they did, a status chip).
+   * Without updates the portrait is shown large. `level` is a chip under the role; `promote`
+   * changes it at its cue, with a thud: Trainee → Junior.
+   */
+  | {
+      kind: 'worker'
+      who: string
+      head?: string
+      hl?: string
+      level?: string
+      promote?: { to: string; on?: Cue }
+      updates?: { time?: string; text: string; status?: 'done' | 'sent' | 'posted' | 'scheduled' | 'needs-you'; on?: Cue }[]
+    }
   /** The last card, silent: the series, the brand and its address. */
   | { kind: 'end'; text?: string }
 

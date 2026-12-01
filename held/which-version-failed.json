@@ -1,9 +1,0 @@
-{
-  "name": "which-version-failed",
-  "spec": "d5e94c8e0588e268b98f856ea476a8d848fe4b95d2f96a77dc82f8d6adeaf8c7",
-  "stage": "film",
-  "at": "2026-12-01T02:21:41.808Z",
-  "problems": [
-    "nothing moves for 4.3 s from 0.0 s; four at most"
-  ]
-}

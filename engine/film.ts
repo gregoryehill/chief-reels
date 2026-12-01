@@ -126,6 +126,9 @@ if (captions.x.length > 280) problems.push(`the X post is ${captions.x.length} c
 if (/https?:|#/.test(captions.x)) problems.push('the X post has a link or a hashtag')
 if (captions.youtube_title.length > 100) problems.push(`the YouTube title is ${captions.youtube_title.length} characters; 100 at most`)
 if (!captions.youtube_title.startsWith(copy.opening.slice(0, 48))) problems.push('the YouTube title does not start with the opening')
+for (const [i, beat] of reel.beats.entries()) {
+  if (beat.show.kind === 'worker' && !brand.team?.[beat.show.who]) problems.push(`beat ${i + 1} shows "${beat.show.who}", who is not on the brand's team`)
+}
 if (problems.length) throw new Error(`${name}: ${problems.join('; ')}`)
 
 // ---------- The voice ----------
@@ -492,8 +495,19 @@ if (soundOnly) {
     for (const sheet of brand.css) await page.addStyleTag({ url: pathToFileURL(sheet).href })
     await page.waitForLoadState('networkidle')
     await page.evaluate(() => (window as unknown as { reelReady: () => Promise<boolean> }).reelReady())
-    const plan = { beats, captions: lines, guides: args.includes('--guides'), brand: { name: brand.name, address: brand.address, series: brand.series ?? '', mark: brand.mark ?? '' } }
+    // The brand's workers as the page can load them: portraits by file address, in the frame's own folder tree.
+    const team = Object.fromEntries(
+      Object.entries(brand.team ?? {}).map(([who, w]) => [who, { role: w.role, portrait: pathToFileURL(w.portrait).href, face: pathToFileURL(w.face ?? w.portrait).href }]),
+    )
+    const plan = {
+      beats,
+      captions: lines,
+      guides: args.includes('--guides'),
+      brand: { name: brand.name, address: brand.address, series: brand.series ?? '', mark: brand.mark ?? '', cta: brand.cta ?? '', badge: brand.badge ?? 'Agent', team },
+    }
     await page.evaluate((given) => (window as unknown as { reelLoad: (p: unknown) => void }).reelLoad(given), plan)
+    // Every picture decoded before the first frame is taken, so no portrait arrives late or blank.
+    await page.evaluate(() => Promise.all([...document.images].map((img) => img.decode().catch(() => undefined))))
     marks = await page.evaluate(() => (window as unknown as { reelEvents: () => Mark[] }).reelEvents())
     await Bun.write(resolve(work, 'marks.json'), JSON.stringify(marks))
     // The layout, looked at where a viewer reads: each card once everything on it has landed, and

@@ -362,3 +362,169 @@
 .bar__val--up { color: var(--pen); }
 .tone--ink .bar--up { background: #8fb0ff; }
 .tone--ink .bar__val--up { color: #8fb0ff; }
+
+/* ---------- A worker: the homepage's crew card made large ---------- */
+/* The portrait on its warm tile, the name in Inter semibold, the role in Ink 2, then the updates. */
+.wk {
+  padding: 44px 48px 40px;
+}
+.wk__top {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.wk__pic {
+  width: 250px;
+  height: 250px;
+  border-radius: 32px;
+  overflow: hidden;
+  background: #e9b45f;
+}
+.wk__pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 16%;
+  transform-origin: 50% 30%;
+}
+.wk__name {
+  font: 700 86px/1.02 var(--ui);
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.wk__role {
+  margin-top: 12px;
+  font: 500 48px/1.15 var(--ui);
+  color: var(--ink-2);
+}
+.wk__lvl {
+  display: inline-grid;
+  margin-top: 22px;
+}
+.wk__lvl-old,
+.wk__lvl-new {
+  grid-area: 1 / 1;
+  justify-self: start;
+  padding: 12px 26px 14px;
+  border-radius: 999px;
+  font: 700 42px/1 var(--ui);
+  white-space: nowrap;
+}
+.wk__lvl-old {
+  background: #f1eee9;
+  color: var(--ink-2);
+}
+.wk__lvl-new {
+  background: var(--pen);
+  color: #ffffff;
+  opacity: 0;
+  transform-origin: 0 50%;
+}
+.wk__ups {
+  margin-top: 30px;
+  border-top: 2px solid var(--rule);
+}
+.wk__up {
+  padding: 28px 0 6px;
+  opacity: 0;
+}
+.wk__up + .wk__up {
+  border-top: 2px solid #f2eee8;
+  margin-top: 22px;
+}
+.wk__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.wk__time {
+  font: 700 42px/1 var(--ui);
+  color: var(--pen);
+  font-variant-numeric: tabular-nums;
+}
+.wk__text {
+  margin-top: 14px;
+  font: 500 58px/1.22 var(--ui);
+  letter-spacing: -0.012em;
+  color: var(--ink);
+}
+.st {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 24px 12px;
+  border-radius: 999px;
+  font: 700 38px/1 var(--ui);
+  white-space: nowrap;
+}
+.st .dot {
+  width: 18px;
+  height: 18px;
+}
+.st--done,
+.st--sent,
+.st--posted { background: var(--ok-soft); color: var(--ok); }
+.st--scheduled { background: var(--pen-soft); color: var(--pen); }
+.st--needs-you { background: var(--needs-soft); color: var(--needs); }
+
+/* Without updates: the portrait large, the name and role under it. */
+.wk--big {
+  padding: 56px 56px 52px;
+}
+.wk--big .wk__top {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  gap: 34px;
+}
+.wk--big .wk__pic {
+  width: 500px;
+  height: 500px;
+  border-radius: 44px;
+}
+.wk--big .wk__pic img {
+  object-position: 50% 30%;
+}
+.wk--big .wk__name {
+  font-size: 104px;
+}
+.wk--big .wk__role {
+  font-size: 54px;
+}
+.wk--big .wk__lvl {
+  justify-self: center;
+}
+.wk--big .wk__lvl-old,
+.wk--big .wk__lvl-new {
+  justify-self: center;
+  padding: 14px 34px 16px;
+  font-size: 52px;
+  transform-origin: 50% 50%;
+}
+
+/* A named worker's own face in a chat, instead of initials. */
+.av--face {
+  overflow: hidden;
+  background: #e9b45f;
+}
+.av--face img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The end card's last line: what to do at the address. */
+.end__cta {
+  position: absolute;
+  font: 600 54px/1.2 var(--ui);
+  letter-spacing: -0.01em;
+  color: var(--fg-2, var(--ink-2));
+}
+.end__cta-line {
+  display: block;
+  white-space: nowrap;
+}

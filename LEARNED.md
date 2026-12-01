@@ -3,10 +3,17 @@
 Kept by the daily reels writer (JOB.md, section 0). The weekly review overrules it; Gregory's
 FEEDBACK.md overrules both.
 
+From December 1, 2026 every reel stars one of the 15 named workers and is one of five pillars, the
+arms of test `C2`: `job-story` (a worker does one job for an example business, and what it changed),
+`promotion` (a worker moves up a level on one job), `staffing` (Chief as a staffing agency),
+`product-fact` (one plain fact from the homepage), `founder` (Gregory's published story). Rank by
+visits that reached `/inquire`, then visits, shares, engagement and views. Rows from before then
+(arms how-it-works, story, practice; reels in `retired/`) stay for the record but don't set rules.
+
 ## Reels
 
-| Reel | Date | Arm | Hook | Seconds | X views / eng / visits | LinkedIn views / eng / visits | Facebook views / eng / visits |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| Reel | Date | Arm | Star | Hook | Seconds | X views / eng / visits | LinkedIn views / eng / visits | Facebook views / eng / visits |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ## Lessons
 
@@ -14,6 +21,9 @@ FEEDBACK.md overrules both.
 
 ## Next
 
-Rotate the arms evenly until each has three measured reels.
+2026-12-01: new pillars. Job-story and promotion reels two times in three until every arm has three
+measured reels; rotate the star across the five teams.
+
+(Before December 1: rotate the arms evenly until each has three measured reels.)
 
 2026-12-01: nothing posted yet, so nothing measured. Today's reel is a story (the thinnest arm with how-it-works) and tries a `quote` opening, to compare with title and figure openings once numbers come in.

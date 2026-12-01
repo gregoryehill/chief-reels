@@ -653,10 +653,13 @@
       cam.appendChild(app)
       const rows = show.messages.map((m, k) => {
         const initials = m.who.split(/\s+/).map((p) => p[0]).join('').slice(0, 2).toUpperCase()
+        // One of the brand's named workers gets their own face; anyone else, their initials.
+        const member = (plan.brand.team || {})[m.who]
+        const avatar = member ? `<div class="av av--face"><img alt="" src="${esc(member.face)}"></div>` : `<div class="av av--${k % 4}">${esc(initials)}</div>`
         const row = make(
           'div',
           `msg msg--${m.agent ? 'agent' : 'person'}`,
-          `<div class="av av--${k % 4}">${esc(initials)}</div><div class="msg__body"><div class="msg__who">${esc(m.who)}${m.agent ? '<span class="badge">Agent</span>' : ''}</div><div class="msg__text">${esc(m.text).replace(/@([A-Za-z][\w-]*)/g, '<span class="mention">@$1</span>')}</div></div>`,
+          `${avatar}<div class="msg__body"><div class="msg__who">${esc(m.who)}${m.agent ? `<span class="badge">${esc(plan.brand.badge || 'Agent')}</span>` : ''}</div><div class="msg__text">${esc(m.text).replace(/@([A-Za-z][\w-]*)/g, '<span class="mention">@$1</span>')}</div></div>`,
         )
         app.appendChild(row)
         const at = k === 0 && m.on === undefined ? beat.start + 120 : cueAt(beat, m.on, 0.15 + (0.7 * k) / Math.max(1, show.messages.length))
@@ -933,6 +936,84 @@
       }
     },
 
+    /**
+     * One of the brand's named workers: their portrait, name and role, and what they did landing one
+     * update at a time (a time, the words, a status chip). With no updates the portrait is shown
+     * large. A level chip under the role can change at its cue: a promotion, with a thud.
+     */
+    worker(beat, cam) {
+      const show = beat.show
+      const member = (plan.brand.team || {})[show.who] || { role: '', portrait: '' }
+      const top = head(cam, show.head, show.hl, beat, 110, 240)
+      const updates = show.updates || []
+      const big = updates.length === 0
+      const LABEL = { done: 'Done', sent: 'Sent', posted: 'Posted', scheduled: 'Scheduled', 'needs-you': 'Needs you' }
+      const level = show.level
+        ? `<div class="wk__lvl"><span class="wk__lvl-old">${esc(show.level)}</span>${show.promote ? `<span class="wk__lvl-new">${esc(show.promote.to)}</span>` : ''}</div>`
+        : ''
+      const card = make(
+        'div',
+        `app wk ${big ? 'wk--big' : ''}`,
+        `<div class="wk__top"><div class="wk__pic"><img alt="" src="${esc(member.portrait)}"></div><div class="wk__id"><div class="wk__name">${esc(show.who)}</div><div class="wk__role">${esc(member.role)}</div>${level}</div></div>` +
+          (big
+            ? ''
+            : `<div class="wk__ups">${updates
+                .map(
+                  (u) =>
+                    `<div class="wk__up"><div class="wk__meta">${u.time ? `<span class="wk__time">${esc(u.time)}</span>` : '<span></span>'}${u.status ? `<span class="st st--${u.status}"><span class="dot"></span>${LABEL[u.status] || esc(u.status)}</span>` : ''}</div><div class="wk__text">${esc(u.text)}</div></div>`,
+                )
+                .join('')}</div>`),
+      )
+      card.style.left = `${BOX.left}px`
+      card.style.top = `${top.bottom + (show.head ? 56 : 0)}px`
+      card.style.width = `${BOX.width}px`
+      cam.appendChild(card)
+      // The updates as big as the card allows: the longest sets the size for all.
+      const texts = [...card.querySelectorAll('.wk__text')]
+      const room = (big ? 920 : 900) - (show.head ? 300 : 0)
+      let size = 58
+      while (size > 42 && card.offsetHeight > room) {
+        size -= 2
+        texts.forEach((el) => (el.style.fontSize = `${size}px`))
+      }
+      const pic = card.querySelector('.wk__pic img')
+      const rows = [...card.querySelectorAll('.wk__up')].map((row, k) => {
+        const u = updates[k]
+        const at = k === 0 && u.on === undefined ? beat.start + 260 : cueAt(beat, u.on, 0.18 + (0.68 * k) / Math.max(1, updates.length))
+        mark(at, 'pop', 0.7)
+        return { row, at }
+      })
+      const oldLvl = card.querySelector('.wk__lvl-old')
+      const newLvl = card.querySelector('.wk__lvl-new')
+      const promoteAt = show.promote ? cueAt(beat, show.promote.on, 0.6) : Infinity
+      if (show.promote) mark(promoteAt, 'thud', 0.8)
+      return {
+        update(t) {
+          top.update(t)
+          const p = out3((t - beat.start) / 280)
+          card.style.opacity = String(p)
+          card.style.transform = `translateY(${((1 - p) * 50).toFixed(1)}px)`
+          // The portrait moves in slowly the whole time it's on screen.
+          const life = clamp((t - beat.start) / 4000)
+          pic.style.transform = `scale(${(1.02 + 0.1 * inOut(life)).toFixed(4)})`
+          for (const { row, at } of rows) {
+            const q = out3((t - at) / 260)
+            row.style.opacity = String(q)
+            row.style.transform = `translateY(${((1 - q) * 36).toFixed(1)}px)`
+          }
+          if (newLvl) {
+            // The old level is gone in a tenth of a second; the new one pops in over it and stays.
+            const q = (t - promoteAt) / 320
+            oldLvl.style.opacity = String(1 - clamp(q * 3.2))
+            oldLvl.style.visibility = q >= 0.32 ? 'hidden' : 'visible'
+            oldLvl.style.transform = `translateY(${(-clamp(q) * 30).toFixed(1)}px)`
+            newLvl.style.opacity = String(clamp(q * 3.2))
+            newLvl.style.transform = `scale(${(q <= 0 ? 0.6 : 0.6 + 0.4 * back(q)).toFixed(3)})`
+          }
+        },
+      }
+    },
+
     end(beat, cam) {
       // Silent and simple: the series, then the brand and where to find it.
       const series = make('h1', 'end__series', esc(plan.brand.series || plan.brand.name))
@@ -947,6 +1028,17 @@
       cam.appendChild(brand)
       // The address as big as fits with room for the camera's slow move in.
       fit(brand.querySelector('.end__url'), BOX.width - 70, 130, 60, 96)
+      // What to do there, in one quiet line under the address.
+      // One sentence a line, never broken inside: "Get your team." / "Free 30-minute setup call."
+      const cta = plan.brand.cta
+        ? make('div', 'end__cta', String(plan.brand.cta).split(/(?<=[.!?])\s+/).map((line) => `<span class="end__cta-line">${esc(line)}</span>`).join(''))
+        : null
+      if (cta) {
+        cta.style.left = `${BOX.left}px`
+        cta.style.top = `${y + brand.offsetHeight + 44}px`
+        cam.appendChild(cta)
+        fit(cta, BOX.width - 70, 140, 44, 58)
+      }
       const t0 = beat.start
       mark(t0 + 650, 'swipe', 0.6)
       return {
@@ -958,6 +1050,11 @@
           brand.style.opacity = String(b)
           brand.style.transform = `translateY(${((1 - b) * 30).toFixed(1)}px)`
           swipe(brand, t0 + 650, t)
+          if (cta) {
+            const c = out3((t - t0 - 520) / 320)
+            cta.style.opacity = String(c)
+            cta.style.transform = `translateY(${((1 - c) * 24).toFixed(1)}px)`
+          }
         },
       }
     },
