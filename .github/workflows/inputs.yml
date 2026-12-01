@@ -2,9 +2,15 @@
 # GitHub but not the open web): every Chief blog post in full, and the posting desk's report for
 # Chief (which reels each account has, with their numbers). Runs half an hour before the writer.
 name: inputs
+# Also on the writer's ask: it pushes inputs/ask at the start of each run and waits for this copy,
+# since GitHub's schedule sometimes doesn't fire (it skipped 2026-12-01, so the writer counted reels
+# already posted as unposted and wrote too few).
 on:
   schedule:
-    - cron: "30 12 * * *"
+    - cron: "30 12,20 * * *"
+  push:
+    branches: [main]
+    paths: ["inputs/ask"]
   workflow_dispatch: {}
 permissions:
   contents: write
