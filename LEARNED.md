@@ -29,3 +29,5 @@ measured reels; rotate the star across the five teams.
 2026-12-01: nothing posted yet, so nothing measured. Today's reel is a story (the thinnest arm with how-it-works) and tries a `quote` opening, to compare with title and figure openings once numbers come in.
 
 2026-12-01 (13:00): still nothing posted, nothing measured. Today: haven-cold-quotes (job-story, Customers), crier-promoted (promotion, Marketing), lloyd-first-week (staffing, Operations), so five teams' worth of stars is now Customers ×2, Finance, Marketing, Operations; Projects & engineering next. Haven's reel opens on a worker card instead of a title, to compare once numbers come in; Lloyd's ends on "Book the free setup call" instead of "Get <worker> on your team".
+
+2026-12-01 (second run): still nothing posted, nothing measured. Today: forge-signin-fix (job-story, Projects & engineering), so all five teams have now starred once (Customers ×2, Finance, Marketing, Operations, Projects & engineering). Arms written so far: job-story 3, promotion 2, staffing 1; product-fact and founder next once the shelf needs more. Opening scenes now span title, worker and chat, to compare once numbers come in.

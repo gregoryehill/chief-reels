@@ -34,7 +34,18 @@ export const reel: ReelSpec = {
       show: { kind: 'approve', label: 'Lloyd · for the owner', title: 'Move your 2:00 to Thursday', yes: 'Go ahead', no: 'Not yet', result: 'On your calendar', on: 'yes' },
     },
     {
-      say: 'Thursday, two clients asked for the same slot. Lloyd booked neither and asked the owner.',
+      say: 'Thursday, two clients asked for the same slot.',
+      show: {
+        kind: 'chat',
+        where: 'Email · to Lloyd',
+        messages: [
+          { who: 'A client', text: 'Can we meet Friday at 10?', on: 'two' },
+          { who: 'Another client', text: 'Friday at 10 works for me.', on: 'same' },
+        ],
+      },
+    },
+    {
+      say: 'Lloyd booked neither and asked the owner.',
       show: {
         kind: 'worker',
         who: 'Lloyd',
