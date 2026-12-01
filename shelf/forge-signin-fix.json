@@ -1,0 +1,29 @@
+{
+  "name": "forge-signin-fix",
+  "brand": "chief",
+  "made": "2026-12-01",
+  "seconds": 30.63,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/forge-signin-fix.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/forge-signin-fix.jpg",
+  "coverMs": 3029,
+  "page": "https://letchief.work/",
+  "hook": "Two customers couldn’t sign in, and the founders had a demo at noon.",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "Two customers couldn’t sign in, and the founders had a demo at noon. An example: a four-person software startup. Beacon logged the bug, Forge, the engineer on Chief’s AI team, found and tested the fix, and as a Junior waited for the founder’s yes before it went live.\n\nGrow your business without hiring. Get your team at letchief.work. The setup call is free.\n\nletchief.work\n\n#startup #smallbusiness #engineering",
+    "tiktok": "Two customers couldn’t sign in, and the founders had a demo at noon. An example: a four-person software startup. Beacon logged the bug, Forge, the engineer on Chief’s AI team, found and tested the fix, and as a Junior waited for the founder’s yes before it went live. Grow your business without hiring. Get your team at letchief.work. The setup call is free. letchief.work #startup #smallbusiness #engineering",
+    "facebook": "Two customers couldn’t sign in, and the founders had a demo at noon. An example: a four-person software startup. Beacon logged the bug, Forge, the engineer on Chief’s AI team, found and tested the fix, and as a Junior waited for the founder’s yes before it went live.\n\nGrow your business without hiring. Get your team at letchief.work. The setup call is free.\n\nhttps://letchief.work/?utm_source=facebook&utm_medium=video&utm_campaign=forge-signin-fix",
+    "linkedin": "Two customers couldn’t sign in, and the founders had a demo at noon. Two customers couldn’t sign in, and the founders had a demo at noon.\n\nAn example: a four-person software startup, everyone heads down. Beacon, the AI employee on support, logged the bug. Forge, the engineer, found the cause by 9:30 and tested a fix.\n\nForge is a Junior, so nothing ships without a yes. The founder said ship it, and both customers were back in by eleven.\n\nForge is one of 15 workers on Chief’s ready-made team, set up with you on a free 30-minute call:\n\nhttps://letchief.work/?utm_source=linkedin&utm_medium=video&utm_campaign=forge-signin-fix",
+    "x": "Two customers couldn’t sign in, and the founders had a demo at noon. Two customers couldn’t sign in, and the founders had a demo at noon. An example: Beacon logged the bug, Forge tested a fix and waited for the founder’s yes. Both were back in by eleven.",
+    "youtube_title": "Two customers couldn’t sign in, and the founders had a demo at noon.",
+    "youtube_description": "Two customers couldn’t sign in, and the founders had a demo at noon. An example: a four-person software startup. Beacon logged the bug, Forge, the engineer on Chief’s AI team, found and tested the fix, and as a Junior waited for the founder’s yes before it went live.\n\nGrow your business without hiring. Get your team at letchief.work. The setup call is free.\n\nhttps://letchief.work/?utm_source=youtube&utm_medium=video&utm_campaign=forge-signin-fix"
+  },
+  "tags": [
+    "startup",
+    "smallbusiness",
+    "engineering"
+  ]
+}
