@@ -1,0 +1,29 @@
+{
+  "name": "beacon-promoted",
+  "brand": "chief",
+  "made": "2026-12-01",
+  "seconds": 32.87,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/beacon-promoted.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/beacon-promoted.jpg",
+  "coverMs": 3844,
+  "page": "https://letchief.work/use-cases/answer-customer-emails",
+  "hook": "Beacon couldn’t send a single reply.",
+  "test": {
+    "exp": "C2",
+    "arm": "promotion"
+  },
+  "captions": {
+    "instagram": "Beacon started as a Trainee. A month later, the owner promoted Beacon to Junior. An example: a three-person ceramics shop. As a Trainee, Beacon ran every customer reply by the owner first. After a month of replies she never had to change, she moved Beacon to Junior: now Beacon drafts every reply, and refunds over $200 still wait for her.\n\nStart your AI employees as trainees and promote them as they earn it. The setup call is free at letchief.work.\n\nletchief.work\n\n#smallbusiness #customersupport #customerservice",
+    "tiktok": "Beacon started as a Trainee. A month later, the owner promoted Beacon to Junior. An example: a three-person ceramics shop. As a Trainee, Beacon ran every customer reply by the owner first. After a month of replies she never had to change, she moved Beacon to Junior: now Beacon drafts every reply, and refunds over $200 still wait for her. Start your AI employees as trainees and promote them as they earn it. The setup call is free at letchief.work. letchief.work #smallbusiness #customersupport #customerservice",
+    "facebook": "Beacon started as a Trainee. A month later, the owner promoted Beacon to Junior. An example: a three-person ceramics shop. As a Trainee, Beacon ran every customer reply by the owner first. After a month of replies she never had to change, she moved Beacon to Junior: now Beacon drafts every reply, and refunds over $200 still wait for her.\n\nStart your AI employees as trainees and promote them as they earn it. The setup call is free at letchief.work.\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=facebook&utm_medium=video&utm_campaign=beacon-promoted",
+    "linkedin": "Beacon started as a Trainee. A month later, the owner promoted Beacon to Junior. An example from a three-person ceramics shop. Beacon, the customer support worker on Chief’s AI team, started as a Trainee: every reply waited for the owner’s go. After a month in which she never had to change one, she promoted Beacon to Junior, so Beacon now drafts every reply and she checks it before it goes. Refunds over $200 still wait for her. Every worker on Chief has a level you set, and you can change it any time.\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=linkedin&utm_medium=video&utm_campaign=beacon-promoted",
+    "x": "Beacon started as a Trainee. A month later, the owner promoted Beacon to Junior. An example from a ceramics shop: every reply waited for the owner’s go, until a month of replies she never changed. Now Beacon drafts them all, and refunds over $200 still wait for her.",
+    "youtube_title": "Beacon started as a Trainee. A month later, the owner promoted Beacon to Junior.",
+    "youtube_description": "Beacon started as a Trainee. A month later, the owner promoted Beacon to Junior. An example: a three-person ceramics shop. As a Trainee, Beacon ran every customer reply by the owner first. After a month of replies she never had to change, she moved Beacon to Junior: now Beacon drafts every reply, and refunds over $200 still wait for her.\n\nStart your AI employees as trainees and promote them as they earn it. The setup call is free at letchief.work.\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=youtube&utm_medium=video&utm_campaign=beacon-promoted"
+  },
+  "tags": [
+    "smallbusiness",
+    "customersupport",
+    "customerservice"
+  ]
+}
