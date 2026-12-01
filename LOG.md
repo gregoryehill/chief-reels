@@ -1,3 +1,4 @@
 # Log
 
 2026-11-30 · first five, written and filmed by Claude for Gregory: finished-work-waits (how-it-works), watching-isnt-sharing (story), hand-it-a-mistake (practice), read-it-back (practice), compare-dont-order (practice)
+2026-12-01 · which-version-failed · story · blog "AI troubleshooting: check which version actually failed" · hook: "Our engineer agent sent a change. Its note: this doesn't fix the crash." · no lessons yet (no reel has posted; inputs/social.json lists no posts, so all five shelf reels count as unposted and one brings it to six); story chosen to even the arms (practice 3, how-it-works 1, story 1). Experiment: first reel to open on a `quote` scene (the agent's own words) instead of a title or a figure. Weekly review read (reels-notes, playbook); no growth/ page yet. PostHog not queried: nothing posted to measure. inputs/ still dated 2026-11-30.

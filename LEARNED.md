@@ -15,3 +15,5 @@ FEEDBACK.md overrules both.
 ## Next
 
 Rotate the arms evenly until each has three measured reels.
+
+2026-12-01: nothing posted yet, so nothing measured. Today's reel is a story (the thinnest arm with how-it-works) and tries a `quote` opening, to compare with title and figure openings once numbers come in.
