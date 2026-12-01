@@ -13,7 +13,7 @@ export const reel: ReelSpec = {
       show: { kind: 'title', text: 'Three invoices, a week late.', hl: 'a week late.' },
     },
     {
-      say: 'This ceramics shop is an example. Ledger keeps its books, and sent reminders before the owner was up.',
+      say: 'This shop is an example. Ledger keeps its books, and sent reminders before the owner was up.',
       show: {
         kind: 'worker',
         who: 'Ledger',
@@ -23,8 +23,8 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'By lunch, Hartley Supply had paid twelve hundred and forty dollars.',
-      show: { kind: 'count', head: 'Hartley Supply, by lunch', from: 0, to: 1240, prefix: '$', line: 'paid, without a single call', tone: 'down', on: 'twelve' },
+      say: 'By lunch, Hartley Supply had paid in full, without a single call.',
+      show: { kind: 'count', head: 'Hartley Supply, by lunch', from: 0, to: 1240, prefix: '$', line: 'paid in full, no calls', tone: 'down', on: 'paid' },
     },
     {
       say: 'A client asked for new payment terms. That call, Ledger left for the owner.',
