@@ -1,0 +1,29 @@
+{
+  "name": "haven-cold-quotes",
+  "brand": "chief",
+  "made": "2026-12-01",
+  "seconds": 30.85,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/haven-cold-quotes.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/haven-cold-quotes.jpg",
+  "coverMs": 3936,
+  "page": "https://letchief.work/use-cases/customer-follow-ups",
+  "hook": "Two quotes. No reply.",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "Two quotes went out Thursday. By Friday, Haven had followed up both. An example: a two-person kitchen remodeler. Haven, the sales worker on Chief’s AI team, follows up every quote within a day. The kitchen job wrote back wanting a January start, and Haven left the date to the owner.\n\nGrow your business without hiring. Get your team at letchief.work. The setup call is free.\n\nletchief.work\n\n#smallbusiness #sales #followup",
+    "tiktok": "Two quotes went out Thursday. By Friday, Haven had followed up both. An example: a two-person kitchen remodeler. Haven, the sales worker on Chief’s AI team, follows up every quote within a day. The kitchen job wrote back wanting a January start, and Haven left the date to the owner. Grow your business without hiring. Get your team at letchief.work. The setup call is free. letchief.work #smallbusiness #sales #followup",
+    "facebook": "Two quotes went out Thursday. By Friday, Haven had followed up both. An example: a two-person kitchen remodeler. Haven, the sales worker on Chief’s AI team, follows up every quote within a day. The kitchen job wrote back wanting a January start, and Haven left the date to the owner.\n\nGrow your business without hiring. Get your team at letchief.work. The setup call is free.\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=facebook&utm_medium=video&utm_campaign=haven-cold-quotes",
+    "linkedin": "Two quotes went out Thursday. By Friday, Haven had followed up both. Two quotes went out Thursday, and by Friday nobody had called back.\n\nAn example: a two-person kitchen remodeler, too busy on site to chase quotes. Haven, the AI employee who handles follow-ups, sent both a short note Friday morning.\n\nThe kitchen job wrote back wanting to start in January. Haven didn’t promise a date; that one went to the owner, who booked the $8,400 job.\n\nHaven is one of 15 workers on Chief’s ready-made team. We set it up with you on a free 30-minute call.\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=linkedin&utm_medium=video&utm_campaign=haven-cold-quotes",
+    "x": "Two quotes went out Thursday. By Friday, Haven had followed up both. Two quotes went out Thursday. By Friday, Haven had followed up both. An example from a kitchen remodeler: the $8,400 job wrote back, and the start date went to the owner. The setup call is free.",
+    "youtube_title": "Two quotes went out Thursday. By Friday, Haven had followed up both.",
+    "youtube_description": "Two quotes went out Thursday. By Friday, Haven had followed up both. An example: a two-person kitchen remodeler. Haven, the sales worker on Chief’s AI team, follows up every quote within a day. The kitchen job wrote back wanting a January start, and Haven left the date to the owner.\n\nGrow your business without hiring. Get your team at letchief.work. The setup call is free.\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=youtube&utm_medium=video&utm_campaign=haven-cold-quotes"
+  },
+  "tags": [
+    "smallbusiness",
+    "sales",
+    "followup"
+  ]
+}
