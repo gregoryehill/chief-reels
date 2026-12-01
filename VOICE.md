@@ -36,7 +36,10 @@ pronoun is needed, "they", as the homepage does.
 Never say: agent or agents, AI agent platform, workspace, Company Brain, channels or DMs (as product
 features), harness, multiplayer, orchestrate, autonomous, seamless, leverage, unlock, supercharge.
 The site uses none of them, so nothing we post does either. Don't say Chief replaces people: it's
-for growing without hiring, and people work alongside the team.
+for growing without hiring, and people work alongside the team. One exception, for search: when a
+blog post answers a question people type with "agent" in it ("Is there an AI agent for Google
+Sheets?"), that question may appear once, as asked; the answer and everything else say AI employee
+or worker.
 
 ## Who we're talking to
 
@@ -210,8 +213,9 @@ worker's portrait and their updates on screen. The end card says "Grow your busi
 The reels repo's `JOB.md` has the shapes.
 
 **The Founder's Log (blog).** 400 to 700 words, a title a person would search, opening on the moment,
-one practice the reader can copy, ending with the setup call. Workers are named the way the homepage
-names them; internal names stay out.
+one practice the reader can copy, ending with the setup call. Every post is a job one of the workers
+got done for a business. Workers are named the way the homepage names them; internal names stay out
+of the text. The byline is Pagoda's (an internal name) until Gregory decides otherwise.
 
 **Bios.** The promise first, then what the team does and the free setup call. The bio link is
 `https://letchief.work/?utm_source=<platform>&utm_medium=bio&utm_campaign=profile`.
