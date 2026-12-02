@@ -1,0 +1,62 @@
+{
+ "accounts": [
+  {
+   "handle": "letchiefwork",
+   "lastPostAt": "2026-12-01T23:00:35.147Z",
+   "platform": "x",
+   "readable": true
+  },
+  {
+   "handle": "Gregory Hill",
+   "lastPostAt": "2026-12-01T23:00:35.147Z",
+   "platform": "linkedin",
+   "readable": true
+  },
+  {
+   "handle": "Gregory Hill",
+   "lastPostAt": "2026-12-01T23:00:35.147Z",
+   "platform": "facebook",
+   "readable": true
+  }
+ ],
+ "brand": "chief",
+ "checkedAt": "2026-12-02T03:12:08.600Z",
+ "lastSlots": [
+  {
+   "at": "2026-12-01T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live"
+   },
+   "ran": true,
+   "result": "from the post records (runs were not recorded yet)"
+  },
+  {
+   "at": "2026-12-01T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live"
+   },
+   "ran": true,
+   "result": "from the post records (runs were not recorded yet)"
+  },
+  {
+   "at": "2026-12-01T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live"
+   },
+   "ran": true,
+   "result": "from the post records (runs were not recorded yet)"
+  }
+ ],
+ "problems": [],
+ "status": "ok",
+ "stock": {
+  "slotsCovered": 5,
+  "unposted": 5
+ }
+}

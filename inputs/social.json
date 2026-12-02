@@ -3,17 +3,20 @@
   {
    "handle": "Gregory Hill",
    "platform": "facebook",
-   "seen": "2026-12-01T23:03:33.493Z"
+   "readable": true,
+   "seen": "2026-12-02T03:08:47.522Z"
   },
   {
    "handle": "Gregory Hill",
    "platform": "linkedin",
-   "seen": "2026-12-01T23:03:33.493Z"
+   "readable": true,
+   "seen": "2026-12-02T03:08:47.522Z"
   },
   {
    "handle": "letchiefwork",
    "platform": "x",
-   "seen": "2026-12-01T23:03:33.493Z"
+   "readable": true,
+   "seen": "2026-12-02T03:08:47.522Z"
   }
  ],
  "brand": "chief",
@@ -59,12 +62,22 @@
    }
   }
  ],
+ "health": "/social/health?brand=chief",
  "name": "Chief",
  "notes": [
   {
    "at": "2026-12-01T19:36:06.788Z",
    "entry": "x-2026-12-01-every-worker-has-a-level",
    "kind": "product-fact",
+   "latest": {
+    "bookmarks": 0,
+    "impressions": 19,
+    "likes": 1,
+    "quotes": 0,
+    "replies": 0,
+    "reposts": 1
+   },
+   "measured": "2026-12-02T02:03:33.560Z",
    "platform": "x",
    "state": "live",
    "url": "https://x.com/letchiefwork/status/2127849310779818164"
@@ -73,7 +86,16 @@
    "at": "2026-12-01T19:36:06.788Z",
    "entry": "fb-2026-12-01-the-job-nobody-wants",
    "kind": "staffing",
+   "latest": {
+    "comments": 0,
+    "impressions": 0,
+    "likes": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0
+   },
    "link": "https://letchief.work/?utm_source=facebook&utm_medium=social&utm_campaign=home&utm_content=fb-2026-12-01-the-job-nobody-wants",
+   "measured": "2026-12-02T02:03:33.560Z",
    "platform": "facebook",
    "state": "live",
    "url": "https://www.facebook.com/951075744763417_122131524675268998"
@@ -217,18 +239,46 @@
     "facebook": {
      "at": "2026-12-01T18:30:35.025Z",
      "by": "desk",
+     "latest": {
+      "comments": 0,
+      "likes": 0,
+      "views": 13
+     },
+     "measured": "2026-12-02T01:03:33.583Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/1038540152610300"
     },
     "linkedin": {
      "at": "2026-12-01T18:30:35.025Z",
      "by": "desk",
+     "latest": {
+      "clicks": 0,
+      "comments": 0,
+      "impressions": 9,
+      "likes": 0,
+      "shares": 0,
+      "time_watched_ms": 19299,
+      "video_viewers": 3,
+      "video_views": 3,
+      "watch_time_ms": 15164,
+      "watch_time_seconds": 19.299
+     },
+     "measured": "2026-12-02T01:03:33.583Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533598524697915392/"
     },
     "x": {
      "at": "2026-12-01T18:30:35.025Z",
      "by": "desk",
+     "latest": {
+      "bookmarks": 0,
+      "impressions": 21,
+      "likes": 1,
+      "quotes": 0,
+      "replies": 0,
+      "reposts": 0
+     },
+     "measured": "2026-12-02T01:03:33.583Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2127832853295636619"
     }
@@ -304,9 +354,9 @@
      "latest": {
       "comments": 0,
       "likes": 0,
-      "views": 164
+      "views": 166
      },
-     "measured": "2026-12-01T04:03:33.573Z",
+     "measured": "2026-12-02T00:03:33.575Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/2084458362255866"
     },
@@ -316,16 +366,16 @@
      "latest": {
       "clicks": 0,
       "comments": 0,
-      "impressions": 8,
+      "impressions": 12,
       "likes": 0,
       "shares": 0,
-      "time_watched_ms": 5993,
-      "video_viewers": 2,
-      "video_views": 2,
-      "watch_time_ms": 4194,
-      "watch_time_seconds": 5.993
+      "time_watched_ms": 20278,
+      "video_viewers": 3,
+      "video_views": 3,
+      "watch_time_ms": 18479,
+      "watch_time_seconds": 20.278
      },
-     "measured": "2026-12-01T04:03:33.573Z",
+     "measured": "2026-12-02T00:03:33.575Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533288889017618434/"
     },
@@ -340,7 +390,7 @@
       "replies": 0,
       "reposts": 0
      },
-     "measured": "2026-12-01T04:03:33.573Z",
+     "measured": "2026-12-02T00:03:33.575Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2127523268177396142"
     }
