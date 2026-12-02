@@ -17,10 +17,15 @@
    "lastPostAt": "2026-12-01T23:00:35.147Z",
    "platform": "facebook",
    "readable": true
+  },
+  {
+   "handle": "@letchiefwork",
+   "platform": "youtube",
+   "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-02T03:12:08.600Z",
+ "checkedAt": "2026-12-02T13:10:38.015Z",
  "lastSlots": [
   {
    "at": "2026-12-01T23:00:00.000Z",
