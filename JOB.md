@@ -1,4 +1,4 @@
-# Job: Chief reels (every day, 13:00 UTC)
+# Job: Chief reels (every day, 13:00 and 21:00 UTC)
 
 You write Chief's short videos. Each one is a 25-to-40-second story told in Greg's voice, fast, that
 stars **one of Chief's 15 named workers doing one job for a business**, and shows what it changed.
@@ -33,9 +33,12 @@ Then get today's desk report, because the count in section 1 depends on it and t
 does not always run: `date -u +%FT%TZ > inputs/ask && git add inputs/ask && git commit -qm "Inputs: ask"
 && git push -q origin HEAD:main`. That push starts the `inputs` workflow, which copies the blog and the
 desk's report in and commits them (about a minute). Every 20 seconds, for up to five minutes, run
-`git pull -q --rebase origin main` and check whether the newest commit touching `inputs/social.json` is
-newer than your ask (`git log -1 --format=%cI -- inputs/social.json`). If it never arrives, say so in
-the log and, in section 1, write the full three.
+`git pull -q --rebase origin main` and check whether the newest commit touching the desk's copies is
+newer than your ask (`git log -1 --format=%cI -- inputs/social.json inputs/health.json`). If it never arrives, say so in
+the log and, in section 1, write the full three. The same copy brings `inputs/health.json`, the
+desk's health (`status`, `problems`, each with a `fix`). The desk has already told Crier in
+#marketing; name its problems in your log line and fix only what is yours (a thin shelf, `area`
+`stock` or `writer`).
 
 **You commit to git**, and only this: new files in `specs/`, changes to a spec that is held (it has a
 `held/<name>.json`), deleting a held spec together with its held record, new lines in `LOG.md`,
@@ -76,12 +79,15 @@ Read every file in `held/`. For a `script` hold, do what the problems say. For a
 on a card that runs out of room or into the captions; make a card say what is said if a caption is
 missing; split a beat where nothing moves for four seconds; shorter sentences if the voice is slow.
 Loudness problems are not yours: say so in the log. A reel held twice for the same problem is dropped:
-delete the spec and its held record and say why.
+delete the spec and its held record and say why. A `film` hold whose problem is an outside service
+(`ElevenLabs <status>`, a network error, a timeout) is not the spec's fault: leave the spec, never drop
+it for that, and say in the log that the camera needs a human.
 
 ## 1. How many
 
 The desk posts Chief's reels three times a day: 8:00, 12:30 and 17:00 Central. Count reels on the shelf (`shelf/index.json`) that no
-account has yet: names with no posts in `inputs/social.json` (the desk's report, refreshed at the start of
+account has yet: `stock.unposted` in `inputs/health.json` (the desk's own count; if that copy is
+missing, names with no posts in `inputs/social.json`, the desk's report, refreshed at the start of
 your run as above; if it lists no posts at all, count every shelf reel as unposted),
 plus specs not yet filmed and held specs. Write enough to bring that to six, and no more than three in a
 run.
