@@ -4,25 +4,25 @@
    "handle": "Gregory Hill",
    "platform": "facebook",
    "readable": true,
-   "seen": "2026-12-03T13:03:39.873Z"
+   "seen": "2026-12-03T15:03:46.138Z"
   },
   {
    "handle": "Gregory Hill",
    "platform": "linkedin",
    "readable": true,
-   "seen": "2026-12-03T13:03:39.873Z"
+   "seen": "2026-12-03T15:03:46.138Z"
   },
   {
    "handle": "letchiefwork",
    "platform": "x",
    "readable": true,
-   "seen": "2026-12-03T13:03:39.873Z"
+   "seen": "2026-12-03T15:03:46.138Z"
   },
   {
    "handle": "@letchiefwork",
    "platform": "youtube",
    "readable": true,
-   "seen": "2026-12-03T13:03:39.873Z"
+   "seen": "2026-12-03T15:03:46.138Z"
   }
  ],
  "brand": "chief",
@@ -290,7 +290,7 @@
     "replies": 0,
     "reposts": 1
    },
-   "measured": "2026-12-02T18:04:34.556Z",
+   "measured": "2026-12-03T15:03:46.138Z",
    "platform": "x",
    "state": "live",
    "url": "https://x.com/letchiefwork/status/2127792645862748635"
@@ -314,6 +314,14 @@
   },
   {
    "at": "2026-11-30T18:21:06.718Z",
+   "day2": {
+    "comments": 0,
+    "impressions": 0,
+    "likes": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0
+   },
    "entry": "fb-2026-11-30-watching-and-sharing",
    "kind": "howto",
    "latest": {
@@ -325,7 +333,7 @@
     "shares": 0
    },
    "link": "https://letchief.work/blog/ai-social-media-reports-watching-isn-t-sharing?utm_source=facebook&utm_medium=social&utm_campaign=ai-social-media-reports-watching-isn-t-sharing&utm_content=fb-2026-11-30-watching-and-sharing",
-   "measured": "2026-12-02T18:04:34.556Z",
+   "measured": "2026-12-03T15:03:46.138Z",
    "platform": "facebook",
    "state": "live",
    "url": "https://www.facebook.com/951075744763417_122131438875268998"
@@ -382,6 +390,40 @@
  ],
  "posting": true,
  "reels": [
+  {
+   "posts": {
+    "facebook": {
+     "at": "2026-12-03T14:00:35.115Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://www.facebook.com/reel/1204422612536977"
+    },
+    "linkedin": {
+     "at": "2026-12-03T14:00:35.115Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534255599241580545/"
+    },
+    "x": {
+     "at": "2026-12-03T14:00:35.115Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://x.com/letchiefwork/status/2128489970755092869"
+    },
+    "youtube": {
+     "at": "2026-12-03T14:00:35.115Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://www.youtube.com/watch?v=TmWZo7p9oA4"
+    }
+   },
+   "reel": "gauge-promoted",
+   "seconds": 32.27,
+   "test": {
+    "arm": "promotion",
+    "exp": "C2"
+   }
+  },
   {
    "posts": {
     "facebook": {
