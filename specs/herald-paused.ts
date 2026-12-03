@@ -27,7 +27,7 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'Twelve people asked about the temperature. Herald would’ve answered with the wrong number.',
+      say: 'Twelve people asked about the temperature. Herald was about to answer with the wrong number.',
       show: {
         kind: 'chat',
         where: 'Comments · the bread video',
@@ -38,7 +38,7 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'So the host paused Herald. You can pause any worker, any time.',
+      say: 'So the host paused Herald. You can pause any worker, anytime.',
       show: { kind: 'title', text: 'You can pause any worker.', hl: 'pause' },
       tone: 'ink',
       drop: 'paused',
