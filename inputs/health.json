@@ -2,32 +2,43 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-02T19:36:06.739Z",
+   "lastPostAt": "2026-12-02T23:00:17.037Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-02T18:30:23.044Z",
+   "lastPostAt": "2026-12-02T23:00:17.037Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-02T18:30:23.044Z",
+   "lastPostAt": "2026-12-02T23:00:17.037Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-02T18:30:23.044Z",
+   "lastPostAt": "2026-12-02T23:00:17.037Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-02T21:10:03.010Z",
+ "checkedAt": "2026-12-03T13:10:35.703Z",
  "lastSlots": [
+  {
+   "at": "2026-12-02T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "atlas-packing-checklist to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
   {
    "at": "2026-12-02T18:30:00.000Z",
    "posted": {
@@ -49,16 +60,6 @@
    },
    "ran": true,
    "result": "crier-promoted to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-01T23:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live"
-   },
-   "ran": true,
-   "result": "from the post records (runs were not recorded yet)"
   }
  ],
  "problems": [],
