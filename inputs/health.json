@@ -2,32 +2,54 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-03T23:00:17.035Z",
+   "lastPostAt": "2026-12-04T18:30:23.103Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-03T23:00:17.035Z",
+   "lastPostAt": "2026-12-04T18:30:23.103Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-03T23:00:17.035Z",
+   "lastPostAt": "2026-12-04T18:30:23.103Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-03T23:00:17.035Z",
+   "lastPostAt": "2026-12-04T18:30:23.103Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-04T13:10:07.300Z",
+ "checkedAt": "2026-12-04T21:02:56.590Z",
  "lastSlots": [
+  {
+   "at": "2026-12-04T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "charter-renewals to youtube, facebook, linkedin, x; 3 unposted on the shelf"
+  },
+  {
+   "at": "2026-12-04T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "scout-clay-suppliers to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
   {
    "at": "2026-12-03T23:00:00.000Z",
    "posted": {
@@ -38,34 +60,19 @@
    },
    "ran": true,
    "result": "compass-late-menus to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-03T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "prism-written-down to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-03T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "gauge-promoted to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
- "problems": [],
- "status": "ok",
+ "problems": [
+  {
+   "area": "notes",
+   "fix": "Crier’s social queue routine writes them into the queue (https://letchief.work/api/social/ledger).",
+   "message": "No text notes are queued for the next 24 hours.",
+   "severity": "warn"
+  }
+ ],
+ "status": "warn",
  "stock": {
-  "slotsCovered": 5,
-  "unposted": 5
+  "slotsCovered": 3,
+  "unposted": 3
  }
 }
