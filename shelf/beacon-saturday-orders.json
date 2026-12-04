@@ -1,0 +1,29 @@
+{
+  "name": "beacon-saturday-orders",
+  "brand": "chief",
+  "made": "2026-12-04",
+  "seconds": 37.42,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/beacon-saturday-orders.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/beacon-saturday-orders.jpg",
+  "coverMs": 3765,
+  "page": "https://letchief.work/use-cases/answer-customer-emails",
+  "hook": "Five customers asked where their orders were, early on a Saturday.",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "Five customers asked where their orders were, early on a Saturday. An example: a two-person candle shop. Beacon, the support worker on Chief’s AI team, answered four from the shipping page and left the lost package for the owner.\n\nGet your team at letchief.work. The 30-minute setup call is free.\n\nletchief.work\n\n#smallbusiness #customerservice #ecommerce",
+    "tiktok": "Five customers asked where their orders were, early on a Saturday. An example: a two-person candle shop. Beacon, the support worker on Chief’s AI team, answered four from the shipping page and left the lost package for the owner. Get your team at letchief.work. The 30-minute setup call is free. letchief.work #smallbusiness #customerservice #ecommerce",
+    "facebook": "Five customers asked where their orders were, early on a Saturday. An example: a two-person candle shop. Beacon, the support worker on Chief’s AI team, answered four from the shipping page and left the lost package for the owner.\n\nGet your team at letchief.work. The 30-minute setup call is free.\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=facebook&utm_medium=video&utm_campaign=beacon-saturday-orders",
+    "linkedin": "Five customers asked where their orders were, early on a Saturday. Five customers asked where their orders were, early on a Saturday.\n\nAn example: a two-person candle shop, both owners off for the weekend. Beacon, their AI employee on support, is set to Senior for delivery questions, so they answered four from the shop’s shipping page before nine.\n\nThe fifth order was lost in the mail. Beacon didn’t guess at a date. They left it for the owner, who sent a new candle on Monday with one tap.\n\nCustomers heard back on the weekend, and Monday started with one email instead of five. We set up your team with you on a free 30-minute call:\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=linkedin&utm_medium=video&utm_campaign=beacon-saturday-orders",
+    "x": "Five customers asked where their orders were, early on a Saturday. Five customers asked where their orders were, early on a Saturday. An example: Beacon answered four from the shipping page and left the lost one for the owner.",
+    "youtube_title": "Five customers asked where their orders were, early on a Saturday.",
+    "youtube_description": "Five customers asked where their orders were, early on a Saturday. An example: a two-person candle shop. Beacon, the support worker on Chief’s AI team, answered four from the shipping page and left the lost package for the owner.\n\nGet your team at letchief.work. The 30-minute setup call is free.\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=youtube&utm_medium=video&utm_campaign=beacon-saturday-orders"
+  },
+  "tags": [
+    "smallbusiness",
+    "customerservice",
+    "ecommerce"
+  ]
+}
