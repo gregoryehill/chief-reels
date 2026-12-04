@@ -2,7 +2,7 @@ import type { ReelSpec } from '../engine/types'
 
 // Product fact: your people and your AI team work in one place. Told through Lloyd (assistant,
 // Operations, usually Junior: shows you before it goes out) at the homepage's four-person software
-// startup. Two cofounders book the same customer an hour apart because their calendars never meet.
+// startup. Two founders book the same customer an hour apart because their calendars never meet.
 // With Lloyd where the four of them already work, both ask Lloyd for that customer; Lloyd books
 // neither and asks the founder first (Lloyd never double-books, never accepts what you haven't
 // OK'd), then sends one invite and a prep note (Lloyd's running bit). Names, times and the customer
@@ -13,7 +13,7 @@ export const reel: ReelSpec = {
   test: { exp: 'C2', arm: 'product-fact' },
   beats: [
     {
-      say: 'Two cofounders booked the same customer call, an hour apart.',
+      say: 'Two founders booked the same customer call, an hour apart.',
       show: {
         kind: 'chat',
         where: 'Two calendar invites · Thursday',
@@ -84,12 +84,12 @@ export const reel: ReelSpec = {
     { say: '', show: { kind: 'end' }, tone: 'ink' },
   ],
   copy: {
-    opening: 'Two cofounders booked the same customer call, an hour apart.',
+    opening: 'Two founders booked the same customer call, an hour apart.',
     more: 'An example: a four-person software startup. On Chief, your people and your AI team work in one place, so when both founders asked Lloyd, the assistant, for the same customer, Lloyd asked the founder first and sent one invite and a prep note.',
     ask: 'Meet the team and book the free 30-minute setup call at letchief.work.',
     linkedin:
-      'Two cofounders booked the same customer call, an hour apart.\n\nAn example: a four-person software startup. Their calendars never met, so the customer got two invites.\n\nOn Chief, your people and your AI team work in one place. The startup put Lloyd, the assistant, right where the four of them already work.\n\nA week later both founders asked Lloyd for the same customer at different times. Lloyd booked neither and asked the founder one question first. Then one invite went out, with a prep note.\n\nWe set up your team with you on a free 30-minute call:',
-    x: 'Two cofounders booked the same customer call, an hour apart. An example: once Lloyd worked where the team works, the next clash got one question to the founder and one invite.',
+      'Two founders booked the same customer call, an hour apart.\n\nAn example: a four-person software startup. Their calendars never met, so the customer got two invites.\n\nOn Chief, your people and your AI team work in one place. The startup put Lloyd, the assistant, right where the four of them already work.\n\nA week later both founders asked Lloyd for the same customer at different times. Lloyd booked neither and asked the founder one question first. Then one invite went out, with a prep note.\n\nWe set up your team with you on a free 30-minute call:',
+    x: 'Two founders booked the same customer call, an hour apart. An example: once Lloyd worked where the team works, the next clash got one question to the founder and one invite.',
     tags: ['startups', 'founders', 'productivity'],
   },
 }

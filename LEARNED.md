@@ -12,16 +12,27 @@ visits that reached `/inquire`, then visits, shares, engagement and views. Rows 
 
 ## Reels
 
-| Reel | Date | Arm | Star | Hook | Seconds | X views / eng / visits | LinkedIn views / eng / visits | Facebook views / eng / visits |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| finished-work-waits (C1, retired) | 2026-11-30 | how-it-works | none (before the named workers) | "My AI agents do real work. Nothing goes out until someone says yes." | 25.6 | 26 / 3.8% / 0 | 12 imp, 3 video views / 0% / 2 | 169 / 0% / 3 |
-| beacon-promoted | 2026-12-01 | promotion | Beacon | "On day one, Beacon couldn’t send a single reply alone." | 32.9 | 36 / 8.3% / 0 | 9 imp, 3 video views / 0% / 2 | 2 / 0% / 4 |
-| ledger-late-invoices | 2026-12-01 | job-story | Ledger | "Three invoices were a week late, and nobody had time to chase them." | 27.2 | 21 / 4.8% / 0 | 9 imp, 4 video views / 0% / 2 | 13 / 0% / 0 |
-| haven-cold-quotes | 2026-12-01 | job-story | Haven | "Two quotes went out Thursday, and by Friday nobody had called back." | 30.9 | 5 / 0% / 0 | 12 imp, 3 video views / 0% / 3 | 124 / 0% / 3 |
+| Reel | Date | Arm | Star | Hook | Seconds | X views / eng / visits | LinkedIn views / eng / visits | Facebook views / eng / visits | YouTube views / eng / visits |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| finished-work-waits (C1, retired) | 2026-11-30 | how-it-works | none (before the named workers) | "My AI agents do real work. Nothing goes out until someone says yes." | 25.6 | 32 / 3.1% / 0 | 12 imp, 3 video views / 0% / 2 | 169 / 0% / 3 | not posted |
+| beacon-promoted | 2026-12-01 | promotion | Beacon | "On day one, Beacon couldn’t send a single reply alone." | 32.9 | 44 / 6.8% / 0 | 9 imp, 3 video views / 0% / 2 | 2 / 0% / 4 | not posted |
+| ledger-late-invoices | 2026-12-01 | job-story | Ledger | "Three invoices were a week late, and nobody had time to chase them." | 27.2 | 22 / 4.5% / 0 | 9 imp, 4 video views / 0% / 2 | 13 / 0% / 0 | not posted |
+| haven-cold-quotes | 2026-12-01 | job-story | Haven | "Two quotes went out Thursday, and by Friday nobody had called back." | 30.9 | 8 / 0% / 0 | 12 imp, 3 video views / 0% / 3 | 124 / 0% / 3 | not posted |
+| crier-promoted | 2026-12-02 | promotion | Crier | "Every clip Crier cut waited a full day for the host’s OK." | 31.9 | 2 / 0% / 0 | 2 imp, 1 video view / 0% / 2 | 2 / 0% / 0 | 38 / 0% / 2 |
+| forge-signin-fix | 2026-12-02 | job-story | Forge | "Two customers couldn’t sign in, and the founders had a demo at noon." | 30.6 | 7 / 0% / 0 | 7 imp, 3 video views / 14.3% / 2 | 24 / 0% / 0 | 28 / 0% / 3 (1 clicked a homepage button and reached /inquire) |
 
 ## Lessons
 
-(None yet: the first reels went out 2026-11-30.)
+- 2026-12-04 · *hint* (two reels, thin numbers): the top two put a customer waiting in the hook and the
+  first beat (forge-signin-fix: customers locked out before a demo; beacon-promoted: customer replies
+  that couldn't go out), while the bottom two open on the owner's own backlog (crier-promoted: clips
+  waiting for the host; ledger-late-invoices: invoices to chase). Ranking of the five C2 reels
+  measured: forge-signin-fix (5 visits, the only one to reach /inquire), beacon-promoted (6, a repost
+  on X), haven-cold-quotes (6), crier-promoted (4), ledger-late-invoices (2). Every reel has 2 to 6
+  visits, two or three a platform, so one more visit reorders it: a hint to test, not a rule.
+- 2026-12-04 · note, not a lesson: YouTube (posting since December 2) sends visits on every reel it
+  carries and gave the only /inquire so far; the desk's report had no `day2` for the newest rows, so
+  they use `latest` (about 2 days).
 
 ## Next
 
@@ -47,3 +58,5 @@ measured reels; rotate the star across the five teams.
 2026-12-03 (21:00): rows added for beacon-promoted and ledger-late-invoices (day-2-plus `latest` numbers; the desk gave no `day2` for either; no YouTube post for them). Two C2 reels measured, under the four a ranking needs, and both thin (6 and 2 visits, none past the homepage), so still no lessons. Today: weaver-holiday-sale (job-story, Projects & engineering, first Weaver, opens on a `missing` list, the experiment) and mercury-monday-plan (promotion, Marketing, first Mercury, Junior → Senior, opens on a `board`). Arms written: job-story 5, promotion 5, staffing 2, product-fact 2, founder 0 (still no published founder post in inputs/blog). Stars left to use: Lloyd.
 
 2026-12-04 (13:00): row added for haven-cold-quotes (`latest` numbers, day 2½; the desk gave no `day2`; no YouTube post). Three C2 reels measured, under the four a ranking needs, and all thin (2 to 6 visits, none past the homepage), so still no lessons. PostHog: still only forge-signin-fix (YouTube) has a session that clicked a homepage button and reached `/inquire`. Today: lloyd-one-place (product-fact, Operations, first Lloyd, the homepage fact that your people and your AI team work in one place), so all 15 workers have now starred. It opens on a `chat`, the second chat opening after forge-signin-fix, to see whether that opening holds up once both are measured (one reel, not a lesson). Arms written: job-story 5, promotion 5, staffing 2, product-fact 3, founder 0 (still no published founder post in inputs/blog).
+
+2026-12-04 (21:00): rows added for crier-promoted and forge-signin-fix (`latest`, about two days; no `day2` yet), a YouTube column added, and the older rows refreshed to the desk's `day2` numbers. Five C2 reels measured, so the first ranking and the first *hint* (a customer waiting in the hook). Today both new reels test it: beacon-saturday-orders (job-story, Customers, opens on a `chat` of customers asking where their orders are) and haven-made-senior (promotion, Customers, Junior → Senior on follow-ups, hook on customers ready to hire). Neither repeats the bottom two's title opening or owner's-backlog hook. Experiment: haven-made-senior is the first C2 reel to open on a `quote` card. lloyd-one-place refilmed after the voice misread "cofounders" (now "founders"). Arms written: job-story 6, promotion 6, staffing 2, product-fact 3, founder 0 (still no published founder post in inputs/blog).
