@@ -4,25 +4,25 @@
    "handle": "Gregory Hill",
    "platform": "facebook",
    "readable": true,
-   "seen": "2026-12-04T20:03:47.802Z"
+   "seen": "2026-12-04T21:03:41.048Z"
   },
   {
    "handle": "Gregory Hill",
    "platform": "linkedin",
    "readable": true,
-   "seen": "2026-12-04T20:03:47.802Z"
+   "seen": "2026-12-04T21:03:41.048Z"
   },
   {
    "handle": "letchiefwork",
    "platform": "x",
    "readable": true,
-   "seen": "2026-12-04T20:03:47.802Z"
+   "seen": "2026-12-04T21:03:41.048Z"
   },
   {
    "handle": "@letchiefwork",
    "platform": "youtube",
    "readable": true,
-   "seen": "2026-12-04T20:03:47.802Z"
+   "seen": "2026-12-04T21:03:41.048Z"
   }
  ],
  "brand": "chief",
@@ -737,9 +737,9 @@
      "latest": {
       "comments": 0,
       "likes": 0,
-      "views": 25
+      "views": 27
      },
-     "measured": "2026-12-04T01:03:40.972Z",
+     "measured": "2026-12-04T21:03:41.048Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/2836955793368955"
     },
@@ -753,7 +753,7 @@
       "likes": 0,
       "shares": 0
      },
-     "measured": "2026-12-04T01:03:40.972Z",
+     "measured": "2026-12-04T21:03:41.048Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534323243109920768/"
     },
@@ -768,7 +768,7 @@
       "replies": 0,
       "reposts": 0
      },
-     "measured": "2026-12-04T01:03:40.972Z",
+     "measured": "2026-12-04T21:03:41.048Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2128557582499422226"
     },
@@ -779,9 +779,9 @@
       "comments": 0,
       "favorites": 0,
       "likes": 0,
-      "views": 11
+      "views": 12
      },
-     "measured": "2026-12-04T01:03:40.972Z",
+     "measured": "2026-12-04T21:03:41.048Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=vYrtCF6G7Ls"
     }
