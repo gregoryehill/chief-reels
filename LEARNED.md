@@ -20,18 +20,28 @@ visits that reached `/inquire`, then visits, shares, engagement and views. Rows 
 | haven-cold-quotes | 2026-12-01 | job-story | Haven | "Two quotes went out Thursday, and by Friday nobody had called back." | 30.9 | 8 / 0% / 0 | 12 imp, 3 video views / 0% / 3 | 124 / 0% / 3 | not posted |
 | crier-promoted | 2026-12-02 | promotion | Crier | "Every clip Crier cut waited a full day for the host’s OK." | 31.9 | 2 / 0% / 0 | 2 imp, 1 video view / 0% / 2 | 2 / 0% / 0 | 38 / 0% / 2 |
 | forge-signin-fix | 2026-12-02 | job-story | Forge | "Two customers couldn’t sign in, and the founders had a demo at noon." | 30.6 | 7 / 0% / 0 | 7 imp, 3 video views / 14.3% / 2 | 24 / 0% / 0 | 28 / 0% / 3 (1 clicked a homepage button and reached /inquire) |
-| atlas-packing-checklist | 2026-12-02 | staffing | Atlas | "Only one person knew how to pack the wholesale orders." | 31.0 | 8 / 0% / 0 | 4 imp / 0% / 0 | 32 / 0% / 0 | 7 / 0% / 2 |
+| atlas-packing-checklist | 2026-12-02 | staffing | Atlas | "Only one person knew how to pack the wholesale orders." | 31.0 | 9 / 0% / 0 | 4 imp / 0% / 0 | 32 / 0% / 0 | 7 / 0% / 2 |
+| gauge-promoted | 2026-12-03 | promotion | Gauge | "Her services page came up in three hundred searches. Nobody clicked." | 32.3 | 31 / 3.2% / 0 | 1 imp / 0% / 0 | 3 / 0% / 0 | 2 / 0% / 3 |
+| prism-written-down | 2026-12-03 | product-fact | Prism | "Signups were up eighteen percent, and the founder wanted to know why." | 27.7 | 15 / 0% / 0 | 1 imp / 0% / 2 | 27 / 0% / 0 | 12 / 0% / 2 |
 
 ## Lessons
 
-- 2026-12-04 · *hint* (two reels, thin numbers): the top two put a customer waiting in the hook and the
+- 2026-12-05 (21:00) · *rule* (three top reels against three bottom ones; thin numbers, so a rule that
+  one week of data can still retire): put customers in the hook. With eight C2 reels ranked, the top
+  third all open on customers waiting or gone quiet (forge-signin-fix: locked out before a demo, 5
+  visits and the first /inquire; beacon-promoted: replies that couldn't go out, 6; haven-cold-quotes:
+  quotes nobody called back on, 6), and the bottom third all open on the owner's own work or numbers
+  (gauge-promoted: a page nobody clicked, 3; ledger-late-invoices, 2; atlas-packing-checklist, 2).
+  The middle (crier-promoted 4, prism-written-down 4) is owner-side too. herald-paused (comments
+  piling up) also has a session that reached /inquire. Every reel still has 2 to 6 visits.
+- ~~2026-12-04 · *hint*~~ (merged into the 2026-12-05 rule above): the top two put a customer waiting in the hook and the
   first beat (forge-signin-fix: customers locked out before a demo; beacon-promoted: customer replies
   that couldn't go out), while the bottom two open on the owner's own backlog (crier-promoted: clips
   waiting for the host; ledger-late-invoices: invoices to chase). Ranking of the five C2 reels
   measured: forge-signin-fix (5 visits, the only one to reach /inquire), beacon-promoted (6, a repost
   on X), haven-cold-quotes (6), crier-promoted (4), ledger-late-invoices (2). Every reel has 2 to 6
   visits, two or three a platform, so one more visit reorders it: a hint to test, not a rule.
-- 2026-12-05 · the hint holds, still a hint: atlas-packing-checklist (staffing, 2 visits, all from
+- ~~2026-12-05 · the hint holds, still a hint~~ (now the rule above): atlas-packing-checklist (staffing, 2 visits, all from
   YouTube) joins the bottom third with ledger-late-invoices, and it too opens on the owner's own
   backlog (one person who knows how to pack), not a customer waiting. Ranking of the six C2 reels
   measured: forge-signin-fix (5, /inquire), beacon-promoted (6, one X repost), haven-cold-quotes (6),
@@ -71,3 +81,5 @@ measured reels; rotate the star across the five teams.
 2026-12-04 (21:00): rows added for crier-promoted and forge-signin-fix (`latest`, about two days; no `day2` yet), a YouTube column added, and the older rows refreshed to the desk's `day2` numbers. Five C2 reels measured, so the first ranking and the first *hint* (a customer waiting in the hook). Today both new reels test it: beacon-saturday-orders (job-story, Customers, opens on a `chat` of customers asking where their orders are) and haven-made-senior (promotion, Customers, Junior → Senior on follow-ups, hook on customers ready to hire). Neither repeats the bottom two's title opening or owner's-backlog hook. Experiment: haven-made-senior is the first C2 reel to open on a `quote` card. lloyd-one-place refilmed after the voice misread "cofounders" (now "founders"). Arms written: job-story 6, promotion 6, staffing 2, product-fact 3, founder 0 (still no published founder post in inputs/blog).
 
 2026-12-05 (13:00): row added for atlas-packing-checklist (`latest`, two days; no `day2` yet); six C2 reels ranked; the hint (a customer waiting in the hook) holds with a third bottom reel on the owner's backlog. Today: forge-phone-orders (job-story, Projects & engineering, from the blog post on testing mobile forms with the keyboard open): customers giving up in the hook, to test the hint again. Experiment: the first C2 reel to open on a `people` scene (the shoppers who gave up). Not the bottom reels' hook shape or opening (title, owner's backlog). Arms written: job-story 7, promotion 6, staffing 2, product-fact 3, founder 0 (still no published founder post in inputs/blog).
+
+2026-12-05 (21:00): rows added for gauge-promoted (day2) and prism-written-down (`latest`, two days; no `day2` yet); eight C2 reels ranked, and the customer-in-the-hook hint is now a *rule* (top three all customers, bottom three all the owner's own work). Today both reels follow it: herald-made-senior (promotion, Customers, Junior → Senior on restock questions, opens on a `chat` of customers' comments) and lloyd-first-calls (staffing, Operations, people waiting three days for a first call, opens on a `timeline`). Neither repeats a bottom reel's star, opening (title, count) or owner's-backlog hook. Arms written: job-story 7, promotion 7, staffing 3, product-fact 3, founder 0 (still no published founder post in inputs/blog). Staffing and product-fact still need a third measured reel each; founder needs a source.
