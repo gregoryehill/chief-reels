@@ -20,6 +20,7 @@ visits that reached `/inquire`, then visits, shares, engagement and views. Rows 
 | haven-cold-quotes | 2026-12-01 | job-story | Haven | "Two quotes went out Thursday, and by Friday nobody had called back." | 30.9 | 8 / 0% / 0 | 12 imp, 3 video views / 0% / 3 | 124 / 0% / 3 | not posted |
 | crier-promoted | 2026-12-02 | promotion | Crier | "Every clip Crier cut waited a full day for the host’s OK." | 31.9 | 2 / 0% / 0 | 2 imp, 1 video view / 0% / 2 | 2 / 0% / 0 | 38 / 0% / 2 |
 | forge-signin-fix | 2026-12-02 | job-story | Forge | "Two customers couldn’t sign in, and the founders had a demo at noon." | 30.6 | 7 / 0% / 0 | 7 imp, 3 video views / 14.3% / 2 | 24 / 0% / 0 | 28 / 0% / 3 (1 clicked a homepage button and reached /inquire) |
+| atlas-packing-checklist | 2026-12-02 | staffing | Atlas | "Only one person knew how to pack the wholesale orders." | 31.0 | 8 / 0% / 0 | 4 imp / 0% / 0 | 32 / 0% / 0 | 7 / 0% / 2 |
 
 ## Lessons
 
@@ -30,6 +31,14 @@ visits that reached `/inquire`, then visits, shares, engagement and views. Rows 
   measured: forge-signin-fix (5 visits, the only one to reach /inquire), beacon-promoted (6, a repost
   on X), haven-cold-quotes (6), crier-promoted (4), ledger-late-invoices (2). Every reel has 2 to 6
   visits, two or three a platform, so one more visit reorders it: a hint to test, not a rule.
+- 2026-12-05 · the hint holds, still a hint: atlas-packing-checklist (staffing, 2 visits, all from
+  YouTube) joins the bottom third with ledger-late-invoices, and it too opens on the owner's own
+  backlog (one person who knows how to pack), not a customer waiting. Ranking of the six C2 reels
+  measured: forge-signin-fix (5, /inquire), beacon-promoted (6, one X repost), haven-cold-quotes (6),
+  crier-promoted (4), ledger-late-invoices (2), atlas-packing-checklist (2). The bottom side now has
+  three owner's-backlog hooks, the top side still only two customer-waiting ones; a third top reel
+  makes it a rule. Early sign, not measured yet: herald-paused (hook: comments piling up) had a
+  YouTube session reach /inquire within a day.
 - 2026-12-04 · note, not a lesson: YouTube (posting since December 2) sends visits on every reel it
   carries and gave the only /inquire so far; the desk's report had no `day2` for the newest rows, so
   they use `latest` (about 2 days).
@@ -60,3 +69,5 @@ measured reels; rotate the star across the five teams.
 2026-12-04 (13:00): row added for haven-cold-quotes (`latest` numbers, day 2½; the desk gave no `day2`; no YouTube post). Three C2 reels measured, under the four a ranking needs, and all thin (2 to 6 visits, none past the homepage), so still no lessons. PostHog: still only forge-signin-fix (YouTube) has a session that clicked a homepage button and reached `/inquire`. Today: lloyd-one-place (product-fact, Operations, first Lloyd, the homepage fact that your people and your AI team work in one place), so all 15 workers have now starred. It opens on a `chat`, the second chat opening after forge-signin-fix, to see whether that opening holds up once both are measured (one reel, not a lesson). Arms written: job-story 5, promotion 5, staffing 2, product-fact 3, founder 0 (still no published founder post in inputs/blog).
 
 2026-12-04 (21:00): rows added for crier-promoted and forge-signin-fix (`latest`, about two days; no `day2` yet), a YouTube column added, and the older rows refreshed to the desk's `day2` numbers. Five C2 reels measured, so the first ranking and the first *hint* (a customer waiting in the hook). Today both new reels test it: beacon-saturday-orders (job-story, Customers, opens on a `chat` of customers asking where their orders are) and haven-made-senior (promotion, Customers, Junior → Senior on follow-ups, hook on customers ready to hire). Neither repeats the bottom two's title opening or owner's-backlog hook. Experiment: haven-made-senior is the first C2 reel to open on a `quote` card. lloyd-one-place refilmed after the voice misread "cofounders" (now "founders"). Arms written: job-story 6, promotion 6, staffing 2, product-fact 3, founder 0 (still no published founder post in inputs/blog).
+
+2026-12-05 (13:00): row added for atlas-packing-checklist (`latest`, two days; no `day2` yet); six C2 reels ranked; the hint (a customer waiting in the hook) holds with a third bottom reel on the owner's backlog. Today: forge-phone-orders (job-story, Projects & engineering, from the blog post on testing mobile forms with the keyboard open): customers giving up in the hook, to test the hint again. Experiment: the first C2 reel to open on a `people` scene (the shoppers who gave up). Not the bottom reels' hook shape or opening (title, owner's backlog). Arms written: job-story 7, promotion 6, staffing 2, product-fact 3, founder 0 (still no published founder post in inputs/blog).
