@@ -1,0 +1,29 @@
+{
+  "name": "forge-phone-orders",
+  "brand": "chief",
+  "made": "2026-12-05",
+  "seconds": 37.86,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/forge-phone-orders.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/forge-phone-orders.jpg",
+  "coverMs": 3561,
+  "page": "https://letchief.work/",
+  "hook": "Started a cake order on a phone",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "On phones, the keyboard hid the Order button, and customers gave up. An example: a two-person bakery. Beacon logged a customer’s note, and Forge, the engineer on Chief’s AI team, fixed the form and wrote the phone test. With no real phone to test on, Forge left that check for the owner.\n\nGrow your business without hiring. Get your team at letchief.work. The setup call is free.\n\nletchief.work\n\n#smallbusiness #bakery #ecommerce",
+    "tiktok": "On phones, the keyboard hid the Order button, and customers gave up. An example: a two-person bakery. Beacon logged a customer’s note, and Forge, the engineer on Chief’s AI team, fixed the form and wrote the phone test. With no real phone to test on, Forge left that check for the owner. Grow your business without hiring. Get your team at letchief.work. The setup call is free. letchief.work #smallbusiness #bakery #ecommerce",
+    "facebook": "On phones, the keyboard hid the Order button, and customers gave up. An example: a two-person bakery. Beacon logged a customer’s note, and Forge, the engineer on Chief’s AI team, fixed the form and wrote the phone test. With no real phone to test on, Forge left that check for the owner.\n\nGrow your business without hiring. Get your team at letchief.work. The setup call is free.\n\nhttps://letchief.work/?utm_source=facebook&utm_medium=video&utm_campaign=forge-phone-orders",
+    "linkedin": "On phones, the keyboard hid the Order button, and customers gave up. On phones, the keyboard hid the Order button, and customers gave up.\n\nAn example: a two-person bakery, with holiday cake orders due Friday. Beacon, the AI employee on support, logged a customer’s note. Forge, the engineer, found the cause by ten, fixed the layout and wrote the test: type, hide the keyboard, scroll, edit.\n\nForge had no real phone to test on, so they didn’t call it fixed. That check went to the owner, who ran the steps in two minutes and said ship it.\n\nBy Friday, eighteen cake orders came in from phones. Forge is one of 15 workers on Chief’s ready-made team, set up with you on a free 30-minute call:\n\nhttps://letchief.work/?utm_source=linkedin&utm_medium=video&utm_campaign=forge-phone-orders",
+    "x": "On phones, the keyboard hid the Order button, and customers gave up. On phones, the keyboard hid the Order button, and customers gave up. An example: Forge fixed a bakery’s form, had no real phone to test on, and left that check for the owner instead of calling it fixed.",
+    "youtube_title": "On phones, the keyboard hid the Order button, and customers gave up.",
+    "youtube_description": "On phones, the keyboard hid the Order button, and customers gave up. An example: a two-person bakery. Beacon logged a customer’s note, and Forge, the engineer on Chief’s AI team, fixed the form and wrote the phone test. With no real phone to test on, Forge left that check for the owner.\n\nGrow your business without hiring. Get your team at letchief.work. The setup call is free.\n\nhttps://letchief.work/?utm_source=youtube&utm_medium=video&utm_campaign=forge-phone-orders"
+  },
+  "tags": [
+    "smallbusiness",
+    "bakery",
+    "ecommerce"
+  ]
+}
