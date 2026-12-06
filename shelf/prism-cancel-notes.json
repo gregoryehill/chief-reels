@@ -1,0 +1,29 @@
+{
+  "name": "prism-cancel-notes",
+  "brand": "chief",
+  "made": "2026-12-06",
+  "seconds": 35.56,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/prism-cancel-notes.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/prism-cancel-notes.jpg",
+  "coverMs": 3149,
+  "page": "https://letchief.work/use-cases/google-sheets-weekly-report",
+  "hook": "Customers who canceled",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "Nine customers canceled in November, three times the usual. An example: a four-person software startup. Prism, the data analyst on Chief’s AI team, read every cancel note, found the reason six of them shared, and left what to fix first to the founders.\n\nGet your team at letchief.work. The 30-minute setup call is free.\n\nletchief.work\n\n#startups #saas #customerretention",
+    "tiktok": "Nine customers canceled in November, three times the usual. An example: a four-person software startup. Prism, the data analyst on Chief’s AI team, read every cancel note, found the reason six of them shared, and left what to fix first to the founders. Get your team at letchief.work. The 30-minute setup call is free. letchief.work #startups #saas #customerretention",
+    "facebook": "Nine customers canceled in November, three times the usual. An example: a four-person software startup. Prism, the data analyst on Chief’s AI team, read every cancel note, found the reason six of them shared, and left what to fix first to the founders.\n\nGet your team at letchief.work. The 30-minute setup call is free.\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=facebook&utm_medium=video&utm_campaign=prism-cancel-notes",
+    "linkedin": "Nine customers canceled in November, three times the usual. Nine customers canceled in November, three times the usual.\n\nAn example: a four-person software startup. Prism, their AI employee on the numbers, read every cancel note. Six of the nine said the same thing: the export to their spreadsheet kept failing.\n\nTwo gave no reason, so Prism didn’t guess at those. And what to fix first was the founders’ call, so Prism left it with them.\n\nThey put the export first, and Forge had it fixed by Thursday. Since then, nobody has canceled over it. Meet the team, and book the free setup call:\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=linkedin&utm_medium=video&utm_campaign=prism-cancel-notes",
+    "x": "Nine customers canceled in November, three times the usual. Nine customers canceled in November, three times the usual. An example: Prism read every cancel note, found six blamed the same broken export, and left what to fix first to the founders.",
+    "youtube_title": "Nine customers canceled in November, three times the usual.",
+    "youtube_description": "Nine customers canceled in November, three times the usual. An example: a four-person software startup. Prism, the data analyst on Chief’s AI team, read every cancel note, found the reason six of them shared, and left what to fix first to the founders.\n\nGet your team at letchief.work. The 30-minute setup call is free.\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=youtube&utm_medium=video&utm_campaign=prism-cancel-notes"
+  },
+  "tags": [
+    "startups",
+    "saas",
+    "customerretention"
+  ]
+}
