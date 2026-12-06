@@ -2,32 +2,43 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-05T18:30:23.036Z",
+   "lastPostAt": "2026-12-05T23:00:17.044Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-05T18:30:23.036Z",
+   "lastPostAt": "2026-12-05T23:00:17.044Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-05T18:30:23.036Z",
+   "lastPostAt": "2026-12-05T23:00:17.044Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-05T18:30:23.036Z",
+   "lastPostAt": "2026-12-05T23:00:17.044Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-05T21:09:38.486Z",
+ "checkedAt": "2026-12-06T13:09:35.923Z",
  "lastSlots": [
+  {
+   "at": "2026-12-05T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "beacon-saturday-orders to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-05T18:30:00.000Z",
    "posted": {
@@ -49,17 +60,6 @@
    },
    "ran": true,
    "result": "mercury-monday-plan to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-04T23:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "herald-paused to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
@@ -72,7 +72,7 @@
  ],
  "status": "warn",
  "stock": {
-  "slotsCovered": 4,
-  "unposted": 4
+  "slotsCovered": 5,
+  "unposted": 5
  }
 }
