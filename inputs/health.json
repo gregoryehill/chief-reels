@@ -2,32 +2,54 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-05T23:00:17.044Z",
+   "lastPostAt": "2026-12-06T18:30:23.052Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-05T23:00:17.044Z",
+   "lastPostAt": "2026-12-06T18:30:23.052Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-05T23:00:17.044Z",
+   "lastPostAt": "2026-12-06T18:30:23.052Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-05T23:00:17.044Z",
+   "lastPostAt": "2026-12-06T18:30:23.052Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-06T13:09:35.923Z",
+ "checkedAt": "2026-12-06T20:46:03.925Z",
  "lastSlots": [
+  {
+   "at": "2026-12-06T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "lloyd-one-place to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
+  {
+   "at": "2026-12-06T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "haven-made-senior to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-05T23:00:00.000Z",
    "posted": {
@@ -38,28 +60,6 @@
    },
    "ran": true,
    "result": "beacon-saturday-orders to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-05T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "weaver-holiday-sale to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-05T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "mercury-monday-plan to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
@@ -72,7 +72,7 @@
  ],
  "status": "warn",
  "stock": {
-  "slotsCovered": 5,
-  "unposted": 5
+  "slotsCovered": 4,
+  "unposted": 4
  }
 }
