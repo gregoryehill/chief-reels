@@ -2,32 +2,54 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-06T23:00:17.058Z",
+   "lastPostAt": "2026-12-07T18:30:23.081Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-06T23:00:17.058Z",
+   "lastPostAt": "2026-12-07T18:30:23.081Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-06T23:00:17.058Z",
+   "lastPostAt": "2026-12-07T18:30:23.081Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-06T23:00:17.058Z",
+   "lastPostAt": "2026-12-07T18:30:23.081Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-07T13:09:42.342Z",
+ "checkedAt": "2026-12-07T21:09:41.324Z",
  "lastSlots": [
+  {
+   "at": "2026-12-07T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "lloyd-first-calls to youtube, facebook, linkedin; herald-made-senior to x; 4 unposted on the shelf"
+  },
+  {
+   "at": "2026-12-07T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "herald-made-senior to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-06T23:00:00.000Z",
    "posted": {
@@ -38,28 +60,6 @@
    },
    "ran": true,
    "result": "forge-phone-orders to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-06T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "lloyd-one-place to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-06T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "haven-made-senior to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
@@ -72,7 +72,7 @@
  ],
  "status": "warn",
  "stock": {
-  "slotsCovered": 5,
-  "unposted": 5
+  "slotsCovered": 4,
+  "unposted": 4
  }
 }
