@@ -2,32 +2,54 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-07T23:00:17.077Z",
+   "lastPostAt": "2026-12-08T18:30:23.163Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-07T23:00:17.077Z",
+   "lastPostAt": "2026-12-08T18:30:23.163Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-07T23:00:17.077Z",
+   "lastPostAt": "2026-12-08T18:30:23.163Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-07T23:00:17.077Z",
+   "lastPostAt": "2026-12-08T18:30:23.163Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-08T13:09:59.669Z",
+ "checkedAt": "2026-12-08T21:09:57.808Z",
  "lastSlots": [
+  {
+   "at": "2026-12-08T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "scout-gift-box-price to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
+  {
+   "at": "2026-12-08T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "prism-cancel-notes to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-07T23:00:00.000Z",
    "posted": {
@@ -38,41 +60,20 @@
    },
    "ran": true,
    "result": "ledger-friday-invoice to youtube, facebook, linkedin; lloyd-first-calls to x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-07T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "lloyd-first-calls to youtube, facebook, linkedin; herald-made-senior to x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-07T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "herald-made-senior to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "notes",
-   "fix": "Crier’s social queue routine writes them into the queue (https://letchief.work/api/social/ledger).",
-   "message": "No text notes are queued for the next 24 hours.",
-   "severity": "warn"
+   "fix": "Check https://letchief.work/api/social/ledger?days=2.",
+   "message": "The site's ledger could not be read, so what is queued ahead is unknown: Error: https://letchief.work/api/social/ledger: no answer in 20 seconds",
+   "severity": "warn",
+   "since": "2026-12-08T21:04:04.690Z"
   }
  ],
  "status": "warn",
  "stock": {
-  "slotsCovered": 5,
-  "unposted": 5
+  "slotsCovered": 4,
+  "unposted": 4
  }
 }
