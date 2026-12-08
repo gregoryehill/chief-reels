@@ -4,25 +4,25 @@
    "handle": "Gregory Hill",
    "platform": "facebook",
    "readable": true,
-   "seen": "2026-12-08T21:03:58.555Z"
+   "seen": "2026-12-08T23:03:42.167Z"
   },
   {
    "handle": "Gregory Hill",
    "platform": "linkedin",
    "readable": true,
-   "seen": "2026-12-08T21:03:58.555Z"
+   "seen": "2026-12-08T23:03:42.167Z"
   },
   {
    "handle": "letchiefwork",
    "platform": "x",
    "readable": true,
-   "seen": "2026-12-08T21:03:58.555Z"
+   "seen": "2026-12-08T23:03:42.167Z"
   },
   {
    "handle": "@letchiefwork",
    "platform": "youtube",
    "readable": true,
-   "seen": "2026-12-08T21:03:58.555Z"
+   "seen": "2026-12-08T23:03:42.167Z"
   }
  ],
  "brand": "chief",
@@ -607,7 +607,7 @@
     "shares": 0
    },
    "link": "https://letchief.work/?utm_source=linkedin&utm_medium=social&utm_campaign=home&utm_content=li-2026-12-02-beacon-promoted-to-junior",
-   "measured": "2026-12-08T02:03:51.902Z",
+   "measured": "2026-12-08T23:03:42.167Z",
    "platform": "linkedin",
    "state": "live",
    "url": "https://www.linkedin.com/feed/update/urn:li:share:7533928269990182913/"
@@ -840,6 +840,40 @@
  ],
  "posting": true,
  "reels": [
+  {
+   "posts": {
+    "facebook": {
+     "at": "2026-12-08T23:00:17.051Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://www.facebook.com/reel/1167032709157706"
+    },
+    "linkedin": {
+     "at": "2026-12-08T23:00:17.051Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536203107127599105/"
+    },
+    "x": {
+     "at": "2026-12-08T23:00:17.051Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://x.com/letchiefwork/status/2130437474602058188"
+    },
+    "youtube": {
+     "at": "2026-12-08T23:00:17.051Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://www.youtube.com/watch?v=rk9-Mo51gxI"
+    }
+   },
+   "reel": "compass-made-junior",
+   "seconds": 31.84,
+   "test": {
+    "arm": "promotion",
+    "exp": "C2"
+   }
+  },
   {
    "posts": {
     "facebook": {
@@ -1130,37 +1164,62 @@
     "facebook": {
      "at": "2026-12-06T23:00:17.058Z",
      "by": "desk",
+     "day2": {
+      "comments": 0,
+      "likes": 0,
+      "views": 173
+     },
      "latest": {
       "comments": 0,
       "likes": 0,
-      "views": 171
+      "views": 173
      },
-     "measured": "2026-12-08T02:03:51.902Z",
+     "measured": "2026-12-08T23:03:42.167Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/1184894570858732"
     },
     "linkedin": {
      "at": "2026-12-06T23:00:17.058Z",
      "by": "desk",
+     "day2": {
+      "clicks": 0,
+      "comments": 0,
+      "impressions": 8,
+      "likes": 0,
+      "shares": 0,
+      "time_watched_ms": 23494,
+      "video_viewers": 3,
+      "video_views": 3,
+      "watch_time_ms": 19213,
+      "watch_time_seconds": 23.494
+     },
      "latest": {
       "clicks": 0,
       "comments": 0,
-      "impressions": 7,
+      "impressions": 8,
       "likes": 0,
       "shares": 0,
-      "time_watched_ms": 21426,
-      "video_viewers": 2,
-      "video_views": 2,
-      "watch_time_ms": 17145,
-      "watch_time_seconds": 21.426
+      "time_watched_ms": 23494,
+      "video_viewers": 3,
+      "video_views": 3,
+      "watch_time_ms": 19213,
+      "watch_time_seconds": 23.494
      },
-     "measured": "2026-12-08T02:03:51.902Z",
+     "measured": "2026-12-08T23:03:42.167Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535478327130779649/"
     },
     "x": {
      "at": "2026-12-06T23:00:17.058Z",
      "by": "desk",
+     "day2": {
+      "bookmarks": 0,
+      "impressions": 4,
+      "likes": 0,
+      "quotes": 0,
+      "replies": 0,
+      "reposts": 0
+     },
      "latest": {
       "bookmarks": 0,
       "impressions": 4,
@@ -1169,20 +1228,26 @@
       "replies": 0,
       "reposts": 0
      },
-     "measured": "2026-12-08T02:03:51.902Z",
+     "measured": "2026-12-08T23:03:42.167Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2129712675202515243"
     },
     "youtube": {
      "at": "2026-12-06T23:00:17.058Z",
      "by": "desk",
+     "day2": {
+      "comments": 0,
+      "favorites": 0,
+      "likes": 0,
+      "views": 22
+     },
      "latest": {
       "comments": 0,
       "favorites": 0,
       "likes": 0,
       "views": 22
      },
-     "measured": "2026-12-08T02:03:51.902Z",
+     "measured": "2026-12-08T23:03:42.167Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=wDeqBPMLzwQ"
     }

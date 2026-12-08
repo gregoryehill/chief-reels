@@ -2,32 +2,43 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-08T18:30:23.163Z",
+   "lastPostAt": "2026-12-08T23:00:17.051Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-08T18:30:23.163Z",
+   "lastPostAt": "2026-12-08T23:00:17.051Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-08T18:30:23.163Z",
+   "lastPostAt": "2026-12-08T23:00:17.051Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-08T18:30:23.163Z",
+   "lastPostAt": "2026-12-08T23:00:17.051Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-08T21:09:57.808Z",
+ "checkedAt": "2026-12-08T23:39:53.206Z",
  "lastSlots": [
+  {
+   "at": "2026-12-08T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "compass-made-junior to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-08T18:30:00.000Z",
    "posted": {
@@ -65,15 +76,14 @@
  "problems": [
   {
    "area": "notes",
-   "fix": "Check https://letchief.work/api/social/ledger?days=2.",
-   "message": "The site's ledger could not be read, so what is queued ahead is unknown: Error: https://letchief.work/api/social/ledger: no answer in 20 seconds",
-   "severity": "warn",
-   "since": "2026-12-08T21:04:04.690Z"
+   "fix": "Crier’s social queue routine writes them into the queue (https://letchief.work/api/social/ledger).",
+   "message": "No text notes are queued for the next 24 hours.",
+   "severity": "warn"
   }
  ],
  "status": "warn",
  "stock": {
-  "slotsCovered": 4,
-  "unposted": 4
+  "slotsCovered": 5,
+  "unposted": 5
  }
 }
