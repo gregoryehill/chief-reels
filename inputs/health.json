@@ -26,7 +26,7 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-08T23:39:53.206Z",
+ "checkedAt": "2026-12-09T13:12:18.898Z",
  "lastSlots": [
   {
    "at": "2026-12-08T23:00:00.000Z",
@@ -60,17 +60,6 @@
    },
    "ran": true,
    "result": "prism-cancel-notes to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-07T23:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "ledger-friday-invoice to youtube, facebook, linkedin; lloyd-first-calls to x; 5 unposted on the shelf"
   }
  ],
  "problems": [
