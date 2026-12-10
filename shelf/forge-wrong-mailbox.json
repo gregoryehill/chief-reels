@@ -1,0 +1,29 @@
+{
+  "name": "forge-wrong-mailbox",
+  "brand": "chief",
+  "made": "2026-12-10",
+  "seconds": 34.26,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/forge-wrong-mailbox.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/forge-wrong-mailbox.jpg",
+  "coverMs": 3645,
+  "page": "https://letchief.work/",
+  "hook": "Four customers said they never got a reply. It was Saturday morning.",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "Four customers said they never got a reply. It was Saturday morning. An example: a three-person ceramics shop. Beacon had answered all four, and Forge, the engineer on Chief’s AI team, found the replies going out from an old address, fixed it, tested it, and left the owner one yes: resend the four.\n\nBook the free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #customerservice #email",
+    "tiktok": "Four customers said they never got a reply. It was Saturday morning. An example: a three-person ceramics shop. Beacon had answered all four, and Forge, the engineer on Chief’s AI team, found the replies going out from an old address, fixed it, tested it, and left the owner one yes: resend the four. Book the free 30-minute setup call at letchief.work. letchief.work #smallbusiness #customerservice #email",
+    "facebook": "Four customers said they never got a reply. It was Saturday morning. An example: a three-person ceramics shop. Beacon had answered all four, and Forge, the engineer on Chief’s AI team, found the replies going out from an old address, fixed it, tested it, and left the owner one yes: resend the four.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=facebook&utm_medium=video&utm_campaign=forge-wrong-mailbox",
+    "linkedin": "Four customers said they never got a reply. It was Saturday morning. An example: a three-person ceramics shop. Beacon, their support worker, had answered all four. Forge, their AI engineer, checked the Sent folder first: the replies had gone out from the shop’s old address.\n\nForge switched replies to the shop’s own mailbox and sent the owner a test before anything else. Resending the four was the owner’s call, so Forge asked. By nine, all four customers had their answers.\n\nWe set up your team with you on a free 30-minute call:\n\nhttps://letchief.work/?utm_source=linkedin&utm_medium=video&utm_campaign=forge-wrong-mailbox",
+    "x": "Four customers said they never got a reply. It was Saturday morning. An example: Forge found a ceramics shop’s replies going out from an old address, fixed it, tested it on the owner first, and asked before resending the four.",
+    "youtube_title": "Four customers said they never got a reply. It was Saturday morning.",
+    "youtube_description": "Four customers said they never got a reply. It was Saturday morning. An example: a three-person ceramics shop. Beacon had answered all four, and Forge, the engineer on Chief’s AI team, found the replies going out from an old address, fixed it, tested it, and left the owner one yes: resend the four.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=youtube&utm_medium=video&utm_campaign=forge-wrong-mailbox"
+  },
+  "tags": [
+    "smallbusiness",
+    "customerservice",
+    "email"
+  ]
+}

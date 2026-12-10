@@ -126,5 +126,13 @@
   {
     "name": "mercury-opens-not-quotes",
     "made": "2026-12-09"
+  },
+  {
+    "name": "forge-wrong-mailbox",
+    "made": "2026-12-10"
+  },
+  {
+    "name": "lloyd-own-logins",
+    "made": "2026-12-10"
   }
 ]
