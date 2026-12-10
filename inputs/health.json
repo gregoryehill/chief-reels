@@ -26,7 +26,7 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-10T03:25:51.712Z",
+ "checkedAt": "2026-12-10T13:09:50.363Z",
  "lastSlots": [
   {
    "at": "2026-12-09T23:00:00.000Z",
@@ -72,7 +72,7 @@
  ],
  "status": "warn",
  "stock": {
-  "slotsCovered": 5,
-  "unposted": 5
+  "slotsCovered": 4,
+  "unposted": 4
  }
 }
