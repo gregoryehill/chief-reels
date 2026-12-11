@@ -2,32 +2,43 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-10T18:30:23.094Z",
+   "lastPostAt": "2026-12-10T23:00:17.098Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-10T18:30:23.094Z",
+   "lastPostAt": "2026-12-10T23:00:17.098Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-10T18:30:23.094Z",
+   "lastPostAt": "2026-12-10T23:00:17.098Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-10T18:30:23.094Z",
+   "lastPostAt": "2026-12-10T23:00:17.098Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-10T21:09:58.227Z",
+ "checkedAt": "2026-12-11T06:00:51.689Z",
  "lastSlots": [
+  {
+   "at": "2026-12-10T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "ledger-paid-or-not to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
   {
    "at": "2026-12-10T18:30:00.000Z",
    "posted": {
@@ -49,17 +60,6 @@
    },
    "ran": true,
    "result": "charter-unread-pages to youtube, facebook, linkedin, x; 6 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-09T23:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "haven-contact-left to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
@@ -72,7 +72,7 @@
  ],
  "status": "warn",
  "stock": {
-  "slotsCovered": 5,
-  "unposted": 5
+  "slotsCovered": 4,
+  "unposted": 4
  }
 }
