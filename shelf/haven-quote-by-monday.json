@@ -1,0 +1,29 @@
+{
+  "name": "haven-quote-by-monday",
+  "brand": "chief",
+  "made": "2026-12-11",
+  "seconds": 27.91,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/haven-quote-by-monday.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/haven-quote-by-monday.jpg",
+  "coverMs": 3645,
+  "page": "https://letchief.work/use-cases/customer-follow-ups",
+  "hook": "A restaurant wants forty custom mugs, and a quote by Monday morning.",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "A restaurant wants forty custom mugs, and a quote by Monday morning. An example: a three-person ceramics shop. Haven, the sales and follow-up worker on Chief’s AI team, drafted the quote from the shop’s price list and didn’t send it: the blue glaze had no price, and Haven won’t guess one. The owner set it, and the quote went out Monday at eight.\n\nBook the free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #ceramics #sales",
+    "tiktok": "A restaurant wants forty custom mugs, and a quote by Monday morning. An example: a three-person ceramics shop. Haven, the sales and follow-up worker on Chief’s AI team, drafted the quote from the shop’s price list and didn’t send it: the blue glaze had no price, and Haven won’t guess one. The owner set it, and the quote went out Monday at eight. Book the free 30-minute setup call at letchief.work. letchief.work #smallbusiness #ceramics #sales",
+    "facebook": "A restaurant wants forty custom mugs, and a quote by Monday morning. An example: a three-person ceramics shop. Haven, the sales and follow-up worker on Chief’s AI team, drafted the quote from the shop’s price list and didn’t send it: the blue glaze had no price, and Haven won’t guess one. The owner set it, and the quote went out Monday at eight.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=facebook&utm_medium=video&utm_campaign=haven-quote-by-monday",
+    "linkedin": "A restaurant wants forty custom mugs, and a quote by Monday morning. An example: a three-person ceramics shop. Haven, their AI employee for sales and follow-ups, drafted the quote on Saturday from the shop’s price list.\n\nHaven didn’t send it. The restaurant wanted a blue glaze, and the blue glaze isn’t on the price list. Haven won’t guess a price, so that one line went to the owner.\n\nThe owner set it at $4 a mug. Haven sent the quote Monday at eight, at the owner’s price, and the restaurant said yes by lunch.\n\nWe staff your team, and set each worker’s level, with you on a free 30-minute call:\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=linkedin&utm_medium=video&utm_campaign=haven-quote-by-monday",
+    "x": "A restaurant wants forty custom mugs, and a quote by Monday morning. An example: Haven drafted the quote Saturday from the price list and held it, because the blue glaze had no price. The owner set it. The quote went out Monday at eight.",
+    "youtube_title": "A restaurant wants forty custom mugs, and a quote by Monday morning.",
+    "youtube_description": "A restaurant wants forty custom mugs, and a quote by Monday morning. An example: a three-person ceramics shop. Haven, the sales and follow-up worker on Chief’s AI team, drafted the quote from the shop’s price list and didn’t send it: the blue glaze had no price, and Haven won’t guess one. The owner set it, and the quote went out Monday at eight.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=youtube&utm_medium=video&utm_campaign=haven-quote-by-monday"
+  },
+  "tags": [
+    "smallbusiness",
+    "ceramics",
+    "sales"
+  ]
+}
