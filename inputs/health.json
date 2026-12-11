@@ -2,32 +2,54 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-10T23:00:17.098Z",
+   "lastPostAt": "2026-12-11T18:30:23.039Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-10T23:00:17.098Z",
+   "lastPostAt": "2026-12-11T18:30:23.039Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-10T23:00:17.098Z",
+   "lastPostAt": "2026-12-11T18:30:23.039Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-10T23:00:17.098Z",
+   "lastPostAt": "2026-12-11T18:30:23.039Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-11T13:09:53.812Z",
+ "checkedAt": "2026-12-11T21:11:06.286Z",
  "lastSlots": [
+  {
+   "at": "2026-12-11T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "mercury-opens-not-quotes to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
+  {
+   "at": "2026-12-11T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "atlas-returns-made-junior to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-10T23:00:00.000Z",
    "posted": {
@@ -38,28 +60,6 @@
    },
    "ran": true,
    "result": "ledger-paid-or-not to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-10T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "weaver-glaze-photos to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-10T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "charter-unread-pages to youtube, facebook, linkedin, x; 6 unposted on the shelf"
   }
  ],
  "problems": [
