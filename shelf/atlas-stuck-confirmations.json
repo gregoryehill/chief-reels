@@ -1,0 +1,29 @@
+{
+  "name": "atlas-stuck-confirmations",
+  "brand": "chief",
+  "made": "2026-12-11",
+  "seconds": 31.88,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/atlas-stuck-confirmations.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/atlas-stuck-confirmations.jpg",
+  "coverMs": 3469,
+  "page": "https://letchief.work/",
+  "hook": "Six customers ordered on Sunday, and none of them got a confirmation.",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "Six customers ordered on Sunday, and none of them got a confirmation. An example: a three-person ceramics shop. Atlas, the operations worker on Chief’s AI team, read the six failed records without changing a setting: the password was fine, the big orders were too large to send. The owner approved a fix that keeps every item listed.\n\nBook the free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #ecommerce #operations",
+    "tiktok": "Six customers ordered on Sunday, and none of them got a confirmation. An example: a three-person ceramics shop. Atlas, the operations worker on Chief’s AI team, read the six failed records without changing a setting: the password was fine, the big orders were too large to send. The owner approved a fix that keeps every item listed. Book the free 30-minute setup call at letchief.work. letchief.work #smallbusiness #ecommerce #operations",
+    "facebook": "Six customers ordered on Sunday, and none of them got a confirmation. An example: a three-person ceramics shop. Atlas, the operations worker on Chief’s AI team, read the six failed records without changing a setting: the password was fine, the big orders were too large to send. The owner approved a fix that keeps every item listed.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=facebook&utm_medium=video&utm_campaign=atlas-stuck-confirmations",
+    "linkedin": "Six customers ordered on Sunday, and none of them got a confirmation. An example: a three-person ceramics shop. The first guess was the email password. Atlas, their AI employee for operations, was asked to find out why, and to change nothing while looking.\n\nAtlas read the six failed records. All six failed the same way: big orders, an email too large to send. Resetting the password would have sent the owner after the wrong problem.\n\nThe owner made one call: fix it, and keep every item listed. Forge made the fix, and Atlas checked that the next big order’s confirmation arrived in full.\n\nWe staff your team for jobs like this on a free 30-minute call:\n\nhttps://letchief.work/?utm_source=linkedin&utm_medium=video&utm_campaign=atlas-stuck-confirmations",
+    "x": "Six customers ordered on Sunday, and none of them got a confirmation. An example: the first guess was the email password. Atlas read the six failed records instead: big orders, too large to send. The owner approved a fix that keeps every item listed.",
+    "youtube_title": "Six customers ordered on Sunday, and none of them got a confirmation.",
+    "youtube_description": "Six customers ordered on Sunday, and none of them got a confirmation. An example: a three-person ceramics shop. Atlas, the operations worker on Chief’s AI team, read the six failed records without changing a setting: the password was fine, the big orders were too large to send. The owner approved a fix that keeps every item listed.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=youtube&utm_medium=video&utm_campaign=atlas-stuck-confirmations"
+  },
+  "tags": [
+    "smallbusiness",
+    "ecommerce",
+    "operations"
+  ]
+}
