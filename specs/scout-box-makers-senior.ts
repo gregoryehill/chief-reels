@@ -24,6 +24,8 @@ import type { ReelSpec } from '../engine/types'
 // Scout since December 6; Marketing's last star was Mercury on December 9. Not a bottom reel's
 // opening (title, count) or owner's-backlog hook. A new example business, a coffee roaster, instead
 // of Scout's two ceramics-shop stories.
+// Film hold (December 10): the transcript heard "cafe", "1st" and "chief.work", three words off the
+// script's count. The hook now says "by March" (the date stays on screen) and is read as "cafe".
 // Copy: `linkedin` and `x` follow the opening and do not repeat it (the engine prepends it).
 export const reel: ReelSpec = {
   format: 'Story',
@@ -31,7 +33,8 @@ export const reel: ReelSpec = {
   test: { exp: 'C2', arm: 'promotion' },
   beats: [
     {
-      say: 'A café wants sixty gift boxes by March first. Nobody has found a box maker.',
+      say: 'A café wants sixty gift boxes by March. Nobody has found a box maker.',
+      sayAs: 'A cafe wants sixty gift boxes by March. Nobody has found a box maker.',
       show: {
         kind: 'chat',
         where: 'Orders · a café',
