@@ -162,5 +162,17 @@
   {
     "name": "herald-allergy-test",
     "made": "2026-12-12"
+  },
+  {
+    "name": "atlas-quiet-alert",
+    "made": "2026-12-13"
+  },
+  {
+    "name": "ledger-missing-rate",
+    "made": "2026-12-13"
+  },
+  {
+    "name": "weaver-shipping-date",
+    "made": "2026-12-13"
   }
 ]

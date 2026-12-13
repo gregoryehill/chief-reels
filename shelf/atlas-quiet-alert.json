@@ -1,0 +1,29 @@
+{
+  "name": "atlas-quiet-alert",
+  "brand": "chief",
+  "made": "2026-12-13",
+  "seconds": 35.94,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/atlas-quiet-alert.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/atlas-quiet-alert.jpg",
+  "coverMs": 4316,
+  "page": "https://letchief.work/",
+  "hook": "Two customers’ repairs were overdue on Monday, and the late-job alert said nothing.",
+  "test": {
+    "exp": "C2",
+    "arm": "product-fact"
+  },
+  "captions": {
+    "instagram": "Two customers’ repairs were overdue on Monday, and the late-job alert said nothing. An example: a small plumbing company. Every Monday, Atlas, the operations worker on Chief’s AI team, tests the late-job alert with a test job, never a real customer, and writes down what happened. This Monday it expected a warning and got nothing, so the two late jobs went straight to the owner.\n\nBook the free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #plumbing #operations",
+    "tiktok": "Two customers’ repairs were overdue on Monday, and the late-job alert said nothing. An example: a small plumbing company. Every Monday, Atlas, the operations worker on Chief’s AI team, tests the late-job alert with a test job, never a real customer, and writes down what happened. This Monday it expected a warning and got nothing, so the two late jobs went straight to the owner. Book the free 30-minute setup call at letchief.work. letchief.work #smallbusiness #plumbing #operations",
+    "facebook": "Two customers’ repairs were overdue on Monday, and the late-job alert said nothing. An example: a small plumbing company. Every Monday, Atlas, the operations worker on Chief’s AI team, tests the late-job alert with a test job, never a real customer, and writes down what happened. This Monday it expected a warning and got nothing, so the two late jobs went straight to the owner.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=facebook&utm_medium=video&utm_campaign=atlas-quiet-alert",
+    "linkedin": "Two customers’ repairs were overdue on Monday, and the late-job alert said nothing. An example: a small plumbing company. A quiet alert can mean nothing is late. It can also mean the alert stopped working.\n\nEvery Monday, Atlas, their AI employee for operations, adds a test job marked overdue (never a real customer) and checks that the warning fires. Everything Atlas does is written down: what was checked, when, what should have happened, what did.\n\nThis Monday: expected a warning, got nothing. Atlas changed nothing and contacted no one, and put the two late jobs in front of the owner, who called both customers that morning.\n\nWe set up your team with you on a free 30-minute call:\n\nhttps://letchief.work/?utm_source=linkedin&utm_medium=video&utm_campaign=atlas-quiet-alert",
+    "x": "Two customers’ repairs were overdue on Monday, and the late-job alert said nothing. An example: every Monday, Atlas tests a plumber’s late-job alert with a test job and writes down what happened. Expected a warning, got nothing. The owner called both customers that morning.",
+    "youtube_title": "Two customers’ repairs were overdue on Monday, and the late-job alert said nothing.",
+    "youtube_description": "Two customers’ repairs were overdue on Monday, and the late-job alert said nothing. An example: a small plumbing company. Every Monday, Atlas, the operations worker on Chief’s AI team, tests the late-job alert with a test job, never a real customer, and writes down what happened. This Monday it expected a warning and got nothing, so the two late jobs went straight to the owner.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=youtube&utm_medium=video&utm_campaign=atlas-quiet-alert"
+  },
+  "tags": [
+    "smallbusiness",
+    "plumbing",
+    "operations"
+  ]
+}
