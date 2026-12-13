@@ -2,32 +2,54 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-12T23:00:17.042Z",
+   "lastPostAt": "2026-12-13T18:30:23.070Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-12T23:00:17.042Z",
+   "lastPostAt": "2026-12-13T18:30:23.070Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-12T23:00:17.042Z",
+   "lastPostAt": "2026-12-13T18:30:23.070Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-12T23:00:17.042Z",
+   "lastPostAt": "2026-12-13T18:30:23.070Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-13T13:09:45.878Z",
+ "checkedAt": "2026-12-13T21:09:38.944Z",
  "lastSlots": [
+  {
+   "at": "2026-12-13T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "prism-monday-senior to youtube, facebook, linkedin, x; 3 unposted on the shelf"
+  },
+  {
+   "at": "2026-12-13T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "atlas-stuck-confirmations to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
   {
    "at": "2026-12-12T23:00:00.000Z",
    "posted": {
@@ -38,28 +60,6 @@
    },
    "ran": true,
    "result": "scout-box-makers-senior to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-12T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "haven-quote-by-monday to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-12T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "lloyd-own-logins to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
@@ -72,7 +72,7 @@
  ],
  "status": "warn",
  "stock": {
-  "slotsCovered": 5,
-  "unposted": 5
+  "slotsCovered": 3,
+  "unposted": 3
  }
 }
