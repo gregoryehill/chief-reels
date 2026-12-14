@@ -1,0 +1,29 @@
+{
+  "name": "beacon-reply-guide",
+  "brand": "chief",
+  "made": "2026-12-14",
+  "seconds": 37.06,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/beacon-reply-guide.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/beacon-reply-guide.jpg",
+  "coverMs": 3233,
+  "page": "https://letchief.work/use-cases/answer-customer-emails",
+  "hook": "On Saturday, a customer was told last month’s return policy.",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "On Saturday, a customer was told last month’s return policy. An example: a three-person ceramics shop. The new policy sat in an email, so the owner gave Beacon, the customer support worker on Chief’s AI team, ten days of notes to add to the reply guide, with one rule: change nothing already there. The notes arrived cut off, so Beacon changed nothing and asked for the rest.\n\nBook the free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #customerservice #ceramics",
+    "tiktok": "On Saturday, a customer was told last month’s return policy. An example: a three-person ceramics shop. The new policy sat in an email, so the owner gave Beacon, the customer support worker on Chief’s AI team, ten days of notes to add to the reply guide, with one rule: change nothing already there. The notes arrived cut off, so Beacon changed nothing and asked for the rest. Book the free 30-minute setup call at letchief.work. letchief.work #smallbusiness #customerservice #ceramics",
+    "facebook": "On Saturday, a customer was told last month’s return policy. An example: a three-person ceramics shop. The new policy sat in an email, so the owner gave Beacon, the customer support worker on Chief’s AI team, ten days of notes to add to the reply guide, with one rule: change nothing already there. The notes arrived cut off, so Beacon changed nothing and asked for the rest.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=facebook&utm_medium=video&utm_campaign=beacon-reply-guide",
+    "linkedin": "On Saturday, a customer was told last month’s return policy. An example: a three-person ceramics shop. The new return policy sat in an email, not in the guide everyone answers customers from.\n\nThe owner gave Beacon, their AI employee for customer emails, ten days of approved notes. One rule: add them by date, and leave every earlier line exactly as it is.\n\nThe notes stopped partway through December 8. Beacon changed nothing, said which part was missing and asked for the rest. With the full notes, Beacon added all ten days and removed nothing. The owner read the guide and put it in use, the wholesale exception still in it.\n\nWe staff your team, and set each worker’s level, with you on a free 30-minute call:\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=linkedin&utm_medium=video&utm_campaign=beacon-reply-guide",
+    "x": "On Saturday, a customer was told last month’s return policy. An example: Beacon added ten days of the owner’s notes to the reply guide, removed nothing, and stopped to ask when the notes arrived cut off. The owner read it before anyone used it.",
+    "youtube_title": "On Saturday, a customer was told last month’s return policy.",
+    "youtube_description": "On Saturday, a customer was told last month’s return policy. An example: a three-person ceramics shop. The new policy sat in an email, so the owner gave Beacon, the customer support worker on Chief’s AI team, ten days of notes to add to the reply guide, with one rule: change nothing already there. The notes arrived cut off, so Beacon changed nothing and asked for the rest.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=youtube&utm_medium=video&utm_campaign=beacon-reply-guide"
+  },
+  "tags": [
+    "smallbusiness",
+    "customerservice",
+    "ceramics"
+  ]
+}
