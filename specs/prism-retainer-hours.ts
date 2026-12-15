@@ -49,8 +49,8 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'Prism read the hours sheet. A hundred and twelve hours, in ten weeks.',
-      show: { kind: 'count', head: 'Hours in the sheet', from: 0, to: 112, line: 'ten of twelve weeks logged', tone: 'plain', on: 'hundred' },
+      say: 'Prism read the hours sheet. Ten of twelve weeks were logged.',
+      show: { kind: 'count', head: 'Hours in the sheet', from: 0, to: 112, line: 'ten of twelve weeks logged', tone: 'plain', on: 'weeks' },
     },
     {
       say: 'Two weeks had nothing logged at all.',
