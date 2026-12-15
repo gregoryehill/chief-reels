@@ -1,0 +1,29 @@
+{
+  "name": "haven-weekend-date",
+  "brand": "chief",
+  "made": "2026-12-15",
+  "seconds": 33.5,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/haven-weekend-date.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/haven-weekend-date.jpg",
+  "coverMs": 4209,
+  "page": "https://letchief.work/use-cases/customer-follow-ups",
+  "hook": "A couple asked Saturday night if their wedding date was free. They’d choose by Monday.",
+  "test": {
+    "exp": "C2",
+    "arm": "product-fact"
+  },
+  "captions": {
+    "instagram": "A couple asked Saturday night if their wedding date was free. They’d choose by Monday. An example: a two-person wedding photo studio, both owners out shooting a wedding. Haven, the sales worker on Chief’s AI team, checked the calendar and wrote back that night. The couple’s ask for a lower price waited for the owners.\n\nBook the free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#weddings #smallbusiness #photography",
+    "tiktok": "A couple asked Saturday night if their wedding date was free. They’d choose by Monday. An example: a two-person wedding photo studio, both owners out shooting a wedding. Haven, the sales worker on Chief’s AI team, checked the calendar and wrote back that night. The couple’s ask for a lower price waited for the owners. Book the free 30-minute setup call at letchief.work. letchief.work #weddings #smallbusiness #photography",
+    "facebook": "A couple asked Saturday night if their wedding date was free. They’d choose by Monday. An example: a two-person wedding photo studio, both owners out shooting a wedding. Haven, the sales worker on Chief’s AI team, checked the calendar and wrote back that night. The couple’s ask for a lower price waited for the owners.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=facebook&utm_medium=video&utm_campaign=haven-weekend-date",
+    "linkedin": "A couple asked Saturday night if their wedding date was free. They’d choose by Monday. An example: a two-person wedding photo studio. Both owners were out shooting a wedding.\n\nHaven, their AI employee for sales, checked the calendar that night, saw the date was open, and sent the couple the studio’s packages.\n\nOn Sunday the couple asked for a smaller package for less. Haven doesn’t set prices, so that one waited. On Monday at nine the owners set it, and the couple booked a call.\n\nYour team keeps going nights and weekends, so customers hear back when you’re off. We set it up with you on a free 30-minute call:\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=linkedin&utm_medium=video&utm_campaign=haven-weekend-date",
+    "x": "A couple asked Saturday night if their wedding date was free. They’d choose by Monday. An example: Haven checked a photo studio’s calendar and wrote back that night. The couple’s ask for a lower price waited for the owners, who set it Monday at nine.",
+    "youtube_title": "A couple asked Saturday night if their wedding date was free. They’d choose by Monday.",
+    "youtube_description": "A couple asked Saturday night if their wedding date was free. They’d choose by Monday. An example: a two-person wedding photo studio, both owners out shooting a wedding. Haven, the sales worker on Chief’s AI team, checked the calendar and wrote back that night. The couple’s ask for a lower price waited for the owners.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=youtube&utm_medium=video&utm_campaign=haven-weekend-date"
+  },
+  "tags": [
+    "weddings",
+    "smallbusiness",
+    "photography"
+  ]
+}
