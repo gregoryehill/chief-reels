@@ -1,0 +1,29 @@
+{
+  "name": "prism-retainer-hours",
+  "brand": "chief",
+  "made": "2026-12-15",
+  "seconds": 30.98,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/prism-retainer-hours.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/prism-retainer-hours.jpg",
+  "coverMs": 4367,
+  "page": "https://letchief.work/use-cases/google-sheets-weekly-report",
+  "hook": "A client asked what this quarter’s retainer paid for. The renewal call was Friday.",
+  "test": {
+    "exp": "C2",
+    "arm": "staffing"
+  },
+  "captions": {
+    "instagram": "A client asked what this quarter’s retainer paid for. The renewal call was Friday. An example: a one-person consulting firm. Nobody kept the hours report, so on the setup call we staffed Prism, the data analyst on Chief’s AI team, as a Trainee. Two weeks had no hours logged, and Prism marked them unknown, not zero, and asked the owner.\n\nTell us the job nobody does on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work\n\nletchief.work\n\n#consulting #smallbusiness #bookkeeping",
+    "tiktok": "A client asked what this quarter’s retainer paid for. The renewal call was Friday. An example: a one-person consulting firm. Nobody kept the hours report, so on the setup call we staffed Prism, the data analyst on Chief’s AI team, as a Trainee. Two weeks had no hours logged, and Prism marked them unknown, not zero, and asked the owner. Tell us the job nobody does on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work letchief.work #consulting #smallbusiness #bookkeeping",
+    "facebook": "A client asked what this quarter’s retainer paid for. The renewal call was Friday. An example: a one-person consulting firm. Nobody kept the hours report, so on the setup call we staffed Prism, the data analyst on Chief’s AI team, as a Trainee. Two weeks had no hours logged, and Prism marked them unknown, not zero, and asked the owner.\n\nTell us the job nobody does on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=facebook&utm_medium=video&utm_campaign=prism-retainer-hours",
+    "linkedin": "A client asked what this quarter’s retainer paid for. The renewal call was Friday. An example: a one-person consulting firm. Nobody kept the hours report, so on the free setup call we staffed Prism, the data analyst, as a Trainee who runs everything by the owner.\n\nPrism read the hours sheet: 112 hours across ten weeks. Two weeks had nothing logged at all.\n\nPrism didn’t count them as zero, and didn’t guess. Prism marked them unknown and asked the owner to fill them from the calendar.\n\nThe owner did, and the client had the quarter, week by week, on Thursday.\n\nTell us the job nobody on your team does, on a free 30-minute call:\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=linkedin&utm_medium=video&utm_campaign=prism-retainer-hours",
+    "x": "A client asked what this quarter’s retainer paid for. The renewal call was Friday. An example: Prism read a consultant’s hours sheet and found two weeks with nothing logged. Prism marked them unknown, not zero, and asked. The owner filled them from the calendar.",
+    "youtube_title": "A client asked what this quarter’s retainer paid for. The renewal call was Friday.",
+    "youtube_description": "A client asked what this quarter’s retainer paid for. The renewal call was Friday. An example: a one-person consulting firm. Nobody kept the hours report, so on the setup call we staffed Prism, the data analyst on Chief’s AI team, as a Trainee. Two weeks had no hours logged, and Prism marked them unknown, not zero, and asked the owner.\n\nTell us the job nobody does on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=youtube&utm_medium=video&utm_campaign=prism-retainer-hours"
+  },
+  "tags": [
+    "consulting",
+    "smallbusiness",
+    "bookkeeping"
+  ]
+}

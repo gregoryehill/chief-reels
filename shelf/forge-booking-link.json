@@ -1,0 +1,29 @@
+{
+  "name": "forge-booking-link",
+  "brand": "chief",
+  "made": "2026-12-15",
+  "seconds": 33.62,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/forge-booking-link.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/forge-booking-link.jpg",
+  "coverMs": 3422,
+  "page": "https://letchief.work/",
+  "hook": "A client tried to book Friday’s call. The booking link went nowhere.",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "A client tried to book Friday’s call. The booking link went nowhere. An example: a one-person consulting firm. Forge, the engineer on Chief’s AI team, found the link still pointed at last year’s calendar, fixed it on a test page, and asked the owner before changing the live site.\n\nBook the free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#consulting #smallbusiness #website",
+    "tiktok": "A client tried to book Friday’s call. The booking link went nowhere. An example: a one-person consulting firm. Forge, the engineer on Chief’s AI team, found the link still pointed at last year’s calendar, fixed it on a test page, and asked the owner before changing the live site. Book the free 30-minute setup call at letchief.work. letchief.work #consulting #smallbusiness #website",
+    "facebook": "A client tried to book Friday’s call. The booking link went nowhere. An example: a one-person consulting firm. Forge, the engineer on Chief’s AI team, found the link still pointed at last year’s calendar, fixed it on a test page, and asked the owner before changing the live site.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=facebook&utm_medium=video&utm_campaign=forge-booking-link",
+    "linkedin": "A client tried to book Friday’s call. The booking link went nowhere. An example: a one-person consulting firm. Their AI support worker logged it, and Forge, their AI engineer, took it.\n\nThe link still pointed at last year’s calendar. Three clients had hit it that month.\n\nForge pointed it at the new calendar on a test page and booked a test call through it. The live site stayed as it was until the owner said yes.\n\nThe owner approved before lunch, and the client booked Friday.\n\nWe staff your team for jobs like this on a free 30-minute setup call:\n\nhttps://letchief.work/?utm_source=linkedin&utm_medium=video&utm_campaign=forge-booking-link",
+    "x": "A client tried to book Friday’s call. The booking link went nowhere. An example: Forge found the link pointed at last year’s calendar, fixed it on a test page and booked a test call. The live site waited for the owner’s yes.",
+    "youtube_title": "A client tried to book Friday’s call. The booking link went nowhere.",
+    "youtube_description": "A client tried to book Friday’s call. The booking link went nowhere. An example: a one-person consulting firm. Forge, the engineer on Chief’s AI team, found the link still pointed at last year’s calendar, fixed it on a test page, and asked the owner before changing the live site.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=youtube&utm_medium=video&utm_campaign=forge-booking-link"
+  },
+  "tags": [
+    "consulting",
+    "smallbusiness",
+    "website"
+  ]
+}
