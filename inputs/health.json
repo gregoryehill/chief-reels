@@ -2,32 +2,43 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-14T18:30:23.041Z",
+   "lastPostAt": "2026-12-14T23:00:17.048Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-14T18:30:23.041Z",
+   "lastPostAt": "2026-12-14T23:00:17.048Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-14T18:30:23.041Z",
+   "lastPostAt": "2026-12-14T23:00:17.048Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-14T18:30:23.041Z",
+   "lastPostAt": "2026-12-14T23:00:17.048Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-14T21:09:48.003Z",
+ "checkedAt": "2026-12-15T10:12:38.991Z",
  "lastSlots": [
+  {
+   "at": "2026-12-14T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "atlas-quiet-alert to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
   {
    "at": "2026-12-14T18:30:00.000Z",
    "posted": {
@@ -49,17 +60,6 @@
    },
    "ran": true,
    "result": "compass-one-owner to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-13T23:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "gauge-one-page to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
