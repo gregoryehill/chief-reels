@@ -2,32 +2,54 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-14T23:00:17.048Z",
+   "lastPostAt": "2026-12-15T18:30:23.092Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-14T23:00:17.048Z",
+   "lastPostAt": "2026-12-15T18:30:23.092Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-14T23:00:17.048Z",
+   "lastPostAt": "2026-12-15T18:30:23.092Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-14T23:00:17.048Z",
+   "lastPostAt": "2026-12-15T18:30:23.092Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-15T13:09:49.576Z",
+ "checkedAt": "2026-12-15T21:10:43.973Z",
  "lastSlots": [
+  {
+   "at": "2026-12-15T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "weaver-shipping-date to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
+  {
+   "at": "2026-12-15T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "ledger-missing-rate to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-14T23:00:00.000Z",
    "posted": {
@@ -38,28 +60,6 @@
    },
    "ran": true,
    "result": "atlas-quiet-alert to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-14T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "herald-allergy-test to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-14T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "compass-one-owner to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
