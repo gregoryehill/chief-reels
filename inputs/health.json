@@ -2,32 +2,43 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-15T18:30:23.092Z",
+   "lastPostAt": "2026-12-15T23:00:17.088Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-15T18:30:23.092Z",
+   "lastPostAt": "2026-12-15T23:00:17.088Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-15T18:30:23.092Z",
+   "lastPostAt": "2026-12-15T23:00:17.088Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-15T18:30:23.092Z",
+   "lastPostAt": "2026-12-15T23:00:17.088Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-15T21:10:43.973Z",
+ "checkedAt": "2026-12-16T06:02:27.573Z",
  "lastSlots": [
+  {
+   "at": "2026-12-15T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "beacon-reply-guide to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-15T18:30:00.000Z",
    "posted": {
@@ -49,17 +60,6 @@
    },
    "ran": true,
    "result": "ledger-missing-rate to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-14T23:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "atlas-quiet-alert to youtube, facebook, linkedin, x; 4 unposted on the shelf"
   }
  ],
  "problems": [
@@ -72,7 +72,7 @@
  ],
  "status": "warn",
  "stock": {
-  "slotsCovered": 4,
-  "unposted": 4
+  "slotsCovered": 5,
+  "unposted": 5
  }
 }
