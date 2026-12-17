@@ -4,25 +4,25 @@
    "handle": "Gregory Hill",
    "platform": "facebook",
    "readable": true,
-   "seen": "2026-12-17T17:04:01.741Z"
+   "seen": "2026-12-17T21:03:43.574Z"
   },
   {
    "handle": "Gregory Hill",
    "platform": "linkedin",
    "readable": true,
-   "seen": "2026-12-17T17:04:01.741Z"
+   "seen": "2026-12-17T21:03:43.574Z"
   },
   {
    "handle": "letchiefwork",
    "platform": "x",
    "readable": true,
-   "seen": "2026-12-17T17:04:01.741Z"
+   "seen": "2026-12-17T21:03:43.574Z"
   },
   {
    "handle": "@letchiefwork",
    "platform": "youtube",
    "readable": true,
-   "seen": "2026-12-17T17:04:01.741Z"
+   "seen": "2026-12-17T21:03:43.574Z"
   }
  ],
  "brand": "chief",
@@ -987,7 +987,7 @@
     "replies": 0,
     "reposts": 0
    },
-   "measured": "2026-12-17T00:04:07.653Z",
+   "measured": "2026-12-17T20:04:08.022Z",
    "platform": "x",
    "state": "live",
    "url": "https://x.com/letchiefwork/status/2128574090990514498"
@@ -1013,7 +1013,7 @@
     "shares": 0
    },
    "link": "https://letchief.work/?utm_source=facebook&utm_medium=social&utm_campaign=home&utm_content=fb-2026-12-03-lloyd-intro-calls",
-   "measured": "2026-12-17T00:04:07.653Z",
+   "measured": "2026-12-17T20:04:08.022Z",
    "platform": "facebook",
    "state": "live",
    "url": "https://www.facebook.com/951075744763417_122131710129268998"
@@ -1347,26 +1347,82 @@
   {
    "posts": {
     "facebook": {
+     "at": "2026-12-17T18:30:23.041Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://www.facebook.com/reel/1193672226434453"
+    },
+    "linkedin": {
+     "at": "2026-12-17T18:30:23.041Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539396715213225985/"
+    },
+    "x": {
+     "at": "2026-12-17T18:30:23.041Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://x.com/letchiefwork/status/2133631031072706844"
+    },
+    "youtube": {
+     "at": "2026-12-17T18:30:23.041Z",
+     "by": "desk",
+     "state": "live",
+     "url": "https://www.youtube.com/watch?v=l9J4dsKZoIY"
+    }
+   },
+   "reel": "lloyd-inquiry-list",
+   "seconds": 37.55,
+   "test": {
+    "arm": "promotion",
+    "exp": "C2"
+   }
+  },
+  {
+   "posts": {
+    "facebook": {
      "at": "2026-12-17T14:00:35.038Z",
      "by": "desk",
+     "latest": {
+      "comments": 0,
+      "likes": 0,
+      "views": 6
+     },
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/1168843699190483"
     },
     "linkedin": {
      "at": "2026-12-17T14:00:35.038Z",
      "by": "desk",
+     "latest": {
+      "clicks": 0,
+      "comments": 0,
+      "impressions": 1,
+      "likes": 0,
+      "shares": 0
+     },
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539328987127390208/"
     },
     "x": {
      "at": "2026-12-17T14:00:35.038Z",
      "by": "desk",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2133563335815680243"
     },
     "youtube": {
      "at": "2026-12-17T14:00:35.038Z",
      "by": "desk",
+     "latest": {
+      "comments": 0,
+      "favorites": 0,
+      "likes": 0,
+      "views": 2
+     },
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=Ev8aT4x8Ee4"
     }
@@ -2892,7 +2948,7 @@
       "likes": 0,
       "views": 111
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T21:03:43.574Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/1538565778061222"
     },
@@ -2923,7 +2979,7 @@
       "watch_time_ms": 40266,
       "watch_time_seconds": 47.546
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T21:03:43.574Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537154573229051904/"
     },
@@ -2946,7 +3002,7 @@
       "replies": 0,
       "reposts": 0
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T21:03:43.574Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2131388936391946587"
     },
@@ -2973,7 +3029,7 @@
       "likes": 0,
       "views": 3
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T21:03:43.574Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=S8DnIXADkMI"
     }
@@ -3360,7 +3416,7 @@
       "likes": 0,
       "views": 2
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/1515470040432599"
     },
@@ -3391,7 +3447,7 @@
       "watch_time_ms": 4618,
       "watch_time_seconds": 4.618
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536497574904537088/"
     },
@@ -3414,7 +3470,7 @@
       "replies": 0,
       "reposts": 0
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2130731967620538566"
     },
@@ -3433,7 +3489,7 @@
       "likes": 0,
       "views": 15
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=pjk183PmGX0"
     }
@@ -3576,7 +3632,7 @@
       "likes": 1,
       "views": 222
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/1167032709157706"
     },
@@ -3597,7 +3653,7 @@
       "likes": 0,
       "shares": 0
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536203107127599105/"
     },
@@ -3620,7 +3676,7 @@
       "replies": 0,
       "reposts": 0
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2130437474602058188"
     },
@@ -3647,7 +3703,7 @@
       "watch_time_minutes": 1,
       "watch_time_seconds": 60
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=rk9-Mo51gxI"
     }
@@ -4623,7 +4679,7 @@
       "likes": 0,
       "views": 3
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/1962216321425428"
     },
@@ -4644,7 +4700,7 @@
       "likes": 0,
       "shares": 0
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534980184920444928/"
     },
@@ -4667,7 +4723,7 @@
       "replies": 0,
       "reposts": 0
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2129214631474331657"
     },
@@ -4694,7 +4750,7 @@
       "likes": 0,
       "views": 31
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=dd67LqoWuT0"
     }
@@ -5289,7 +5345,7 @@
       "likes": 0,
       "views": 32
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/40505898412387527"
     },
@@ -5310,7 +5366,7 @@
       "likes": 0,
       "shares": 0
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534028782886625280/"
     },
@@ -5333,7 +5389,7 @@
       "replies": 0,
       "reposts": 0
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2128263168820490601"
     },
@@ -5352,7 +5408,7 @@
       "likes": 0,
       "views": 7
      },
-     "measured": "2026-12-17T00:04:07.653Z",
+     "measured": "2026-12-17T20:04:08.022Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=qUlCxVyFDrQ"
     }

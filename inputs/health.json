@@ -2,32 +2,43 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-17T14:00:35.038Z",
+   "lastPostAt": "2026-12-17T18:30:23.041Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-17T14:00:35.038Z",
+   "lastPostAt": "2026-12-17T18:30:23.041Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-17T14:00:35.038Z",
+   "lastPostAt": "2026-12-17T18:30:23.041Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-17T14:00:35.038Z",
+   "lastPostAt": "2026-12-17T18:30:23.041Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-17T17:59:29.374Z",
+ "checkedAt": "2026-12-17T21:10:32.783Z",
  "lastSlots": [
+  {
+   "at": "2026-12-17T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "lloyd-inquiry-list to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
   {
    "at": "2026-12-17T14:00:00.000Z",
    "posted": {
@@ -49,17 +60,6 @@
    },
    "ran": true,
    "result": "prism-retainer-hours to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-16T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "forge-booking-link to youtube, facebook, linkedin, x; 4 unposted on the shelf"
   }
  ],
  "problems": [
@@ -72,7 +72,7 @@
  ],
  "status": "warn",
  "stock": {
-  "slotsCovered": 5,
-  "unposted": 5
+  "slotsCovered": 4,
+  "unposted": 4
  }
 }
