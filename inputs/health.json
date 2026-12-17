@@ -2,19 +2,19 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-17T18:30:23.041Z",
+   "lastPostAt": "2026-12-17T23:00:17.035Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-17T18:30:23.041Z",
+   "lastPostAt": "2026-12-17T23:00:17.035Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-17T18:30:23.041Z",
+   "lastPostAt": "2026-12-17T23:00:17.035Z",
    "platform": "facebook",
    "readable": true
   },
@@ -26,8 +26,19 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-17T21:10:32.783Z",
+ "checkedAt": "2026-12-17T23:43:42.306Z",
  "lastSlots": [
+  {
+   "at": "2026-12-17T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "sent"
+   },
+   "ran": true,
+   "result": "charter-sponsor-clause to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-17T18:30:00.000Z",
    "posted": {
@@ -64,15 +75,23 @@
  ],
  "problems": [
   {
+   "area": "post",
+   "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
+   "message": "The reel charter-sponsor-clause has been on its way to youtube for 43 minutes with no answer from Upload-Post.",
+   "platform": "youtube",
+   "severity": "alert",
+   "since": "2026-12-17T23:00:17.035Z"
+  },
+  {
    "area": "notes",
    "fix": "Crier’s social queue routine writes them into the queue (https://letchief.work/api/social/ledger).",
    "message": "No text notes are queued for the next 24 hours.",
    "severity": "warn"
   }
  ],
- "status": "warn",
+ "status": "alert",
  "stock": {
-  "slotsCovered": 4,
-  "unposted": 4
+  "slotsCovered": 5,
+  "unposted": 5
  }
 }
