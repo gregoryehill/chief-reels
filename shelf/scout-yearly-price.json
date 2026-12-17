@@ -1,0 +1,29 @@
+{
+  "name": "scout-yearly-price",
+  "brand": "chief",
+  "made": "2026-12-17",
+  "seconds": 34.42,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/scout-yearly-price.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/scout-yearly-price.jpg",
+  "coverMs": 4251,
+  "page": "https://letchief.work/use-cases/compare-supplier-quotes",
+  "hook": "A customer wanted a yearly price by Friday. The startup had never set one.",
+  "test": {
+    "exp": "C2",
+    "arm": "staffing"
+  },
+  "captions": {
+    "instagram": "A customer wanted a yearly price by Friday. The startup had never set one. An example: a four-person software startup. On the setup call we staffed Scout, the market research worker on Chief’s AI team. Scout checked six tools’ public pricing pages, left the two with no yearly price blank and contacted no one. The founders set the price.\n\nTell us the job nobody has time for on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work\n\nletchief.work\n\n#startup #pricing #smallbusiness",
+    "tiktok": "A customer wanted a yearly price by Friday. The startup had never set one. An example: a four-person software startup. On the setup call we staffed Scout, the market research worker on Chief’s AI team. Scout checked six tools’ public pricing pages, left the two with no yearly price blank and contacted no one. The founders set the price. Tell us the job nobody has time for on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work letchief.work #startup #pricing #smallbusiness",
+    "facebook": "A customer wanted a yearly price by Friday. The startup had never set one. An example: a four-person software startup. On the setup call we staffed Scout, the market research worker on Chief’s AI team. Scout checked six tools’ public pricing pages, left the two with no yearly price blank and contacted no one. The founders set the price.\n\nTell us the job nobody has time for on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work\n\nhttps://letchief.work/use-cases/compare-supplier-quotes?utm_source=facebook&utm_medium=video&utm_campaign=scout-yearly-price",
+    "linkedin": "A customer wanted a yearly price by Friday. The startup had never set one. An example: a four-person software startup. Nobody had time to research a yearly price, so on the free setup call we staffed Scout, the market research worker.\n\nScout checked the public pricing pages of six tools like theirs. Three take two months off a yearly plan. One takes one month.\n\nTwo don’t publish a yearly price. Scout left them blank instead of guessing, and contacted no one.\n\nThe founders set the price, and we watched that first week with them.\n\nTell us the job nobody on your team has time for, on a free 30-minute call:\n\nhttps://letchief.work/use-cases/compare-supplier-quotes?utm_source=linkedin&utm_medium=video&utm_campaign=scout-yearly-price",
+    "x": "A customer wanted a yearly price by Friday. The startup had never set one. An example: Scout checked six tools’ public pricing pages for a startup. Three take two months off yearly, one takes one. Two publish no yearly price, so Scout left them blank. The founders set the price.",
+    "youtube_title": "A customer wanted a yearly price by Friday. The startup had never set one.",
+    "youtube_description": "A customer wanted a yearly price by Friday. The startup had never set one. An example: a four-person software startup. On the setup call we staffed Scout, the market research worker on Chief’s AI team. Scout checked six tools’ public pricing pages, left the two with no yearly price blank and contacted no one. The founders set the price.\n\nTell us the job nobody has time for on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work\n\nhttps://letchief.work/use-cases/compare-supplier-quotes?utm_source=youtube&utm_medium=video&utm_campaign=scout-yearly-price"
+  },
+  "tags": [
+    "startup",
+    "pricing",
+    "smallbusiness"
+  ]
+}
