@@ -28,7 +28,7 @@ export const reel: ReelSpec = {
   test: { exp: 'C2', arm: 'promotion' },
   beats: [
     {
-      say: 'Forty people started a free trial Tuesday. Nobody had written what they’d hear next.',
+      say: 'Forty people started a free trial Tuesday. Nobody wrote what they’d hear next.',
       show: {
         kind: 'chat',
         where: 'Trial signup · Tuesday 9:20',
@@ -36,7 +36,7 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'An example: a four-person software startup. Mercury, their head of marketing, took the welcome emails.',
+      say: 'An example: a four-person software startup. Mercury took the welcome emails.',
       show: {
         kind: 'worker',
         who: 'Mercury',
@@ -47,18 +47,18 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'As a Trainee, every draft waited for the founders. Mercury wrote only what works today.',
+      say: 'Mercury was a Trainee, so every draft waited for the founders.',
       show: {
         kind: 'doc',
         source: 'Welcome email 1',
         title: 'Draft for your OK',
         text: 'Export to a spreadsheet works today. PDF export is coming, with no date yet.',
         hl: 'with no date yet.',
-        on: 'today',
+        on: 'draft',
       },
     },
     {
-      say: 'No promise about the PDF export. And no discount without asking.',
+      say: 'No promise about the PDF export. No discount without asking.',
       show: {
         kind: 'worker',
         who: 'Mercury',
@@ -70,17 +70,17 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'Weeks later, twelve drafts. The founders sent all of them unchanged.',
+      say: 'After twelve drafts, the founders had sent every one unchanged.',
       show: { kind: 'count', head: 'Drafts sent unchanged', from: 0, to: 12, suffix: ' of 12', line: 'in six weeks', tone: 'plain', on: 'twelve' },
     },
     {
-      say: 'So they moved Mercury to Junior on welcome emails.',
+      say: 'So they moved Mercury to Junior.',
       show: { kind: 'worker', who: 'Mercury', level: 'Trainee', promote: { to: 'Junior', on: 'Junior' } },
       tone: 'ink',
       drop: 'Junior',
     },
     {
-      say: 'Now new trials hear back the next morning. Pricing questions still go to the founders.',
+      say: 'Now new trials hear back the next morning. Pricing still goes to the founders.',
       show: {
         kind: 'worker',
         who: 'Mercury',
@@ -104,7 +104,7 @@ export const reel: ReelSpec = {
     { say: '', show: { kind: 'end' }, tone: 'ink' },
   ],
   copy: {
-    opening: 'Forty people started a free trial Tuesday. Nobody had written what they’d hear next.',
+    opening: 'Forty people started a free trial Tuesday. Nobody wrote what they’d hear next.',
     more: 'An example: a four-person software startup. Mercury, the head of marketing on Chief’s AI team, drafted the welcome emails as a Trainee: only what works today, no discount without asking. After twelve drafts the founders sent unchanged, they moved Mercury to Junior. Pricing questions still go to the founders.',
     ask: 'Book the free 30-minute setup call at letchief.work.',
     linkedin:
