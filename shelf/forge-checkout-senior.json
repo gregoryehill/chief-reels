@@ -1,0 +1,29 @@
+{
+  "name": "forge-checkout-senior",
+  "brand": "chief",
+  "made": "2026-12-18",
+  "seconds": 37.66,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/forge-checkout-senior.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/forge-checkout-senior.jpg",
+  "coverMs": 3515,
+  "page": "https://letchief.work/",
+  "hook": "Three customers couldn’t check out on Sunday. The sale ended at midnight.",
+  "test": {
+    "exp": "C2",
+    "arm": "promotion"
+  },
+  "captions": {
+    "instagram": "Three customers couldn’t check out on Sunday. The sale ended at midnight. An example: a three-person ceramics shop. Forge, the engineer on Chief’s AI team, checked which version of the checkout actually failed, fixed it, tested it and showed the owner first. After a month of fixes done that way, the owner made Forge a Senior on site fixes. Extending the sale stays with the owner.\n\nBook the free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #ecommerce #ceramics",
+    "tiktok": "Three customers couldn’t check out on Sunday. The sale ended at midnight. An example: a three-person ceramics shop. Forge, the engineer on Chief’s AI team, checked which version of the checkout actually failed, fixed it, tested it and showed the owner first. After a month of fixes done that way, the owner made Forge a Senior on site fixes. Extending the sale stays with the owner. Book the free 30-minute setup call at letchief.work. letchief.work #smallbusiness #ecommerce #ceramics",
+    "facebook": "Three customers couldn’t check out on Sunday. The sale ended at midnight. An example: a three-person ceramics shop. Forge, the engineer on Chief’s AI team, checked which version of the checkout actually failed, fixed it, tested it and showed the owner first. After a month of fixes done that way, the owner made Forge a Senior on site fixes. Extending the sale stays with the owner.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=facebook&utm_medium=video&utm_campaign=forge-checkout-senior",
+    "linkedin": "Three customers couldn’t check out on Sunday. The sale ended at midnight. An example: a three-person ceramics shop. Beacon, their AI employee for customer emails, logged the error. Forge, their AI engineer, took it.\n\nBefore fixing anything, Forge checked which version failed: the checkout customers saw on Saturday, not the test copy, which worked fine. Forge fixed it, tested it on a test order and, as a Junior, showed the owner before it went live.\n\nA month later, nine fixes, each checked and tested first. The owner made Forge a Senior on site fixes: Forge fixes and tells after. Whether to extend the sale for the customers who missed it stays with the owner.\n\nWe set each worker’s level with you on a free 30-minute setup call:\n\nhttps://letchief.work/?utm_source=linkedin&utm_medium=video&utm_campaign=forge-checkout-senior",
+    "x": "Three customers couldn’t check out on Sunday. The sale ended at midnight. An example: Forge checked which version of a ceramics shop’s checkout actually failed, fixed it and tested it first. After nine fixes done that way, the owner made Forge a Senior on site fixes.",
+    "youtube_title": "Three customers couldn’t check out on Sunday. The sale ended at midnight.",
+    "youtube_description": "Three customers couldn’t check out on Sunday. The sale ended at midnight. An example: a three-person ceramics shop. Forge, the engineer on Chief’s AI team, checked which version of the checkout actually failed, fixed it, tested it and showed the owner first. After a month of fixes done that way, the owner made Forge a Senior on site fixes. Extending the sale stays with the owner.\n\nBook the free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=youtube&utm_medium=video&utm_campaign=forge-checkout-senior"
+  },
+  "tags": [
+    "smallbusiness",
+    "ecommerce",
+    "ceramics"
+  ]
+}
