@@ -2,32 +2,43 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-18T23:00:17.067Z",
+   "lastPostAt": "2026-12-19T14:00:35.047Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-18T23:00:17.067Z",
+   "lastPostAt": "2026-12-19T14:00:35.047Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-18T23:00:17.067Z",
+   "lastPostAt": "2026-12-19T14:00:35.047Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-18T18:30:23.034Z",
+   "lastPostAt": "2026-12-19T14:00:35.047Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-19T13:11:30.660Z",
+ "checkedAt": "2026-12-19T17:14:21.554Z",
  "lastSlots": [
+  {
+   "at": "2026-12-19T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "atlas-wedding-headcount to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-18T23:00:00.000Z",
    "posted": {
@@ -49,24 +60,13 @@
    },
    "ran": true,
    "result": "haven-who-owes-reply to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-18T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "ledger-wholesale-bowls to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel charter-sponsor-clause has been on its way to youtube for 38.2 hours with no answer from Upload-Post.",
+   "message": "The reel charter-sponsor-clause has been on its way to youtube for 42.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-17T23:00:17.035Z"
@@ -74,7 +74,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel mercury-trial-emails has been on its way to youtube for 14.2 hours with no answer from Upload-Post.",
+   "message": "The reel mercury-trial-emails has been on its way to youtube for 18.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-18T23:00:17.067Z"
