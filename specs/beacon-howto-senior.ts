@@ -50,7 +50,7 @@ export const reel: ReelSpec = {
       show: { kind: 'timeline', from: { label: '2:14 am', sub: 'question in' }, to: { label: '11:20 am', sub: 'answer out' }, count: 9, unit: 'hours' },
     },
     {
-      say: 'Then the founders looked back. They’d changed two answers out of a hundred and twenty.',
+      say: 'Then the founders looked back. They’d changed two answers out of one hundred twenty.',
       show: { kind: 'count', head: 'How-to answers, three weeks', from: 0, to: 120, line: 'the founders changed 2', tone: 'plain', on: 'hundred' },
     },
     {
