@@ -54,6 +54,14 @@ watch time where the platform gives it). Visits to the site come from PostHog (c
 (the reel's name) and `utm_source` (the platform), and how many of those sessions clicked a homepage
 button (`cta_click`) or reached `/inquire`. If a query fails, say so and use the rest.
 
+Count a visit only when it could be a person; link checkers and preview bots open every reel's link.
+Leave out a session that began before the reel was posted on that platform or within ten minutes
+after (`posts.<platform>.at` in `inputs/social.json`), one that lasted under five seconds from its
+first event to its last, and one of three or more sessions for the same reel that began within ten
+seconds of each other. This applies everywhere this file says visits, including visits that reached
+`/inquire`. Say in the log how many were left out. When every reel has none left, visits can't rank
+them: go to the next measure in the list, and don't write a lesson from visits.
+
 For every reel at least two days old that isn't in `LEARNED.md` yet, add its row to the table there:
 name, date, arm, star worker, hook, seconds, and per platform views, engagement (likes + comments +
 shares, over views) and visits. Then, when at least four reels have rows:
