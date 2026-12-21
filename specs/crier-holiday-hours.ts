@@ -40,8 +40,8 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'An example: a neighborhood barbershop.',
-      show: { kind: 'title', text: 'An example: a neighborhood barbershop.', hl: 'barbershop.' },
+      say: 'An example: a neighborhood barber shop.',
+      show: { kind: 'title', text: 'An example: a neighborhood barber shop.', hl: 'barber shop.' },
     },
     {
       say: 'On the setup call, we staffed Crier on their posts, as a Trainee.',
