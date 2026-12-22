@@ -26,7 +26,7 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-22T19:31:12.592Z",
+ "checkedAt": "2026-12-22T21:11:00.240Z",
  "lastSlots": [
   {
    "at": "2026-12-22T18:30:00.000Z",
@@ -60,24 +60,13 @@
    },
    "ran": true,
    "result": "ledger-paid-twice to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-21T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "sent"
-   },
-   "ran": true,
-   "result": "beacon-howto-senior to youtube, facebook, linkedin, x; 4 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-checkout-senior has been on its way to youtube for 68.5 hours with no answer from Upload-Post.",
+   "message": "The reel forge-checkout-senior has been on its way to youtube for 70.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-19T23:00:17.042Z"
@@ -85,7 +74,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel herald-top-fan has been on its way to youtube for 49.0 hours with no answer from Upload-Post.",
+   "message": "The reel herald-top-fan has been on its way to youtube for 50.7 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-20T18:30:23.036Z"
@@ -93,7 +82,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel weaver-client-proposal has been on its way to youtube for 44.5 hours with no answer from Upload-Post.",
+   "message": "The reel weaver-client-proposal has been on its way to youtube for 46.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-20T23:00:17.037Z"
@@ -101,7 +90,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel beacon-howto-senior has been on its way to youtube for 25.0 hours with no answer from Upload-Post.",
+   "message": "The reel beacon-howto-senior has been on its way to youtube for 26.7 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-21T18:30:23.079Z"
@@ -109,7 +98,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel ledger-paid-twice has been on its way to youtube for 20.5 hours with no answer from Upload-Post.",
+   "message": "The reel ledger-paid-twice has been on its way to youtube for 22.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-21T23:00:17.049Z"
