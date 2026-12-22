@@ -1,0 +1,29 @@
+{
+  "name": "haven-quiet-renewal",
+  "brand": "chief",
+  "made": "2026-12-22",
+  "seconds": 36.79,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/haven-quiet-renewal.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/haven-quiet-renewal.jpg",
+  "coverMs": 4737,
+  "page": "https://letchief.work/use-cases/customer-follow-ups",
+  "hook": "One quiet customer",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "A customer hasn’t logged in since October. Their yearly plan renews January 1. An example: a four-person software startup. Haven, customer success on Chief’s AI team, spotted the quiet customer and drafted a check-in. They needed fewer seats. Haven asked the founder before promising a price, and the customer stayed.\n\nTell us which customers nobody has time to check on, on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work\n\nletchief.work\n\n#smallbusiness #startup #customersuccess",
+    "tiktok": "A customer hasn’t logged in since October. Their yearly plan renews January 1. An example: a four-person software startup. Haven, customer success on Chief’s AI team, spotted the quiet customer and drafted a check-in. They needed fewer seats. Haven asked the founder before promising a price, and the customer stayed. Tell us which customers nobody has time to check on, on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work letchief.work #smallbusiness #startup #customersuccess",
+    "facebook": "A customer hasn’t logged in since October. Their yearly plan renews January 1. An example: a four-person software startup. Haven, customer success on Chief’s AI team, spotted the quiet customer and drafted a check-in. They needed fewer seats. Haven asked the founder before promising a price, and the customer stayed.\n\nTell us which customers nobody has time to check on, on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=facebook&utm_medium=video&utm_campaign=haven-quiet-renewal",
+    "linkedin": "A customer hasn’t logged in since October. Their yearly plan renews January 1. An example: a four-person software startup. Haven, who handles customer success, spotted it on Monday and drafted a short check-in: is your plan still the right size? A founder read it and sent it.\n\nThe customer’s team had shrunk. They wanted 3 seats, down from 8.\n\nThat changes the price, so Haven promised nothing and asked. The founder said yes, and the customer stayed on a plan that fits.\n\nTell us which customers nobody has time to check on, on a free 30-minute call:\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=linkedin&utm_medium=video&utm_campaign=haven-quiet-renewal",
+    "x": "A customer hasn’t logged in since October. Their yearly plan renews January 1. An example: at a four-person startup, Haven drafted the check-in and asked the founder before promising a new price. The customer stayed, on a smaller plan.",
+    "youtube_title": "A customer hasn’t logged in since October. Their yearly plan renews January 1.",
+    "youtube_description": "A customer hasn’t logged in since October. Their yearly plan renews January 1. An example: a four-person software startup. Haven, customer success on Chief’s AI team, spotted the quiet customer and drafted a check-in. They needed fewer seats. Haven asked the founder before promising a price, and the customer stayed.\n\nTell us which customers nobody has time to check on, on a free 30-minute setup call. We staff your team and watch the first week with you. letchief.work\n\nhttps://letchief.work/use-cases/customer-follow-ups?utm_source=youtube&utm_medium=video&utm_campaign=haven-quiet-renewal"
+  },
+  "tags": [
+    "smallbusiness",
+    "startup",
+    "customersuccess"
+  ]
+}
