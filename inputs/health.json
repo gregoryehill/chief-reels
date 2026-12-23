@@ -2,19 +2,19 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-22T18:30:23.046Z",
+   "lastPostAt": "2026-12-22T23:00:17.050Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-22T18:30:23.046Z",
+   "lastPostAt": "2026-12-22T23:00:17.050Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-22T18:30:23.046Z",
+   "lastPostAt": "2026-12-22T23:00:17.050Z",
    "platform": "facebook",
    "readable": true
   },
@@ -26,8 +26,19 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-22T21:11:00.240Z",
+ "checkedAt": "2026-12-23T00:37:06.193Z",
  "lastSlots": [
+  {
+   "at": "2026-12-22T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "failed"
+   },
+   "ran": true,
+   "result": "crier-holiday-hours to youtube; lloyd-holiday-calls to facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-22T18:30:00.000Z",
    "posted": {
@@ -66,15 +77,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-checkout-senior has been on its way to youtube for 70.2 hours with no answer from Upload-Post.",
-   "platform": "youtube",
-   "severity": "alert",
-   "since": "2026-12-19T23:00:17.042Z"
-  },
-  {
-   "area": "post",
-   "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel herald-top-fan has been on its way to youtube for 50.7 hours with no answer from Upload-Post.",
+   "message": "The reel herald-top-fan has been on its way to youtube for 54.1 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-20T18:30:23.036Z"
@@ -82,7 +85,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel weaver-client-proposal has been on its way to youtube for 46.2 hours with no answer from Upload-Post.",
+   "message": "The reel weaver-client-proposal has been on its way to youtube for 49.6 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-20T23:00:17.037Z"
@@ -90,7 +93,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel beacon-howto-senior has been on its way to youtube for 26.7 hours with no answer from Upload-Post.",
+   "message": "The reel beacon-howto-senior has been on its way to youtube for 30.1 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-21T18:30:23.079Z"
@@ -98,7 +101,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel ledger-paid-twice has been on its way to youtube for 22.2 hours with no answer from Upload-Post.",
+   "message": "The reel ledger-paid-twice has been on its way to youtube for 25.6 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-21T23:00:17.049Z"
@@ -112,6 +115,14 @@
    "since": "2026-12-22T18:30:23.046Z"
   },
   {
+   "area": "post",
+   "fix": "The desk tries it again at the next slot (twice at most). If the error names the account or its login, reconnect it in Upload-Post.",
+   "message": "The reel crier-holiday-hours failed on youtube: YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-23 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-po",
+   "platform": "youtube",
+   "severity": "alert",
+   "since": "2026-12-22T23:00:17.050Z"
+  },
+  {
    "area": "notes",
    "fix": "Crier’s social queue routine writes them into the queue (https://letchief.work/api/social/ledger).",
    "message": "No text notes are queued for the next 24 hours.",
@@ -120,7 +131,7 @@
  ],
  "status": "alert",
  "stock": {
-  "slotsCovered": 4,
-  "unposted": 4
+  "slotsCovered": 5,
+  "unposted": 5
  }
 }
