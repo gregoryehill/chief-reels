@@ -4,25 +4,25 @@
    "handle": "Gregory Hill",
    "platform": "facebook",
    "readable": true,
-   "seen": "2026-12-23T19:04:05.736Z"
+   "seen": "2026-12-23T21:03:43.819Z"
   },
   {
    "handle": "Gregory Hill",
    "platform": "linkedin",
    "readable": true,
-   "seen": "2026-12-23T19:04:05.736Z"
+   "seen": "2026-12-23T21:03:43.819Z"
   },
   {
    "handle": "letchiefwork",
    "platform": "x",
    "readable": true,
-   "seen": "2026-12-23T19:04:05.736Z"
+   "seen": "2026-12-23T21:03:43.819Z"
   },
   {
    "handle": "@letchiefwork",
    "platform": "youtube",
    "readable": true,
-   "seen": "2026-12-23T19:04:05.736Z"
+   "seen": "2026-12-23T21:03:43.819Z"
   }
  ],
  "brand": "chief",
@@ -1719,24 +1719,51 @@
     "facebook": {
      "at": "2026-12-23T14:00:35.099Z",
      "by": "desk",
+     "latest": {
+      "comments": 0,
+      "likes": 0,
+      "views": 0
+     },
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/1489081409272869"
     },
     "linkedin": {
      "at": "2026-12-23T14:00:35.099Z",
      "by": "desk",
+     "latest": {
+      "clicks": 0,
+      "comments": 0,
+      "impressions": 13,
+      "likes": 0,
+      "shares": 0,
+      "time_watched_ms": 30775,
+      "video_viewers": 4,
+      "video_views": 4,
+      "watch_time_ms": 24421,
+      "watch_time_seconds": 30.775
+     },
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541503321216393216/"
     },
     "x": {
      "at": "2026-12-23T14:00:35.099Z",
      "by": "desk",
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2135737699214475325"
     },
     "youtube": {
      "at": "2026-12-23T14:00:35.099Z",
      "by": "desk",
+     "latest": {
+      "comments": 0,
+      "favorites": 0,
+      "likes": 0,
+      "views": 1
+     },
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=yADroVrklOQ"
     }
@@ -3110,7 +3137,7 @@
       "likes": 0,
       "views": 6
      },
-     "measured": "2026-12-22T23:03:45.879Z",
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/1168843699190483"
     },
@@ -3131,7 +3158,7 @@
       "likes": 0,
       "shares": 0
      },
-     "measured": "2026-12-22T23:03:45.879Z",
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539328987127390208/"
     },
@@ -3154,7 +3181,7 @@
       "replies": 0,
       "reposts": 0
      },
-     "measured": "2026-12-22T23:03:45.879Z",
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2133563335815680243"
     },
@@ -3173,7 +3200,7 @@
       "likes": 0,
       "views": 3
      },
-     "measured": "2026-12-22T23:03:45.879Z",
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=Ev8aT4x8Ee4"
     }
@@ -4928,7 +4955,7 @@
       "likes": 0,
       "views": 111
      },
-     "measured": "2026-12-22T23:03:45.879Z",
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://www.facebook.com/reel/1538565778061222"
     },
@@ -4959,7 +4986,7 @@
       "watch_time_ms": 40266,
       "watch_time_seconds": 47.546
      },
-     "measured": "2026-12-22T23:03:45.879Z",
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537154573229051904/"
     },
@@ -4982,7 +5009,7 @@
       "replies": 0,
       "reposts": 0
      },
-     "measured": "2026-12-22T23:03:45.879Z",
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://x.com/letchiefwork/status/2131388936391946587"
     },
@@ -5009,7 +5036,7 @@
       "likes": 0,
       "views": 3
      },
-     "measured": "2026-12-22T23:03:45.879Z",
+     "measured": "2026-12-23T20:03:56.768Z",
      "state": "live",
      "url": "https://www.youtube.com/watch?v=S8DnIXADkMI"
     }
