@@ -1,0 +1,9 @@
+{
+  "name": "scout-jar-quotes",
+  "spec": "7e54b474d49d9a2f85e37bb0faf82c8209e990d1ca9767b8839700d39c003d54",
+  "stage": "film",
+  "at": "2026-12-23T21:29:00.845Z",
+  "problems": [
+    "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 285739. You have 56 credits remaining, while 556 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ec4897223afa67b5d85fb884ee9a02e7\"}}"
+  ]
+}
