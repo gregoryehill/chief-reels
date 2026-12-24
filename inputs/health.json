@@ -26,7 +26,7 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-24T00:34:09.442Z",
+ "checkedAt": "2026-12-24T13:13:57.027Z",
  "lastSlots": [
   {
    "at": "2026-12-23T23:00:00.000Z",
@@ -60,24 +60,13 @@
    },
    "ran": true,
    "result": "mercury-knife-class to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-22T23:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "failed"
-   },
-   "ran": true,
-   "result": "crier-holiday-hours to youtube; lloyd-holiday-calls to facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel beacon-howto-senior has been on its way to youtube for 54.1 hours with no answer from Upload-Post.",
+   "message": "The reel beacon-howto-senior has been on its way to youtube for 66.7 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-21T18:30:23.079Z"
@@ -85,18 +74,10 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel ledger-paid-twice has been on its way to youtube for 49.6 hours with no answer from Upload-Post.",
+   "message": "The reel ledger-paid-twice has been on its way to youtube for 62.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-21T23:00:17.049Z"
-  },
-  {
-   "area": "post",
-   "fix": "The desk tries it again at the next slot (twice at most). If the error names the account or its login, reconnect it in Upload-Post.",
-   "message": "The reel crier-holiday-hours failed on youtube: YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-23 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-po",
-   "platform": "youtube",
-   "severity": "alert",
-   "since": "2026-12-22T23:00:17.050Z"
   },
   {
    "area": "post",
@@ -111,6 +92,13 @@
    "fix": "The reels writer should keep at least a day ahead (https://gregoryehill.github.io/chief-reels/shelf).",
    "message": "Only 2 unposted reels on the shelf, enough for 2 of the next slots (3 a day).",
    "severity": "warn"
+  },
+  {
+   "area": "writer",
+   "fix": "Check the reels writer’s latest runs and its camera workflow.",
+   "message": "The newest reel on the shelf was made 2026-12-22: nothing new in over 36 hours.",
+   "severity": "warn",
+   "since": "2026-12-23T00:00:00.000Z"
   },
   {
    "area": "notes",
