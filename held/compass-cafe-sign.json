@@ -1,9 +1,0 @@
-{
-  "name": "compass-cafe-sign",
-  "spec": "e116a170c33302a0bda9b1582eba4500853548ae8c3134c94f94b3edf8ab3c39",
-  "stage": "film",
-  "at": "2026-12-24T13:19:52.900Z",
-  "problems": [
-    "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 285739. You have 56 credits remaining, while 563 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"3321ee5708b4e1d7a1174fb17fadf035\"}}"
-  ]
-}
