@@ -2,32 +2,54 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-23T23:00:17.161Z",
+   "lastPostAt": "2026-12-24T18:30:23.040Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-23T23:00:17.161Z",
+   "lastPostAt": "2026-12-24T18:30:23.040Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-23T23:00:17.161Z",
+   "lastPostAt": "2026-12-24T18:30:23.040Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-23T18:30:23.041Z",
+   "lastPostAt": "2026-12-24T18:30:23.040Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-24T13:13:57.027Z",
+ "checkedAt": "2026-12-24T19:02:42.449Z",
  "lastSlots": [
+  {
+   "at": "2026-12-24T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "weaver-menu-junior to youtube, facebook, linkedin, x; 0 unposted on the shelf"
+  },
+  {
+   "at": "2026-12-24T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "haven-quiet-renewal to youtube, facebook, linkedin, x; 1 unposted on the shelf"
+  },
   {
    "at": "2026-12-23T23:00:00.000Z",
    "posted": {
@@ -49,32 +71,13 @@
    },
    "ran": true,
    "result": "prism-class-counts to youtube, facebook, linkedin, x; 3 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-23T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "mercury-knife-class to youtube, facebook, linkedin, x; 4 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel beacon-howto-senior has been on its way to youtube for 66.7 hours with no answer from Upload-Post.",
-   "platform": "youtube",
-   "severity": "alert",
-   "since": "2026-12-21T18:30:23.079Z"
-  },
-  {
-   "area": "post",
-   "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel ledger-paid-twice has been on its way to youtube for 62.2 hours with no answer from Upload-Post.",
+   "message": "The reel ledger-paid-twice has been on its way to youtube for 68.0 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-21T23:00:17.049Z"
@@ -89,9 +92,9 @@
   },
   {
    "area": "stock",
-   "fix": "The reels writer should keep at least a day ahead (https://gregoryehill.github.io/chief-reels/shelf).",
-   "message": "Only 2 unposted reels on the shelf, enough for 2 of the next slots (3 a day).",
-   "severity": "warn"
+   "fix": "The reels writer needs to film more (https://gregoryehill.github.io/chief-reels/shelf).",
+   "message": "No reel on the shelf that Chief's accounts have not had: the next slot posts nothing new.",
+   "severity": "alert"
   },
   {
    "area": "writer",
@@ -109,7 +112,7 @@
  ],
  "status": "alert",
  "stock": {
-  "slotsCovered": 2,
-  "unposted": 2
+  "slotsCovered": 0,
+  "unposted": 0
  }
 }
