@@ -1,9 +1,0 @@
-{
-  "name": "beacon-snow-night",
-  "spec": "a47b197bb7b760adad0bfad806eb4635cc7403771bf5fc974c4544feea07d351",
-  "stage": "film",
-  "at": "2026-12-23T21:29:00.563Z",
-  "problems": [
-    "ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 285739. You have 56 credits remaining, while 568 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"523fda95df5960cdc936cf19a3a6e6cd\"}}"
-  ]
-}
