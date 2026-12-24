@@ -2,19 +2,19 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-23T18:30:23.041Z",
+   "lastPostAt": "2026-12-23T23:00:17.161Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-23T18:30:23.041Z",
+   "lastPostAt": "2026-12-23T23:00:17.161Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-23T18:30:23.041Z",
+   "lastPostAt": "2026-12-23T23:00:17.161Z",
    "platform": "facebook",
    "readable": true
   },
@@ -26,8 +26,19 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-23T21:10:54.279Z",
+ "checkedAt": "2026-12-24T00:34:09.442Z",
  "lastSlots": [
+  {
+   "at": "2026-12-23T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "failed"
+   },
+   "ran": true,
+   "result": "atlas-order-check to youtube, facebook, linkedin, x; 2 unposted on the shelf"
+  },
   {
    "at": "2026-12-23T18:30:00.000Z",
    "posted": {
@@ -66,15 +77,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel weaver-client-proposal has been on its way to youtube for 70.2 hours with no answer from Upload-Post.",
-   "platform": "youtube",
-   "severity": "alert",
-   "since": "2026-12-20T23:00:17.037Z"
-  },
-  {
-   "area": "post",
-   "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel beacon-howto-senior has been on its way to youtube for 50.7 hours with no answer from Upload-Post.",
+   "message": "The reel beacon-howto-senior has been on its way to youtube for 54.1 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-21T18:30:23.079Z"
@@ -82,7 +85,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel ledger-paid-twice has been on its way to youtube for 46.2 hours with no answer from Upload-Post.",
+   "message": "The reel ledger-paid-twice has been on its way to youtube for 49.6 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-21T23:00:17.049Z"
@@ -96,6 +99,20 @@
    "since": "2026-12-22T23:00:17.050Z"
   },
   {
+   "area": "post",
+   "fix": "The desk tries it again at the next slot (twice at most). If the error names the account or its login, reconnect it in Upload-Post.",
+   "message": "The reel atlas-order-check failed on youtube: YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-24 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-po",
+   "platform": "youtube",
+   "severity": "alert",
+   "since": "2026-12-23T23:00:17.161Z"
+  },
+  {
+   "area": "stock",
+   "fix": "The reels writer should keep at least a day ahead (https://gregoryehill.github.io/chief-reels/shelf).",
+   "message": "Only 2 unposted reels on the shelf, enough for 2 of the next slots (3 a day).",
+   "severity": "warn"
+  },
+  {
    "area": "notes",
    "fix": "Crier’s social queue routine writes them into the queue (https://letchief.work/api/social/ledger).",
    "message": "No text notes are queued for the next 24 hours.",
@@ -104,7 +121,7 @@
  ],
  "status": "alert",
  "stock": {
-  "slotsCovered": 3,
-  "unposted": 3
+  "slotsCovered": 2,
+  "unposted": 2
  }
 }
