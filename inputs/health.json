@@ -2,32 +2,54 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-24T23:00:17.041Z",
+   "lastPostAt": "2026-12-25T18:30:23.053Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-24T23:00:17.041Z",
+   "lastPostAt": "2026-12-25T18:30:23.053Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-24T23:00:17.041Z",
+   "lastPostAt": "2026-12-25T18:30:23.053Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-24T18:30:23.040Z",
+   "lastPostAt": "2026-12-25T18:30:23.053Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-25T13:09:56.865Z",
+ "checkedAt": "2026-12-25T18:53:50.136Z",
  "lastSlots": [
+  {
+   "at": "2026-12-25T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "beacon-snow-night to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
+  {
+   "at": "2026-12-25T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "scout-jar-quotes to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-24T23:00:00.000Z",
    "posted": {
@@ -49,24 +71,13 @@
    },
    "ran": true,
    "result": "weaver-menu-junior to youtube, facebook, linkedin, x; 0 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-24T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "haven-quiet-renewal to youtube, facebook, linkedin, x; 1 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-swim-waitlist has been on its way to youtube for 14.2 hours with no answer from Upload-Post.",
+   "message": "The reel forge-swim-waitlist has been on its way to youtube for 19.9 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-24T23:00:17.041Z"
@@ -80,7 +91,7 @@
  ],
  "status": "alert",
  "stock": {
-  "slotsCovered": 5,
-  "unposted": 5
+  "slotsCovered": 4,
+  "unposted": 4
  }
 }
