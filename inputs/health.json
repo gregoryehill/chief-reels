@@ -26,7 +26,7 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-25T18:53:50.136Z",
+ "checkedAt": "2026-12-25T21:10:02.174Z",
  "lastSlots": [
   {
    "at": "2026-12-25T18:30:00.000Z",
@@ -60,24 +60,13 @@
    },
    "ran": true,
    "result": "forge-swim-waitlist to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-24T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "weaver-menu-junior to youtube, facebook, linkedin, x; 0 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-swim-waitlist has been on its way to youtube for 19.9 hours with no answer from Upload-Post.",
+   "message": "The reel forge-swim-waitlist has been on its way to youtube for 22.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-24T23:00:17.041Z"
