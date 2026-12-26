@@ -1,0 +1,29 @@
+{
+  "name": "prism-market-stall",
+  "brand": "chief",
+  "made": "2026-12-26",
+  "seconds": 35.32,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/prism-market-stall.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/prism-market-stall.jpg",
+  "coverMs": 4066,
+  "page": "https://letchief.work/use-cases/google-sheets-weekly-report",
+  "hook": "Two markets want a stall fee by Wednesday. The hot sauce maker can pick one.",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "Two markets want a stall fee by Wednesday. The hot sauce maker can pick one. An example: a hot sauce maker who works alone. Saturday sold more, but its stall costs five times as much. Prism, the data analyst on Chief’s AI team, compared the two after fees, and Sunday came out $20 a day ahead. Gas wasn’t in the sheet, so Prism said so and asked. The owner picked Sunday, the shorter drive.\n\nGet Prism on your team. Book a free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #farmersmarket #hotsauce",
+    "tiktok": "Two markets want a stall fee by Wednesday. The hot sauce maker can pick one. An example: a hot sauce maker who works alone. Saturday sold more, but its stall costs five times as much. Prism, the data analyst on Chief’s AI team, compared the two after fees, and Sunday came out $20 a day ahead. Gas wasn’t in the sheet, so Prism said so and asked. The owner picked Sunday, the shorter drive. Get Prism on your team. Book a free 30-minute setup call at letchief.work. letchief.work #smallbusiness #farmersmarket #hotsauce",
+    "facebook": "Two markets want a stall fee by Wednesday. The hot sauce maker can pick one. An example: a hot sauce maker who works alone. Saturday sold more, but its stall costs five times as much. Prism, the data analyst on Chief’s AI team, compared the two after fees, and Sunday came out $20 a day ahead. Gas wasn’t in the sheet, so Prism said so and asked. The owner picked Sunday, the shorter drive.\n\nGet Prism on your team. Book a free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=facebook&utm_medium=video&utm_campaign=prism-market-stall",
+    "linkedin": "Two markets want a stall fee by Wednesday. The hot sauce maker can pick one. An example: a hot sauce maker who works alone.\n\nOn sales alone, Saturday wins: $620 a day against $480. Prism, their AI employee for the numbers, took out the stall fees too. Saturday costs $200 a day and Sunday costs $40, so Sunday came out $20 a day ahead.\n\nThat’s close, and what the owner spends on gas wasn’t in the sheet. Prism said both things and left the choice to the owner, who picked Sunday, the shorter drive, and paid the fee a day early.\n\nSee how Prism works from a sheet you already keep:\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=linkedin&utm_medium=video&utm_campaign=prism-market-stall",
+    "x": "Two markets want a stall fee by Wednesday. The hot sauce maker can pick one. An example: Saturday sold more, but its stall costs five times as much. After fees, Prism had Sunday $20 a day ahead, with gas still unknown. The owner picked Sunday.",
+    "youtube_title": "Two markets want a stall fee by Wednesday. The hot sauce maker can pick one.",
+    "youtube_description": "Two markets want a stall fee by Wednesday. The hot sauce maker can pick one. An example: a hot sauce maker who works alone. Saturday sold more, but its stall costs five times as much. Prism, the data analyst on Chief’s AI team, compared the two after fees, and Sunday came out $20 a day ahead. Gas wasn’t in the sheet, so Prism said so and asked. The owner picked Sunday, the shorter drive.\n\nGet Prism on your team. Book a free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=youtube&utm_medium=video&utm_campaign=prism-market-stall"
+  },
+  "tags": [
+    "smallbusiness",
+    "farmersmarket",
+    "hotsauce"
+  ]
+}
