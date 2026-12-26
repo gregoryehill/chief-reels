@@ -26,7 +26,7 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-26T00:20:44.849Z",
+ "checkedAt": "2026-12-26T13:10:16.899Z",
  "lastSlots": [
   {
    "at": "2026-12-25T23:00:00.000Z",
@@ -60,24 +60,13 @@
    },
    "ran": true,
    "result": "scout-jar-quotes to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-24T23:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "sent"
-   },
-   "ran": true,
-   "result": "forge-swim-waitlist to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-swim-waitlist has been on its way to youtube for 25.3 hours with no answer from Upload-Post.",
+   "message": "The reel forge-swim-waitlist has been on its way to youtube for 38.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-24T23:00:17.041Z"
@@ -85,7 +74,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel compass-cafe-sign has been on its way to youtube for 80 minutes with no answer from Upload-Post.",
+   "message": "The reel compass-cafe-sign has been on its way to youtube for 14.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-25T23:00:17.051Z"
