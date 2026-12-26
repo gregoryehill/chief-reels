@@ -65,7 +65,7 @@ export const reel: ReelSpec = {
       drop: 'paused',
     },
     {
-      say: 'You can pause any worker, any time. The post waited, and the draft was kept.',
+      say: 'You can pause any worker, anytime. The post waited, and the draft was kept.',
       show: {
         kind: 'missing',
         head: 'While Crier is paused',
