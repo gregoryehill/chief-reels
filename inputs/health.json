@@ -2,19 +2,19 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-25T18:30:23.053Z",
+   "lastPostAt": "2026-12-25T23:00:17.051Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-25T18:30:23.053Z",
+   "lastPostAt": "2026-12-25T23:00:17.051Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-25T18:30:23.053Z",
+   "lastPostAt": "2026-12-25T23:00:17.051Z",
    "platform": "facebook",
    "readable": true
   },
@@ -26,8 +26,19 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-25T21:10:02.174Z",
+ "checkedAt": "2026-12-26T00:20:44.849Z",
  "lastSlots": [
+  {
+   "at": "2026-12-25T23:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "sent"
+   },
+   "ran": true,
+   "result": "compass-cafe-sign to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-25T18:30:00.000Z",
    "posted": {
@@ -66,10 +77,18 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-swim-waitlist has been on its way to youtube for 22.2 hours with no answer from Upload-Post.",
+   "message": "The reel forge-swim-waitlist has been on its way to youtube for 25.3 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-24T23:00:17.041Z"
+  },
+  {
+   "area": "post",
+   "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
+   "message": "The reel compass-cafe-sign has been on its way to youtube for 80 minutes with no answer from Upload-Post.",
+   "platform": "youtube",
+   "severity": "alert",
+   "since": "2026-12-25T23:00:17.051Z"
   },
   {
    "area": "notes",
@@ -80,7 +99,7 @@
  ],
  "status": "alert",
  "stock": {
-  "slotsCovered": 4,
-  "unposted": 4
+  "slotsCovered": 5,
+  "unposted": 5
  }
 }
