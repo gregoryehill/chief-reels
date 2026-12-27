@@ -2,32 +2,43 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-26T23:00:17.045Z",
+   "lastPostAt": "2026-12-27T14:00:35.041Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-26T23:00:17.045Z",
+   "lastPostAt": "2026-12-27T14:00:35.041Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-26T23:00:17.045Z",
+   "lastPostAt": "2026-12-27T14:00:35.041Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-26T18:30:23.044Z",
+   "lastPostAt": "2026-12-27T14:00:35.041Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-27T13:10:28.766Z",
+ "checkedAt": "2026-12-27T18:10:32.825Z",
  "lastSlots": [
+  {
+   "at": "2026-12-27T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "charter-moved-wedding to youtube, facebook, linkedin, x; 5 unposted on the shelf"
+  },
   {
    "at": "2026-12-26T23:00:00.000Z",
    "posted": {
@@ -49,24 +60,13 @@
    },
    "ran": true,
    "result": "herald-row-nine to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-26T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "gauge-old-address to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-swim-waitlist has been on its way to youtube for 62.2 hours with no answer from Upload-Post.",
+   "message": "The reel forge-swim-waitlist has been on its way to youtube for 67.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-24T23:00:17.041Z"
@@ -74,7 +74,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel compass-cafe-sign has been on its way to youtube for 38.2 hours with no answer from Upload-Post.",
+   "message": "The reel compass-cafe-sign has been on its way to youtube for 43.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-25T23:00:17.051Z"
@@ -82,7 +82,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel ledger-piano-senior has been on its way to youtube for 14.2 hours with no answer from Upload-Post.",
+   "message": "The reel ledger-piano-senior has been on its way to youtube for 19.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-26T23:00:17.045Z"
