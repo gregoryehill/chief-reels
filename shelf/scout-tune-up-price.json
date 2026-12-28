@@ -1,0 +1,29 @@
+{
+  "name": "scout-tune-up-price",
+  "brand": "chief",
+  "made": "2026-12-28",
+  "seconds": 31.55,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/scout-tune-up-price.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/scout-tune-up-price.jpg",
+  "coverMs": 4246,
+  "page": "https://letchief.work/use-cases/compare-supplier-quotes",
+  "hook": "A customer found a cheaper tune-up across town. They want an answer by noon.",
+  "test": {
+    "exp": "C2",
+    "arm": "job-story"
+  },
+  "captions": {
+    "instagram": "A customer found a cheaper tune-up across town. They want an answer by noon. An example: a small bike shop. Scout, the market research worker on Chief’s AI team, read five shops’ price lists. The $60 tune-up left out the wheels and the cleaning, so the same work came to $100 there and $95 here. The owner kept the price and told the customer why.\n\nGet Scout on your team. Book a free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #bikeshop #pricing",
+    "tiktok": "A customer found a cheaper tune-up across town. They want an answer by noon. An example: a small bike shop. Scout, the market research worker on Chief’s AI team, read five shops’ price lists. The $60 tune-up left out the wheels and the cleaning, so the same work came to $100 there and $95 here. The owner kept the price and told the customer why. Get Scout on your team. Book a free 30-minute setup call at letchief.work. letchief.work #smallbusiness #bikeshop #pricing",
+    "facebook": "A customer found a cheaper tune-up across town. They want an answer by noon. An example: a small bike shop. Scout, the market research worker on Chief’s AI team, read five shops’ price lists. The $60 tune-up left out the wheels and the cleaning, so the same work came to $100 there and $95 here. The owner kept the price and told the customer why.\n\nGet Scout on your team. Book a free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/compare-supplier-quotes?utm_source=facebook&utm_medium=video&utm_campaign=scout-tune-up-price",
+    "linkedin": "A customer found a cheaper tune-up across town. They want an answer by noon. An example: a small bike shop that charges $95 for a tune-up. The shop across town charges $60.\n\nScout, their AI employee for market research, read five shops’ price lists that morning. One shop posts no price, so Scout left it blank.\n\nThe $60 covers brakes and gears. Wheels and cleaning are $40 more, so the same work comes to $100 there. Scout asked the owner: match the $60, or say what’s included?\n\nThe owner kept the price and told the customer why before noon.\n\nSee how Scout compares prices:\n\nhttps://letchief.work/use-cases/compare-supplier-quotes?utm_source=linkedin&utm_medium=video&utm_campaign=scout-tune-up-price",
+    "x": "A customer found a cheaper tune-up across town. They want an answer by noon. An example: Scout read the other bike shop’s price list. Its $60 leaves out wheels and cleaning, $40 more. The same work is $95 here. The owner kept the price and said why.",
+    "youtube_title": "A customer found a cheaper tune-up across town. They want an answer by noon.",
+    "youtube_description": "A customer found a cheaper tune-up across town. They want an answer by noon. An example: a small bike shop. Scout, the market research worker on Chief’s AI team, read five shops’ price lists. The $60 tune-up left out the wheels and the cleaning, so the same work came to $100 there and $95 here. The owner kept the price and told the customer why.\n\nGet Scout on your team. Book a free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/compare-supplier-quotes?utm_source=youtube&utm_medium=video&utm_campaign=scout-tune-up-price"
+  },
+  "tags": [
+    "smallbusiness",
+    "bikeshop",
+    "pricing"
+  ]
+}
