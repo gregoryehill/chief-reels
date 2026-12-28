@@ -1,0 +1,29 @@
+{
+  "name": "forge-delivery-price",
+  "brand": "chief",
+  "made": "2026-12-28",
+  "seconds": 31.12,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/forge-delivery-price.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/forge-delivery-price.jpg",
+  "coverMs": 3913,
+  "page": "https://letchief.work/",
+  "hook": "A customer paid twelve dollars for delivery in November. Today it’s twenty.",
+  "test": {
+    "exp": "C2",
+    "arm": "product-fact"
+  },
+  "captions": {
+    "instagram": "A customer paid twelve dollars for delivery in November. Today it’s twenty. An example: a small plant shop. The owner couldn’t remember changing the price. Forge, the engineer on Chief’s AI team, had it written down: the owner asked for a holiday price on December 1 and never said when it should end. The owner went back to $12 and told the customer why.\n\nGet Forge on your team. Book a free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #plantshop #onlinestore",
+    "tiktok": "A customer paid twelve dollars for delivery in November. Today it’s twenty. An example: a small plant shop. The owner couldn’t remember changing the price. Forge, the engineer on Chief’s AI team, had it written down: the owner asked for a holiday price on December 1 and never said when it should end. The owner went back to $12 and told the customer why. Get Forge on your team. Book a free 30-minute setup call at letchief.work. letchief.work #smallbusiness #plantshop #onlinestore",
+    "facebook": "A customer paid twelve dollars for delivery in November. Today it’s twenty. An example: a small plant shop. The owner couldn’t remember changing the price. Forge, the engineer on Chief’s AI team, had it written down: the owner asked for a holiday price on December 1 and never said when it should end. The owner went back to $12 and told the customer why.\n\nGet Forge on your team. Book a free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=facebook&utm_medium=video&utm_campaign=forge-delivery-price",
+    "linkedin": "A customer paid twelve dollars for delivery in November. Today it’s twenty. An example: a small plant shop where the owner couldn’t remember changing the delivery price.\n\nEverything a worker at Chief does is written down. So Forge, their AI employee for engineering, looked it up. On December 1 the owner had asked for a holiday price of $20 and approved it. Nobody had said when it should end.\n\nForge asked: go back to $12, or keep $20? The owner chose $12, saw the change before it went live, and told the customer what had happened.\n\nMeet the team:\n\nhttps://letchief.work/?utm_source=linkedin&utm_medium=video&utm_campaign=forge-delivery-price",
+    "x": "A customer paid twelve dollars for delivery in November. Today it’s twenty. An example: a plant shop’s owner couldn’t remember raising the delivery price. Forge had it written down. The owner had asked for a holiday price, with no end date. It’s $12 again.",
+    "youtube_title": "A customer paid twelve dollars for delivery in November. Today it’s twenty.",
+    "youtube_description": "A customer paid twelve dollars for delivery in November. Today it’s twenty. An example: a small plant shop. The owner couldn’t remember changing the price. Forge, the engineer on Chief’s AI team, had it written down: the owner asked for a holiday price on December 1 and never said when it should end. The owner went back to $12 and told the customer why.\n\nGet Forge on your team. Book a free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/?utm_source=youtube&utm_medium=video&utm_campaign=forge-delivery-price"
+  },
+  "tags": [
+    "smallbusiness",
+    "plantshop",
+    "onlinestore"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "beacon-dress-ready",
+  "brand": "chief",
+  "made": "2026-12-28",
+  "seconds": 35.32,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/beacon-dress-ready.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/beacon-dress-ready.jpg",
+  "coverMs": 3469,
+  "page": "https://letchief.work/use-cases/answer-customer-emails",
+  "hook": "A bride asked if her dress was ready. The wedding is Saturday.",
+  "test": {
+    "exp": "C2",
+    "arm": "promotion"
+  },
+  "captions": {
+    "instagram": "A bride asked if her dress was ready. The wedding is Saturday. An example: a two-person tailor shop. Beacon, the customer support worker on Chief’s AI team, saw that the sleeves weren’t started, left the date blank and asked the owner. After fifty pickup replies that matched the work list, the owner made Beacon a Senior on those. Setting a date is still the owner’s call.\n\nGet Beacon on your team. Book a free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #tailor #customerservice",
+    "tiktok": "A bride asked if her dress was ready. The wedding is Saturday. An example: a two-person tailor shop. Beacon, the customer support worker on Chief’s AI team, saw that the sleeves weren’t started, left the date blank and asked the owner. After fifty pickup replies that matched the work list, the owner made Beacon a Senior on those. Setting a date is still the owner’s call. Get Beacon on your team. Book a free 30-minute setup call at letchief.work. letchief.work #smallbusiness #tailor #customerservice",
+    "facebook": "A bride asked if her dress was ready. The wedding is Saturday. An example: a two-person tailor shop. Beacon, the customer support worker on Chief’s AI team, saw that the sleeves weren’t started, left the date blank and asked the owner. After fifty pickup replies that matched the work list, the owner made Beacon a Senior on those. Setting a date is still the owner’s call.\n\nGet Beacon on your team. Book a free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=facebook&utm_medium=video&utm_campaign=beacon-dress-ready",
+    "linkedin": "A bride asked if her dress was ready. The wedding is Saturday. An example: a two-person tailor shop on a Wednesday morning.\n\nBeacon, their AI employee for customer support, checked the work list. The hem was done. The sleeves weren’t started. So Beacon wrote the reply, left the date blank and asked the owner, who picked Friday at noon.\n\nFifty pickup replies had matched the list by then, and the owner made Beacon a Senior on those. When the work is marked done, Beacon tells the customer and lets the owner know after. Setting a date is still the owner’s call.\n\nSee how Beacon answers customer emails:\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=linkedin&utm_medium=video&utm_campaign=beacon-dress-ready",
+    "x": "A bride asked if her dress was ready. The wedding is Saturday. An example: at a tailor shop, Beacon saw the sleeves weren’t started, left the date blank and asked the owner. Fifty good replies in, Beacon is a Senior on pickup questions. Dates stay with the owner.",
+    "youtube_title": "A bride asked if her dress was ready. The wedding is Saturday.",
+    "youtube_description": "A bride asked if her dress was ready. The wedding is Saturday. An example: a two-person tailor shop. Beacon, the customer support worker on Chief’s AI team, saw that the sleeves weren’t started, left the date blank and asked the owner. After fifty pickup replies that matched the work list, the owner made Beacon a Senior on those. Setting a date is still the owner’s call.\n\nGet Beacon on your team. Book a free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/answer-customer-emails?utm_source=youtube&utm_medium=video&utm_campaign=beacon-dress-ready"
+  },
+  "tags": [
+    "smallbusiness",
+    "tailor",
+    "customerservice"
+  ]
+}

@@ -346,5 +346,13 @@
   {
     "name": "scout-tune-up-price",
     "made": "2026-12-28"
+  },
+  {
+    "name": "beacon-dress-ready",
+    "made": "2026-12-28"
+  },
+  {
+    "name": "forge-delivery-price",
+    "made": "2026-12-28"
   }
 ]
