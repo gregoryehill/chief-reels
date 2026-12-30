@@ -26,7 +26,7 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-30T19:47:51.166Z",
+ "checkedAt": "2026-12-30T21:10:45.091Z",
  "lastSlots": [
   {
    "at": "2026-12-30T18:30:00.000Z",
@@ -60,24 +60,13 @@
    },
    "ran": true,
    "result": "scout-tune-up-price to youtube, facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-29T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "sent"
-   },
-   "ran": true,
-   "result": "weaver-table-photos to youtube, facebook, linkedin, x; 4 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel crier-burst-pipe has been on its way to youtube for 68.8 hours with no answer from Upload-Post.",
+   "message": "The reel crier-burst-pipe has been on its way to youtube for 70.2 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-27T23:00:17.048Z"
@@ -85,7 +74,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel prism-market-stall has been on its way to youtube for 49.3 hours with no answer from Upload-Post.",
+   "message": "The reel prism-market-stall has been on its way to youtube for 50.7 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-28T18:30:23.042Z"
@@ -93,7 +82,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel weaver-table-photos has been on its way to youtube for 25.3 hours with no answer from Upload-Post.",
+   "message": "The reel weaver-table-photos has been on its way to youtube for 26.7 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-29T18:30:23.040Z"
@@ -117,7 +106,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-delivery-price has been on its way to youtube for 77 minutes with no answer from Upload-Post.",
+   "message": "The reel forge-delivery-price has been on its way to youtube for 2.7 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-30T18:30:23.042Z"
