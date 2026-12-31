@@ -18,6 +18,8 @@ import type { ReelSpec } from '../engine/types'
 // about, not guessed). New on purpose: the answer comes from a person on the owner's staff, not from the
 // worker, and the hook is good news that would lead to a mistake. Not lloyd-one-place (two founders, one
 // calendar) or prism-monday-senior (a report with a day missing): here the numbers are right.
+// Held once on film (December 31): the voice ran at 2.70 words a second. Fewer stops now: the short
+// sentences in beat 5 are joined, and longer words are swapped for short ones.
 // Copy: `linkedin` and `x` follow the opening and do not repeat it (the engine prepends it).
 export const reel: ReelSpec = {
   format: 'Story',
@@ -37,7 +39,7 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'An example: a small bookstore. Prism does their Monday numbers.',
+      say: 'An example: a small bookstore. Prism does the numbers for them.',
       show: {
         kind: 'worker',
         who: 'Prism',
@@ -48,12 +50,12 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'Most weeks, it barely sells. Prism could see the jump, but not the reason.',
+      say: 'Most weeks it sells a few. Prism could see the jump but not the reason.',
       show: {
         kind: 'bars',
         head: 'Copies sold in a week',
         bars: [
-          { label: 'Most weeks', value: 4, text: '4', tone: 'plain', on: 'barely' },
+          { label: 'Most weeks', value: 4, text: '4', tone: 'plain', on: 'few' },
           { label: 'Last week', value: 40, text: '40', tone: 'down', on: 'jump' },
         ],
       },
@@ -63,7 +65,7 @@ export const reel: ReelSpec = {
       show: { kind: 'title', text: 'Your people and your AI team work in one place.', hl: 'one place.' },
     },
     {
-      say: 'So Prism asked the bookseller at the counter. A teacher had bought nearly all of them.',
+      say: 'So Prism asked the bookseller, and a teacher had bought most of them.',
       show: {
         kind: 'chat',
         where: 'Bookstore · Monday, 9:10 am',
@@ -76,19 +78,19 @@ export const reel: ReelSpec = {
       drop: 'teacher',
     },
     {
-      say: 'Without the class, it was a normal week. Order forty more, or just a few?',
+      say: 'Take out the class and it was a normal week. Order forty more, or just a few?',
       show: {
         kind: 'worker',
         who: 'Prism',
         level: 'Senior',
         updates: [
-          { time: 'Mon 9:20', text: 'Without the class, it sold 5.', status: 'done', on: 'Without' },
+          { time: 'Mon 9:20', text: 'Without the class, it sold 5.', status: 'done', on: 'Take' },
           { time: 'Mon 9:21', text: 'Order 40 more, or 5?', status: 'needs-you', on: 'Order' },
         ],
       },
     },
     {
-      say: 'The owner ordered five, well before noon.',
+      say: 'The owner ordered five of them, well before noon.',
       show: {
         kind: 'approve',
         label: 'Monday · for the owner',
