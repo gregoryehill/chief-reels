@@ -2,32 +2,54 @@
  "accounts": [
   {
    "handle": "letchiefwork",
-   "lastPostAt": "2026-12-30T23:00:17.032Z",
+   "lastPostAt": "2026-12-31T18:30:23.034Z",
    "platform": "x",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-30T23:00:17.032Z",
+   "lastPostAt": "2026-12-31T18:30:23.034Z",
    "platform": "linkedin",
    "readable": true
   },
   {
    "handle": "Gregory Hill",
-   "lastPostAt": "2026-12-30T23:00:17.032Z",
+   "lastPostAt": "2026-12-31T18:30:23.034Z",
    "platform": "facebook",
    "readable": true
   },
   {
    "handle": "@letchiefwork",
-   "lastPostAt": "2026-12-30T14:00:35.053Z",
+   "lastPostAt": "2026-12-31T14:00:35.034Z",
    "platform": "youtube",
    "readable": true
   }
  ],
  "brand": "chief",
- "checkedAt": "2026-12-31T13:10:56.040Z",
+ "checkedAt": "2026-12-31T20:02:09.043Z",
  "lastSlots": [
+  {
+   "at": "2026-12-31T18:30:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "failed"
+   },
+   "ran": true,
+   "result": "herald-race-parking to youtube, facebook, linkedin, x; 3 unposted on the shelf"
+  },
+  {
+   "at": "2026-12-31T14:00:00.000Z",
+   "posted": {
+    "facebook": "live",
+    "linkedin": "live",
+    "x": "live",
+    "youtube": "live"
+   },
+   "ran": true,
+   "result": "gauge-weekend-lessons to youtube, facebook, linkedin, x; 4 unposted on the shelf"
+  },
   {
    "at": "2026-12-30T23:00:00.000Z",
    "posted": {
@@ -49,32 +71,13 @@
    },
    "ran": true,
    "result": "forge-delivery-price to youtube, facebook, linkedin, x; 4 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-30T14:00:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "live"
-   },
-   "ran": true,
-   "result": "beacon-dress-ready to youtube, facebook, linkedin, x; 5 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel prism-market-stall has been on its way to youtube for 66.7 hours with no answer from Upload-Post.",
-   "platform": "youtube",
-   "severity": "alert",
-   "since": "2026-12-28T18:30:23.042Z"
-  },
-  {
-   "area": "post",
-   "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel weaver-table-photos has been on its way to youtube for 42.7 hours with no answer from Upload-Post.",
+   "message": "The reel weaver-table-photos has been on its way to youtube for 49.5 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-29T18:30:23.040Z"
@@ -82,7 +85,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-delivery-price has been on its way to youtube for 18.7 hours with no answer from Upload-Post.",
+   "message": "The reel forge-delivery-price has been on its way to youtube for 25.5 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-30T18:30:23.042Z"
@@ -96,6 +99,14 @@
    "since": "2026-12-30T23:00:17.032Z"
   },
   {
+   "area": "post",
+   "fix": "The desk tries it again at the next slot (twice at most). If the error names the account or its login, reconnect it in Upload-Post.",
+   "message": "The reel herald-race-parking failed on youtube: YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2027-01-01 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-po",
+   "platform": "youtube",
+   "severity": "alert",
+   "since": "2026-12-31T18:30:23.034Z"
+  },
+  {
    "area": "notes",
    "fix": "Crier’s social queue routine writes them into the queue (https://letchief.work/api/social/ledger).",
    "message": "No text notes are queued for the next 24 hours.",
@@ -104,7 +115,7 @@
  ],
  "status": "alert",
  "stock": {
-  "slotsCovered": 5,
-  "unposted": 5
+  "slotsCovered": 3,
+  "unposted": 3
  }
 }
