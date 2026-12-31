@@ -1,0 +1,29 @@
+{
+  "name": "prism-forty-books",
+  "brand": "chief",
+  "made": "2026-12-31",
+  "seconds": 34.64,
+  "video": "https://gregoryehill.github.io/chief-reels/shelf/prism-forty-books.mp4",
+  "cover": "https://gregoryehill.github.io/chief-reels/shelf/prism-forty-books.jpg",
+  "coverMs": 4557,
+  "page": "https://letchief.work/use-cases/google-sheets-weekly-report",
+  "hook": "The Garden Mystery. 40 copies sold.",
+  "test": {
+    "exp": "C2",
+    "arm": "product-fact"
+  },
+  "captions": {
+    "instagram": "A book sold forty copies last week. The order for more closes at noon. An example: a small bookstore, where that book sells about four copies most weeks. Prism, the data analyst on Chief’s AI team, could see the jump but not the reason, so Prism asked the bookseller at the counter. One teacher had bought thirty-five for a class. The owner ordered five more, not forty.\n\nGet Prism on your team. Book a free 30-minute setup call at letchief.work.\n\nletchief.work\n\n#smallbusiness #bookstore #inventory",
+    "tiktok": "A book sold forty copies last week. The order for more closes at noon. An example: a small bookstore, where that book sells about four copies most weeks. Prism, the data analyst on Chief’s AI team, could see the jump but not the reason, so Prism asked the bookseller at the counter. One teacher had bought thirty-five for a class. The owner ordered five more, not forty. Get Prism on your team. Book a free 30-minute setup call at letchief.work. letchief.work #smallbusiness #bookstore #inventory",
+    "facebook": "A book sold forty copies last week. The order for more closes at noon. An example: a small bookstore, where that book sells about four copies most weeks. Prism, the data analyst on Chief’s AI team, could see the jump but not the reason, so Prism asked the bookseller at the counter. One teacher had bought thirty-five for a class. The owner ordered five more, not forty.\n\nGet Prism on your team. Book a free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=facebook&utm_medium=video&utm_campaign=prism-forty-books",
+    "linkedin": "A book sold forty copies last week. The order for more closes at noon. An example: a small bookstore, where that book sells about four copies most weeks.\n\nPrism, their AI employee for the numbers, could see the jump on Monday morning. The sales report didn’t say why.\n\nAt Chief, your people and your AI team work in one place. So Prism asked the bookseller at the counter, who knew: one teacher had bought thirty-five for a class.\n\nThat left five, a normal week. Prism put the choice to the owner: order forty more, or five? The owner ordered five.\n\nSee how Prism does a weekly report:\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=linkedin&utm_medium=video&utm_campaign=prism-forty-books",
+    "x": "A book sold forty copies last week. The order for more closes at noon. An example: Prism could see the jump at a small bookstore, but not the reason. The bookseller knew. One teacher had bought thirty-five for a class. The owner ordered five more.",
+    "youtube_title": "A book sold forty copies last week. The order for more closes at noon.",
+    "youtube_description": "A book sold forty copies last week. The order for more closes at noon. An example: a small bookstore, where that book sells about four copies most weeks. Prism, the data analyst on Chief’s AI team, could see the jump but not the reason, so Prism asked the bookseller at the counter. One teacher had bought thirty-five for a class. The owner ordered five more, not forty.\n\nGet Prism on your team. Book a free 30-minute setup call at letchief.work.\n\nhttps://letchief.work/use-cases/google-sheets-weekly-report?utm_source=youtube&utm_medium=video&utm_campaign=prism-forty-books"
+  },
+  "tags": [
+    "smallbusiness",
+    "bookstore",
+    "inventory"
+  ]
+}
