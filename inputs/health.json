@@ -26,7 +26,7 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2027-01-01T20:13:00.489Z",
+ "checkedAt": "2027-01-01T21:10:44.837Z",
  "lastSlots": [
   {
    "at": "2027-01-01T18:30:00.000Z",
@@ -60,35 +60,16 @@
    },
    "ran": true,
    "result": "herald-race-parking to youtube; ledger-year-receipts to facebook, linkedin, x; 5 unposted on the shelf"
-  },
-  {
-   "at": "2026-12-31T18:30:00.000Z",
-   "posted": {
-    "facebook": "live",
-    "linkedin": "live",
-    "x": "live",
-    "youtube": "failed"
-   },
-   "ran": true,
-   "result": "herald-race-parking to youtube, facebook, linkedin, x; 3 unposted on the shelf"
   }
  ],
  "problems": [
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-delivery-price has been on its way to youtube for 49.7 hours with no answer from Upload-Post.",
+   "message": "The reel forge-delivery-price has been on its way to youtube for 50.7 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-30T18:30:23.042Z"
-  },
-  {
-   "area": "post",
-   "fix": "The desk tries it again at the next slot (twice at most). If the error names the account or its login, reconnect it in Upload-Post.",
-   "message": "The reel herald-race-parking failed on youtube: YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2027-01-01 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-po",
-   "platform": "youtube",
-   "severity": "alert",
-   "since": "2026-12-31T18:30:23.034Z"
   },
   {
    "area": "post",
@@ -109,7 +90,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel mercury-open-house has been on its way to youtube for 103 minutes with no answer from Upload-Post.",
+   "message": "The reel mercury-open-house has been on its way to youtube for 2.7 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2027-01-01T18:30:23.034Z"
