@@ -26,7 +26,7 @@
   }
  ],
  "brand": "chief",
- "checkedAt": "2027-01-02T01:24:00.995Z",
+ "checkedAt": "2027-01-02T13:11:15.047Z",
  "lastSlots": [
   {
    "at": "2027-01-01T23:00:00.000Z",
@@ -66,7 +66,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel forge-delivery-price has been on its way to youtube for 54.9 hours with no answer from Upload-Post.",
+   "message": "The reel forge-delivery-price has been on its way to youtube for 66.7 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2026-12-30T18:30:23.042Z"
@@ -74,7 +74,7 @@
   {
    "area": "post",
    "fix": "Look the post up in Upload-Post’s history; the desk keeps asking for up to a day.",
-   "message": "The reel mercury-open-house has been on its way to youtube for 6.9 hours with no answer from Upload-Post.",
+   "message": "The reel mercury-open-house has been on its way to youtube for 18.7 hours with no answer from Upload-Post.",
    "platform": "youtube",
    "severity": "alert",
    "since": "2027-01-01T18:30:23.034Z"
