@@ -20,6 +20,8 @@ import type { ReelSpec } from '../engine/types'
 // scout-box-makers-senior (boxes for the shop itself) or scout-jar-quotes (quotes compared).
 // The promotion's cue is never the beat's last word: the engine's layout check then leaves the old level
 // chip showing over every earlier scene.
+// Film hold (January 2): the voice ran at 2.67 words a second and the film 42.5 s, so sentences are joined
+// and longer words swapped for short ones; the story, the prices and the copy are unchanged.
 // Copy: `linkedin` and `x` follow the opening and do not repeat it (the engine prepends it).
 export const reel: ReelSpec = {
   format: 'Story',
@@ -27,7 +29,7 @@ export const reel: ReelSpec = {
   test: { exp: 'C2', arm: 'promotion' },
   beats: [
     {
-      say: 'A boy’s birthday is Saturday. The train set he wants isn’t made anymore.',
+      say: 'A boy’s birthday is Saturday, and the train set he wants isn’t made anymore.',
       show: {
         kind: 'doc',
         source: 'Email · Mon 9:10',
@@ -50,36 +52,36 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'Two sellers had it. The cheaper listing didn’t say if any pieces were missing.',
+      say: 'Two sellers had it, but the cheap one didn’t say if it was complete.',
       show: {
         kind: 'bars',
         head: 'The same train set',
         hl: 'train set',
         bars: [
           { label: 'All pieces', value: 60, text: '$60', on: 'sellers' },
-          { label: 'Doesn’t say', value: 35, text: '$35', on: 'cheaper' },
+          { label: 'Doesn’t say', value: 35, text: '$35', on: 'cheap' },
         ],
       },
     },
     {
-      say: 'Scout said so. The owner paid for the complete set.',
+      say: 'Scout said so, and the owner bought the full set.',
       show: {
         kind: 'chat',
         where: 'Scout · Monday',
         messages: [
           { who: 'Scout', agent: true, text: 'The $35 one doesn’t say if it’s complete. I can’t tell.', on: 'said' },
-          { who: 'The owner', text: 'I’ll order the $60 one. It gets here Thursday.', on: 'paid' },
+          { who: 'The owner', text: 'I’ll order the $60 one. It gets here Thursday.', on: 'bought' },
         ],
       },
     },
     {
-      say: 'After a month of that, the owner made Scout a Senior on toy searches.',
+      say: 'A month later, the owner made Scout a Senior on toy searches.',
       show: { kind: 'worker', who: 'Scout', level: 'Junior', promote: { to: 'Senior', on: 'Senior' } },
       tone: 'ink',
       drop: 'Senior',
     },
     {
-      say: 'Now Scout sends the staff each list and tells the owner after.',
+      say: 'Now Scout sends the staff each list, then tells the owner.',
       show: {
         kind: 'worker',
         who: 'Scout',
@@ -91,7 +93,7 @@ export const reel: ReelSpec = {
       },
     },
     {
-      say: 'Buying stays with the owner: the last new dollhouse, or a used one missing a chair.',
+      say: 'The owner still picks what to buy: a new dollhouse, or a used one.',
       show: {
         kind: 'approve',
         label: 'Dollhouse · for the owner',
@@ -100,7 +102,7 @@ export const reel: ReelSpec = {
         yes: 'Buy new',
         no: 'Buy used',
         result: 'The owner picked new.',
-        on: 'missing',
+        on: 'used',
       },
     },
     {
